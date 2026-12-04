@@ -1,5 +1,5 @@
 import type { Metadata } from "next"
-import { Mail, Phone, Printer, MapPin } from "lucide-react"
+import { Mail, Phone, MapPin } from "lucide-react"
 import { site } from "@/lib/site"
 import { PageHero } from "@/components/page-hero"
 import { ContactForm } from "@/components/contact-form"
@@ -27,8 +27,8 @@ export default function ContactPage() {
               <div className="flex gap-4">
                 <MapPin className="mt-1 size-5 shrink-0 text-accent" />
                 <div>
-                  <p className="font-medium">{site.contact.address}</p>
-                  <p className="text-muted-foreground">{site.contact.city}</p>
+                  <p className="font-medium">{site.contact.addressLine1}</p>
+                  <p className="text-muted-foreground">{site.contact.addressLine2}</p>
                 </div>
               </div>
               <div className="flex gap-4">
