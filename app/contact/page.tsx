@@ -1,53 +1,72 @@
 import type { Metadata } from "next"
-import { Mail, Phone, MapPin } from "lucide-react"
-import { site } from "@/lib/site"
-import { PageHero } from "@/components/page-hero"
-import { ContactForm } from "@/components/contact-form"
+import { transactions } from "@/lib/transactions"
+import { ServiceDetail } from "@/components/service-detail"
 
 export const metadata: Metadata = {
-  title: "Contact",
+  title: "Asset Management",
   description:
-    "Contact Atlantic Western in Wellington, Florida. Reach our team to discuss equestrian, commercial or land real estate — confidentially.",
+    "Atlantic Western builds and executes comprehensive asset management plans for financial institutions, government agencies, funds and private owners across the United States.",
 }
 
-export default function ContactPage() {
-  return (
-    <main>
-      <PageHero
-        eyebrow="Get in Touch"
-        title="Let's start a conversation"
-        description="Whether you're buying, selling, financing or navigating a distressed situation, our principals will respond to you personally. Every inquiry is treated with discretion."
-      />
+export default function AssetManagementPage() {
+  const work = transactions
+    .filter((t) => t.service === "management" || t.service === "finance")
+    .slice(0, 6)
 
-      <section className="mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-28">
-        <div className="grid gap-16 lg:grid-cols-2">
-          <div>
-            <h2 className="font-serif text-3xl font-semibold text-foreground">Office</h2>
-            <div className="mt-8 space-y-6">
-              <div className="flex gap-4">
-                <MapPin className="mt-1 size-5 shrink-0 text-accent" />
-                <div>
-                  <p className="font-medium">{site.contact.addressLine1}</p>
-                  <p className="text-muted-foreground">{site.contact.addressLine2}</p>
-                </div>
-              </div>
-              <div className="flex gap-4">
-                <Phone className="mt-1 size-5 shrink-0 text-accent" />
-                <a href={`tel:${site.contact.phoneHref}`} className="hover:text-primary">
-                  {site.contact.phone}
-                </a>
-              </div>
-              <div className="flex gap-4">
-                <Mail className="mt-1 size-5 shrink-0 text-accent" />
-                <a href={`mailto:${site.contact.email}`} className="hover:text-primary">
-                  {site.contact.email}
-                </a>
-              </div>
-            </div>
-          </div>
-          <ContactForm />
-        </div>
-      </section>
-    </main>
+  return (
+    <ServiceDetail
+      hero={{
+        eyebrow: "Asset Management",
+        title: "Protecting and compounding value across every asset class",
+        description:
+          "Institutional-grade strategy meets hands-on execution — turning underperforming real estate into optimized, disposition-ready assets.",
+        image: "/images/transaction-lennar-corporate-center.png",
+        imageAlt: "Aerial view of the Lennar Corporate Center, a four-building office park in Miami, Florida",
+      }}
+      intro={{
+        eyebrow: "A depth of experience",
+        heading: "A strategic approach to providing solutions",
+        paragraphs: [
+          "Atlantic Western's particular expertise is the formation and implementation of comprehensive asset management plans, developed over many years working directly with financial institutions, government agencies, Wall Street-based bulk portfolio owners and individual owners of real estate assets throughout the United States.",
+          "We begin each assignment by carefully determining how best to deploy our skills, services and expertise to generate expedient, cost-effective solutions — aligning every decision with our client's investment objectives.",
+        ],
+      }}
+      highlights={[
+        "Decades advising banks, agencies, funds and private owners nationwide",
+        "A creditor's perspective combined with deep operating experience",
+        "Plans built for both value enhancement and capital recovery",
+        "Senior principals engaged directly on every mandate",
+      ]}
+      capabilities={{
+        eyebrow: "What we deliver",
+        title: "Asset management services",
+        items: [
+          "Asset Stabilization & Acquisition",
+          "Increased Cash Flow & Value Enhancement",
+          "Receiver Services",
+          "Litigation Management",
+          "Disposition & Capital Recovery",
+          "Debt & Equity Restructurings",
+        ],
+      }}
+      testimonial={{
+        quote:
+          "The Atlantic Western team played a significant role in maximizing the returns of this multi-million dollar real estate loan and OREO portfolio. At PNC we firmly believe in the value of outsourcing key real estate investment matters to experts who understand the various geographic and special dynamic needs of each real estate asset.",
+        attribution: "PNC Bank",
+      }}
+      work={{
+        eyebrow: "Representative work",
+        title: "Assets we have managed and repositioned",
+        viewAllHref: "/experience",
+        viewAllLabel: "View all experience",
+        transactions: work,
+      }}
+      cta={{
+        eyebrow: "Have a portfolio or asset to optimize?",
+        title: "Put an institutional asset management team to work",
+        description:
+          "From stabilization and value enhancement to disposition and capital recovery, Atlantic Western designs and executes the plan that maximizes your return.",
+      }}
+    />
   )
 }
