@@ -5,26 +5,53 @@ import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import './globals.css'
 
-const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'swap' })
-const playfair = Playfair_Display({ subsets: ['latin'], variable: '--font-playfair', display: 'swap' })
+const inter = Inter({
+  subsets: ['latin'],
+  variable: '--font-inter',
+  display: 'swap',
+})
+
+const playfair = Playfair_Display({
+  subsets: ['latin'],
+  variable: '--font-playfair',
+  display: 'swap',
+})
 
 export const metadata: Metadata = {
-  title: { default: 'Atlantic Western | Real Estate Investment Banking & Advisory', template: '%s | Atlantic Western' },
-  description: 'Since 1983, Atlantic Western has delivered boutique real estate investment banking, advisory and brokerage services across Florida.',
+  title: {
+    default: 'Atlantic Western | Real Estate Investment Banking & Advisory',
+    template: '%s | Atlantic Western',
+  },
+  description:
+    'Since 1983, Atlantic Western has delivered boutique real estate investment banking, advisory and brokerage services across Florida — with unmatched expertise in Wellington equestrian, polo, and land development.',
+  generator: 'v0.app',
+  icons: {
+    icon: [
+      { url: '/icon-light-32x32.png', media: '(prefers-color-scheme: light)' },
+      { url: '/icon-dark-32x32.png', media: '(prefers-color-scheme: dark)' },
+      { url: '/icon.svg', type: 'image/svg+xml' },
+    ],
+    apple: '/apple-icon.png',
+  },
 }
 
 export const viewport: Viewport = {
-  themeColor: '#1a2744',
+  colorScheme: 'light',
+  themeColor: '#20304d',
 }
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode
+}>) {
   return (
     <html lang="en" className={`${inter.variable} ${playfair.variable} bg-background`}>
       <body className="antialiased font-sans">
         <SiteHeader />
         {children}
         <SiteFooter />
-        <Analytics />
+        {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
     </html>
   )
