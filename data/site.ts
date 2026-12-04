@@ -1,6 +1,7 @@
 export const site = {
   name: "Atlantic Western",
   legalName: "The Atlantic Western Companies",
+  tagline: "Real Estate Investment Banking & Advisory",
   description: "Boutique real estate advisory firm in Wellington, Florida.",
   phone: "(561) 832-3400",
   email: "bscherer@atlantic-western.com",
@@ -10,6 +11,13 @@ export const site = {
   },
   hours: "Monday – Friday, 9:00 AM – 5:00 PM",
 }
+
+export const navLinks = [
+  { href: "/about", label: "About" },
+  { href: "/services", label: "Services" },
+  { href: "/experience", label: "Experience" },
+  { href: "/offerings", label: "Offerings" },
+]
 
 export const stats = [
   { value: "$3B+", label: "Transactions advised" },
