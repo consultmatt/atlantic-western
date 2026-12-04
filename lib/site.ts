@@ -78,6 +78,41 @@ export const mainNav = [
   { label: 'News', href: '/news' },
 ]
 
+export const offerings = [
+  {
+    slug: 'equestrian-polo-agricultural-land',
+    title: 'Equestrian, Polo & Agricultural Land',
+    href: '/equestrian-polo-agricultural-land',
+    image: '/images/asset-equestrian.png',
+    imageAlt: 'Equestrian estate in Wellington',
+    description: 'Equine estates, polo facilities, and agricultural land throughout Wellington and South Florida.',
+  },
+  {
+    slug: 'florida-office-industrial',
+    title: 'Florida Office & Industrial',
+    href: '/florida-office-industrial',
+    image: '/images/asset-office.png',
+    imageAlt: 'Office building',
+    description: 'Class A and value-add office, flex, and industrial assets across South and Central Florida.',
+  },
+  {
+    slug: 'florida-retail',
+    title: 'Florida Retail',
+    href: '/florida-retail',
+    image: '/images/asset-retail.png',
+    imageAlt: 'Retail center',
+    description: 'Anchored retail centers, net lease, and value-add retail opportunities throughout Florida.',
+  },
+  {
+    slug: 'florida-commercial-development-land',
+    title: 'Commercial & Development Land',
+    href: '/florida-commercial-development-land',
+    image: '/images/asset-land.png',
+    imageAlt: 'Development land',
+    description: 'Development land and commercial sites ready for acquisition or entitlement.',
+  },
+]
+
 export const team = [
   {
     name: 'Brian Scherer',
