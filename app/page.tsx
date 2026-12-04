@@ -100,6 +100,25 @@ export default function HomePage() {
       </section>
 
       <section className="mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-28">
+        <div className="grid gap-14 lg:grid-cols-2 lg:gap-20">
+          <div>
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">Our Firm</p>
+            <h2 className="mt-3 text-balance font-serif text-3xl font-semibold leading-tight text-foreground sm:text-4xl">
+              Institutional discipline. Boutique attention.
+            </h2>
+          </div>
+          <div className="space-y-5 text-pretty leading-relaxed text-muted-foreground">
+            <p>
+              Atlantic Western was founded in 1983 with a simple premise: that sophisticated real estate owners and investors deserve the rigor of a large firm with the focus and accountability of a boutique.
+            </p>
+            <p>
+              Today we advise clients on the acquisition, disposition, financing and management of commercial, land and equestrian real estate throughout Florida — with particular depth in Wellington’s equestrian and polo market.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-28">
         <div className="flex items-end justify-between">
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">Our Practice</p>
@@ -115,23 +134,95 @@ export default function HomePage() {
           {featuredCategories.map((cat) => (
             <Link
               key={cat.assetClass}
-              href={`/experience?assetClass=${cat.assetClass}`}
-              className="group relative overflow-hidden rounded-lg bg-muted"
+              href={`/experience?category=${cat.assetClass}`}
+              className="group relative overflow-hidden rounded-lg border border-border bg-card transition-shadow hover:shadow-lg"
             >
-              <div className="aspect-[4/5]">
+              <div className="relative h-44 overflow-hidden">
                 <Image
-                  src={cat.image || assetClassImages[cat.assetClass] || "/placeholder.svg"}
+                  src={cat.image ?? `/images/asset-${cat.assetClass}.png`}
                   alt={assetClassLabels[cat.assetClass]}
                   fill
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/30 to-transparent" />
               </div>
-              <div className="absolute bottom-0 p-5 text-primary-foreground">
-                <h3 className="font-serif text-xl font-semibold">{assetClassLabels[cat.assetClass]}</h3>
-                <p className="mt-1 text-sm text-primary-foreground/80">{cat.blurb}</p>
+              <div className="p-5">
+                <h3 className="font-serif text-lg font-semibold text-foreground">
+                  {assetClassLabels[cat.assetClass]}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{cat.blurb}</p>
               </div>
             </Link>
+          ))}
+        </div>
+      </section>
+
+      <section className="border-t border-border bg-muted">
+        <div className="mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-24">
+          <div className="flex flex-wrap items-end justify-between gap-6">
+            <div className="max-w-2xl">
+              <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">
+                Selected engagements
+              </p>
+              <h2 className="mt-3 text-balance font-serif text-3xl font-semibold leading-tight text-foreground sm:text-4xl">
+                Landmark transactions
+              </h2>
+            </div>
+            <Link
+              href="/experience"
+              className="inline-flex items-center gap-2 text-sm font-semibold text-primary transition-colors hover:text-accent"
+            >
+              View all transactions
+              <ArrowRight className="size-4" />
+            </Link>
+          </div>
+          <div className="mt-12 grid gap-6 md:grid-cols-3">
+            {spotlight.map((t) => (
+              <Link
+                key={t.slug}
+                href={`/experience/${t.slug}`}
+                className="group flex flex-col overflow-hidden rounded-lg border border-border bg-card transition-shadow hover:shadow-lg"
+              >
+                <div className="relative h-52 overflow-hidden">
+                  <Image
+                    src={t.image || assetClassImages[t.assetClass] || "/placeholder.svg"}
+                    alt={t.title}
+                    fill
+                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                  <span className="absolute left-4 top-4 rounded-full bg-primary/90 px-3 py-1 text-xs font-medium text-primary-foreground">
+                    {assetClassLabels[t.assetClass]}
+                  </span>
+                </div>
+                <div className="flex flex-1 flex-col p-6">
+                  <h3 className="font-serif text-xl font-semibold leading-snug text-foreground">
+                    {t.title}
+                  </h3>
+                  <p className="mt-1 text-sm text-muted-foreground">{t.location}</p>
+                  <p className="mt-3 line-clamp-2 text-sm leading-relaxed text-muted-foreground">
+                    {t.overview}
+                  </p>
+                  {t.value && (
+                    <p className="mt-4 text-sm font-semibold text-accent">{t.value}</p>
+                  )}
+                </div>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-24">
+        <div className="grid gap-8 sm:grid-cols-3">
+          {[
+            { icon: Landmark, title: "Investment Banking Rigor", body: "Debt and equity origination, recapitalizations and valuation advisory backed by decades of experience." },
+            { icon: Building2, title: "Full-Service Brokerage", body: "Acquisition and disposition across office, retail, industrial, land and equestrian assets." },
+            { icon: Award, title: "Court-Appointed Trust", body: "Receivership and workout services trusted by lenders and the judiciary on distressed assets." },
+          ].map((item) => (
+            <div key={item.title} className="rounded-lg border border-border bg-card p-8">
+              <item.icon className="size-8 text-accent" aria-hidden="true" />
+              <h3 className="mt-5 font-serif text-xl font-semibold text-foreground">{item.title}</h3>
+              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{item.body}</p>
+            </div>
           ))}
         </div>
       </section>
