@@ -1,49 +1,77 @@
 import type { Metadata } from "next"
+import { transactions } from "@/lib/transactions"
 import { ServiceDetail } from "@/components/service-detail"
 
 export const metadata: Metadata = {
-  title: "Receiverships",
-  description: "Court-appointed commercial receivership services throughout Florida.",
+  title: "Commercial Receiverships",
+  description:
+    "Four decades of workout advisory, litigation and commercial receivership experience. Brad Scherer is a recognized Florida court-appointed receiver and expert witness in Federal and State Court.",
 }
 
 export default function ReceivershipsPage() {
+  const work = transactions
+    .filter((t) => t.service === "receivership" || t.service === "workout")
+    .slice(0, 6)
+
   return (
     <ServiceDetail
       hero={{
-        eyebrow: "Services",
-        title: "Receiverships",
-        description: "Experienced court-appointed receivers for commercial and equestrian properties.",
-        image: "/images/asset-multifamily.png",
-        imageAlt: "Commercial property",
+        eyebrow: "Commercial Receiverships",
+        title: "The court-appointed receiver lenders and judges rely on",
+        description:
+          "When assets are at risk, we protect the collateral, stabilize operations and recover value — with the creditor's perspective and the operator's hands.",
+        image: "/images/service-receiverships.jpg",
+        imageAlt: "Large industrial warehouse with loading docks in Palm Beach County",
       }}
       intro={{
-        eyebrow: "Court-appointed expertise",
-        heading: "Stabilizing and maximizing value in distressed situations",
+        eyebrow: "40 years of experience",
+        heading: "Workout advisory, litigation and commercial receivership",
         paragraphs: [
-          "We serve as court-appointed receivers for commercial real estate, bringing operational expertise and fiduciary discipline to complex situations.",
-          "Our team has managed properties ranging from office and retail to equestrian facilities and development land.",
+          "Atlantic Western's principals have a 40-year track record delivering specialized workout and commercial receivership services to banks, regulatory agencies, Wall Street-based institutional funds and financial firms — on assets throughout the United States with a primary emphasis in South Florida.",
+          "Our backgrounds as bankers and workout specialists give us a creditor's perspective together with extensive operating experience, allowing us to provide the most cost-effective solutions across retail, office, industrial, land, multi-family and residential development projects.",
+          "Brad Scherer, President of Atlantic Western, is an admitted and recognized expert in commercial real estate matters in both Federal and State Court and an experienced Florida court-appointed receiver — nominated or appointed in more than 20 cases across Broward, Palm Beach, Martin and St. Lucie Counties.",
         ],
       }}
       highlights={[
-        "Rapid stabilization of distressed assets",
-        "Transparent reporting to the court and parties",
-        "Experienced in equestrian and commercial properties",
-        "Coordination with lenders, borrowers, and counsel",
+        "Recognized expert in Federal and State Court proceedings",
+        "Appointed or nominated as receiver in 20+ Florida cases",
+        "Banker and workout backgrounds — a creditor's point of view",
+        "Proven record executing precise court orders and mandates",
       ]}
       capabilities={{
-        eyebrow: "Capabilities",
-        title: "Receivership services",
+        eyebrow: "The benefits of a court-appointed receiver",
+        title: "What Atlantic Western provides when appointed",
         items: [
-          "Property stabilization and operations",
-          "Financial reporting and accounting",
-          "Asset disposition strategies",
-          "Court reporting and compliance",
+          "Protecting collateral from waste or destruction and preserving core value",
+          "Coordinating forensic, audit and traditional accounting with CPA firms",
+          "Managing cash flow to pay critical expenses within approved budgets",
+          "Comprehensive analysis of operations, management and areas of exposure",
+          "Vendor, sub-contractor and employee engagement and supervision",
+          "Identifying and addressing code enforcement and permitting issues",
+          "Preventative and critical maintenance, repairs and construction services",
+          "Development entitlement preservation and commercial tenant build-outs",
+          "Securing deposits, aggressive rent collection and tenant relations",
+          "New tenant leasing, value enhancement and detailed monthly reporting",
         ],
       }}
+      secondaryImage={{
+        src: "/images/service-receiverships-condo.jpg",
+        alt: "Luxury high-rise condominium tower at dusk in Palm Beach County",
+        caption:
+          "Engaged by Scotia Bank on a $119mm foreclosure of a 420-unit condominium — Atlantic Western secured title, served on the Condo Board, repositioned the asset and assisted the lender's bulk-sale recovery.",
+      }}
+      work={{
+        eyebrow: "Representative work",
+        title: "Selected receivership & workout engagements",
+        viewAllHref: "/experience",
+        viewAllLabel: "View all experience",
+        transactions: work,
+      }}
       cta={{
-        eyebrow: "Engagement",
-        title: "Discuss a potential receivership",
-        description: "Contact us confidentially to discuss how we can assist.",
+        eyebrow: "Facing a distressed asset or litigation?",
+        title: "Engage a proven Florida court-appointed receiver",
+        description:
+          "Atlantic Western brings the legal knowledge, operating experience and creditor perspective to protect collateral, stabilize assets and recover value.",
       }}
     />
   )
