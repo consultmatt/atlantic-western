@@ -13,6 +13,10 @@ export const metadata: Metadata = {
   description: 'Since 1983, Atlantic Western has delivered boutique real estate investment banking, advisory and brokerage services across Florida.',
 }
 
+export const viewport: Viewport = {
+  themeColor: '#1a2744',
+}
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${inter.variable} ${playfair.variable} bg-background`}>
@@ -20,6 +24,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SiteHeader />
         {children}
         <SiteFooter />
+        <Analytics />
       </body>
     </html>
   )

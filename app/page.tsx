@@ -28,7 +28,6 @@ const featuredCategories: { assetClass: AssetClass; blurb: string; image?: strin
   },
 ]
 
-// Transactions to feature in the rotating hero, in display order.
 const heroSlugs = [
   "windsome-farms-80-acre",
   "travieso-polo-farm-south-forty",
@@ -54,7 +53,6 @@ export default function HomePage() {
 
   return (
     <main>
-      {/* Hero */}
       <section className="relative isolate min-h-[36rem] overflow-hidden">
         <HeroCarousel slides={heroSlides} />
         <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/70 to-primary/30" />
@@ -90,7 +88,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Stats */}
       <section className="border-b border-border bg-card">
         <div className="mx-auto grid max-w-7xl grid-cols-2 px-6 lg:grid-cols-4 lg:px-8">
           {stats.map((stat) => (
@@ -101,6 +98,45 @@ export default function HomePage() {
           ))}
         </div>
       </section>
+
+      <section className="mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-28">
+        <div className="flex items-end justify-between">
+          <div>
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">Our Practice</p>
+            <h2 className="mt-3 font-serif text-3xl font-semibold text-foreground sm:text-4xl">
+              Expertise across asset classes
+            </h2>
+          </div>
+          <Link href="/services" className="hidden items-center gap-2 text-sm font-semibold text-primary hover:text-accent sm:inline-flex">
+            All services <ArrowRight className="size-4" />
+          </Link>
+        </div>
+        <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          {featuredCategories.map((cat) => (
+            <Link
+              key={cat.assetClass}
+              href={`/experience?assetClass=${cat.assetClass}`}
+              className="group relative overflow-hidden rounded-lg bg-muted"
+            >
+              <div className="aspect-[4/5]">
+                <Image
+                  src={cat.image || assetClassImages[cat.assetClass] || "/placeholder.svg"}
+                  alt={assetClassLabels[cat.assetClass]}
+                  fill
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/30 to-transparent" />
+              </div>
+              <div className="absolute bottom-0 p-5 text-primary-foreground">
+                <h3 className="font-serif text-xl font-semibold">{assetClassLabels[cat.assetClass]}</h3>
+                <p className="mt-1 text-sm text-primary-foreground/80">{cat.blurb}</p>
+              </div>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <CtaBand />
     </main>
   )
 }

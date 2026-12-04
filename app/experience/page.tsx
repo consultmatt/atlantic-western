@@ -1,32 +1,28 @@
-import type { Metadata } from "next";
-import CtaBand from "@/components/CtaBand";
-import ExperienceBrowser, { ExperienceGrid } from "@/components/ExperienceBrowser";
-import { Suspense } from "react";
-import { PageHero } from "@/components/ui";
-import { properties } from "@/data/properties";
+import type { Metadata } from "next"
+import { PageHero } from "@/components/page-hero"
+import { ExperienceExplorer } from "@/components/experience-explorer"
+import { CtaBand } from "@/components/cta-band"
 
 export const metadata: Metadata = {
   title: "Experience",
-  description:
-    "Active offerings and completed transactions across office, retail, industrial and land & development.",
-};
+  description: "Selected transactions and assignments across equestrian, land, commercial and industrial real estate throughout Florida.",
+}
 
 export default function ExperiencePage() {
   return (
-    <>
+    <main>
       <PageHero
-        eyebrow="Experience"
-        title="A track record built one transaction at a time"
-        intro="Explore our active offerings and a selection of completed transactions across office, retail, industrial and land & development."
+        eyebrow="Track Record"
+        title="Experience that speaks for itself"
+        description="A selection of assignments spanning more than four decades and billions in transaction value across Florida."
+        image="/images/asset-equestrian.png"
+        imageAlt="Equestrian estate"
       />
-      <section className="bg-white py-16 lg:py-24">
-        <div className="mx-auto max-w-7xl px-6 lg:px-10">
-          <Suspense fallback={<ExperienceGrid properties={properties} />}>
-            <ExperienceBrowser properties={properties} />
-          </Suspense>
-        </div>
-      </section>
-      <CtaBand />
-    </>
-  );
+      <ExperienceExplorer />
+      <CtaBand
+        eyebrow="Your asset"
+        title="Let's discuss how our experience translates to your outcome"
+      />
+    </main>
+  )
 }
