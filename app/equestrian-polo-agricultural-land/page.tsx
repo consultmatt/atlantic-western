@@ -1,23 +1,16 @@
 import type { Metadata } from "next"
-import { PageHero } from "@/components/page-hero"
-import { CtaBand } from "@/components/cta-band"
+import { notFound } from "next/navigation"
+import { offerings } from "@/lib/site"
+import { OfferingDetail } from "@/components/offering-detail"
 
-export const metadata: Metadata = { title: "Equestrian, Polo & Agricultural Land" }
+const offering = offerings.find((o) => o.slug === "equestrian-polo-agricultural-land")
+
+export const metadata: Metadata = {
+  title: "Equestrian, Polo & Agricultural Land",
+  description: "Equestrian, polo, and agricultural land opportunities in Wellington and South Florida.",
+}
 
 export default function EquestrianOfferingsPage() {
-  return (
-    <main>
-      <PageHero
-        eyebrow="Offerings"
-        title="Equestrian, Polo & Agricultural Land"
-        description="Current opportunities in Wellington and throughout South Florida."
-        image="/images/asset-equestrian.png"
-        imageAlt="Equestrian estate"
-      />
-      <section className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
-        <p className="text-muted-foreground">Listings will appear here.</p>
-      </section>
-      <CtaBand eyebrow="Off-market" title="Many opportunities are available off-market" />
-    </main>
-  )
+  if (!offering) notFound()
+  return <OfferingDetail offering={offering} />
 }
