@@ -1,4 +1,15 @@
 export type Status = "Active Offering" | "Sold" | "Off Market"
+export type Category = "Equestrian" | "Land" | "Retail" | "Office" | "Industrial" | "Multifamily" | "Hospitality"
+
+export const categories: Category[] = [
+  "Equestrian",
+  "Land",
+  "Retail",
+  "Office",
+  "Industrial",
+  "Multifamily",
+  "Hospitality",
+]
 
 export interface Property {
   id: string
@@ -6,7 +17,7 @@ export interface Property {
   title: string
   summary: string
   location: string
-  category: string
+  category: Category
   status: Status
   price?: string
   size?: string
@@ -23,4 +34,8 @@ export function getPropertyBySlug(slug: string) {
 
 export function getRelatedProperties(property: Property) {
   return properties.filter((p) => p.slug !== property.slug).slice(0, 3)
+}
+
+export function getActiveOfferings() {
+  return properties.filter((p) => p.status === "Active Offering")
 }
