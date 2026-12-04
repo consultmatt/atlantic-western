@@ -1,11 +1,13 @@
 import type { Metadata } from "next"
+import { news } from "@/lib/site"
 import { PageHero } from "@/components/page-hero"
-import { NewsGrid } from "@/components/news-grid"
 import { CtaBand } from "@/components/cta-band"
+import { NewsGrid } from "@/components/news-grid"
 
 export const metadata: Metadata = {
-  title: "News",
-  description: "Recent transactions, market insights, and firm announcements from Atlantic Western.",
+  title: "Company News",
+  description:
+    "Land reports, press releases and media coverage from Atlantic Western across Florida commercial, land and equestrian real estate.",
 }
 
 export default function NewsPage() {
@@ -13,13 +15,18 @@ export default function NewsPage() {
     <main>
       <PageHero
         eyebrow="Insights & Announcements"
-        title="News from the firm"
-        description="Transaction announcements, market commentary, and firm updates."
+        title="Company News"
+        description="Our acclaimed Wellington Land Report, firm milestones and media coverage from across our Florida practice."
       />
-      <NewsGrid />
+
+      <section className="mx-auto max-w-7xl px-6 py-16 lg:px-8 lg:py-24">
+        <NewsGrid items={news} />
+      </section>
+
       <CtaBand
-        eyebrow="Press"
-        title="For press inquiries or to discuss a transaction"
+        eyebrow="Media & inquiries"
+        title="Get in touch with our team"
+        description="For press inquiries or to discuss a transaction, reach out and we'll respond promptly."
       />
     </main>
   )
