@@ -1,3 +1,5 @@
+export type Status = "Active Offering" | "Sold" | "Off Market"
+
 export interface Property {
   id: string
   slug: string
@@ -5,7 +7,7 @@ export interface Property {
   summary: string
   location: string
   category: string
-  status: string
+  status: Status
   price?: string
   size?: string
   images: { src: string; alt: string }[]
