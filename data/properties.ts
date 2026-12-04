@@ -1,0 +1,24 @@
+export interface Property {
+  id: string
+  slug: string
+  title: string
+  summary: string
+  location: string
+  category: string
+  status: string
+  price?: string
+  size?: string
+  images: { src: string; alt: string }[]
+  highlights: string[]
+  fullDescription: string[]
+}
+
+export const properties: Property[] = []
+
+export function getPropertyBySlug(slug: string) {
+  return properties.find((p) => p.slug === slug)
+}
+
+export function getRelatedProperties(property: Property) {
+  return properties.filter((p) => p.slug !== property.slug).slice(0, 3)
+}
