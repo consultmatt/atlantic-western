@@ -12,13 +12,16 @@ export function PageHero({ eyebrow, title, description, image, imageAlt }: PageH
   return (
     <section className="relative isolate overflow-hidden bg-primary text-primary-foreground">
       {image && (
-        <Image
-          src={image}
-          alt={imageAlt || ""}
-          fill
-          className="object-cover opacity-30"
-          priority
-        />
+        <>
+          <Image
+            src={image}
+            alt={imageAlt || ""}
+            fill
+            className="object-cover opacity-40"
+            priority
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/60 to-primary/30" />
+        </>
       )}
       <div className="relative mx-auto max-w-7xl px-6 py-24 lg:px-8 lg:py-32">
         {eyebrow && (
