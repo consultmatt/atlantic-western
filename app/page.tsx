@@ -1,135 +1,106 @@
-import Image from "next/image";
-import Link from "next/link";
-import CtaBand from "@/components/CtaBand";
-import PropertyCard from "@/components/PropertyCard";
-import { Arrow, ButtonLink, Eyebrow, SectionHeading } from "@/components/ui";
-import { getFeaturedProperties } from "@/data/properties";
-import { services, site, stats } from "@/data/site";
+import Link from "next/link"
+import Image from "next/image"
+import { ArrowRight, Award, Building2, Landmark, Trophy } from "lucide-react"
+import { site } from "@/lib/site"
+import { transactions, assetClassLabels, assetClassImages, type AssetClass } from "@/lib/transactions"
+import { CtaBand } from "@/components/cta-band"
+import { HeroCarousel, type HeroSlide } from "@/components/hero-carousel"
 
-export default function Home() {
-  const featured = getFeaturedProperties();
+const stats = [
+  { value: "$3B+", label: "In transactions advised" },
+  { value: "40+", label: "Years of Florida expertise" },
+  { value: "$800M+", label: "Land assignments completed" },
+  { value: "#1", label: "Wellington land brokerage" },
+]
+
+const featuredCategories: { assetClass: AssetClass; blurb: string; image?: string }[] = [
+  { assetClass: "equestrian", blurb: "Equine estates & polo facilities in Wellington and beyond." },
+  { assetClass: "land", blurb: "Entitlement, repositioning and disposition of development land." },
+  {
+    assetClass: "retail",
+    blurb: "Anchored centers, net lease and value-add repositioning.",
+    image: "/images/transaction-hillsboro-square-retail-center.png",
+  },
+  {
+    assetClass: "office",
+    blurb: "Class A and value-add office across South Florida.",
+    image: "/images/transaction-reflections-office-towers.png",
+  },
+]
+
+// Transactions to feature in the rotating hero, in display order.
+const heroSlugs = [
+  "windsome-farms-80-acre",
+  "travieso-polo-farm-south-forty",
+  "villa-gubbio-palm-beach-polo",
+]
+
+export default function HomePage() {
+  const spotlightSlugs = ["windsome-farms-80-acre", "lennar-corporate-center", "palm-beach-equine-sports-complex"]
+  const spotlight = spotlightSlugs
+    .map((slug) => transactions.find((t) => t.slug === slug))
+    .filter((t): t is (typeof transactions)[number] => Boolean(t))
+
+  const heroSlides: HeroSlide[] = heroSlugs
+    .map((slug) => transactions.find((t) => t.slug === slug))
+    .filter((t): t is (typeof transactions)[number] => Boolean(t))
+    .map((t) => ({
+      slug: t.slug,
+      title: t.title,
+      location: t.location,
+      value: t.value,
+      image: t.image || assetClassImages[t.assetClass] || "/placeholder.svg",
+    }))
 
   return (
-    <>
+    <main>
       {/* Hero */}
-      <section className="relative isolate flex min-h-[calc(100svh-5rem)] items-end overflow-hidden bg-navy-950">
-        <Image
-          src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=2400&q=80"
-          alt="City skyline at dusk"
-          fill
-          priority
-          sizes="100vw"
-          className="-z-10 object-cover opacity-55"
-        />
-        <div
-          aria-hidden
-          className="absolute inset-0 -z-10 bg-gradient-to-t from-navy-950 via-navy-950/60 to-navy-950/20"
-        />
-        <div className="mx-auto w-full max-w-7xl px-6 pb-20 pt-32 lg:px-10 lg:pb-28">
-          <Eyebrow light>{site.tagline}</Eyebrow>
-          <h1 className="mt-7 max-w-4xl font-serif text-5xl font-medium leading-[1.02] text-white sm:text-6xl lg:text-[5.25rem]">
-            Institutional judgment.
-            <br />
-            <em className="font-normal text-white/80">Boutique attention.</em>
-          </h1>
-          <p className="mt-8 max-w-xl text-lg leading-relaxed text-white/75">
-            We advise owners, investors and developers on the acquisition, disposition and
-            capitalization of office, retail, industrial and land assets.
-          </p>
-          <div className="mt-10 flex flex-wrap gap-4">
-            <ButtonLink href="/offerings" variant="light">
-              View Current Offerings <Arrow />
-            </ButtonLink>
-            <Link
-              href="/experience"
-              className="inline-flex items-center gap-3 px-2 py-4 text-[12px] font-semibold uppercase tracking-[0.16em] text-white/80 transition-colors hover:text-white"
-            >
-              Our Track Record <Arrow />
-            </Link>
+      <section className="relative isolate min-h-[36rem] overflow-hidden">
+        <HeroCarousel slides={heroSlides} />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/70 to-primary/30" />
+        <div className="relative z-20 mx-auto max-w-7xl px-6 py-32 lg:px-8 lg:py-44">
+          <div className="max-w-2xl">
+            <p className="text-sm font-semibold uppercase tracking-[0.25em] text-accent">
+              Est. {site.established} &middot; Wellington, Florida
+            </p>
+            <h1 className="mt-5 text-balance font-serif text-4xl font-semibold leading-[1.1] text-primary-foreground sm:text-5xl lg:text-6xl">
+              Large-firm expertise. Boutique focus.
+            </h1>
+            <p className="mt-6 max-w-xl text-pretty text-lg leading-relaxed text-primary-foreground/80">
+              Atlantic Western is a boutique real estate advisory firm delivering
+              institutional-grade brokerage, investment banking and real asset management
+              services across commercial, land and equestrian real estate throughout Florida.
+            </p>
+            <div className="mt-9 flex flex-col gap-4 sm:flex-row">
+              <Link
+                href="/contact"
+                className="inline-flex items-center justify-center gap-2 rounded-md bg-accent px-7 py-3.5 text-sm font-semibold text-accent-foreground transition-colors hover:bg-accent/90"
+              >
+                Start a Conversation
+                <ArrowRight className="size-4" />
+              </Link>
+              <Link
+                href="/experience"
+                className="inline-flex items-center justify-center gap-2 rounded-md border border-primary-foreground/30 bg-primary-foreground/5 px-7 py-3.5 text-sm font-semibold text-primary-foreground backdrop-blur transition-colors hover:bg-primary-foreground/15"
+              >
+                View Our Track Record
+              </Link>
+            </div>
           </div>
         </div>
       </section>
 
-      {/* Stats bar */}
-      <section aria-label="Firm statistics" className="border-b border-line bg-white">
-        <dl className="mx-auto grid max-w-7xl grid-cols-2 px-6 lg:grid-cols-4 lg:px-10">
-          {stats.map((s, i) => (
-            <div
-              key={s.label}
-              className={`py-10 lg:py-14 ${i % 2 === 1 ? "border-l border-line pl-6" : ""} ${
-                i > 1 ? "border-t border-line lg:border-t-0" : ""
-              } ${i > 0 ? "lg:border-l lg:border-line lg:pl-10" : ""}`}
-            >
-              <dd className="font-serif text-5xl font-medium text-navy-900 lg:text-6xl">
-                {s.value}
-              </dd>
-              <dt className="mt-3 text-[11px] font-semibold uppercase tracking-[0.2em] text-muted">
-                {s.label}
-              </dt>
+      {/* Stats */}
+      <section className="border-b border-border bg-card">
+        <div className="mx-auto grid max-w-7xl grid-cols-2 px-6 lg:grid-cols-4 lg:px-8">
+          {stats.map((stat) => (
+            <div key={stat.label} className="px-4 py-10 text-center">
+              <p className="font-serif text-3xl font-semibold text-primary sm:text-4xl">{stat.value}</p>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{stat.label}</p>
             </div>
           ))}
-        </dl>
-      </section>
-
-      {/* Featured properties */}
-      <section className="bg-ivory py-24 lg:py-32">
-        <div className="mx-auto max-w-7xl px-6 lg:px-10">
-          <div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
-            <SectionHeading
-              eyebrow="Featured Properties"
-              title="Select opportunities currently in market"
-              intro="A curated selection of active offerings across our core sectors."
-            />
-            <Link
-              href="/experience"
-              className="group inline-flex shrink-0 items-center gap-2 text-[12px] font-semibold uppercase tracking-[0.16em] text-navy-900"
-            >
-              View All Experience
-              <Arrow className="transition-transform group-hover:translate-x-1" />
-            </Link>
-          </div>
-          <ul className="mt-14 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-            {featured.map((p) => (
-              <li key={p.id}>
-                <PropertyCard property={p} />
-              </li>
-            ))}
-          </ul>
         </div>
       </section>
-
-      {/* Services */}
-      <section className="bg-white py-24 lg:py-32">
-        <div className="mx-auto grid max-w-7xl gap-16 px-6 lg:grid-cols-12 lg:px-10">
-          <div className="lg:col-span-4">
-            <div className="lg:sticky lg:top-32">
-              <SectionHeading
-                eyebrow="Services"
-                title="Advisory across the capital stack"
-                intro="Senior-level attention on every assignment, supported by rigorous underwriting and a national network of capital."
-              />
-              <div className="mt-10">
-                <ButtonLink href="/about" variant="outline">
-                  About the Firm <Arrow />
-                </ButtonLink>
-              </div>
-            </div>
-          </div>
-          <ol className="grid gap-px border border-line bg-line sm:grid-cols-2 lg:col-span-8">
-            {services.map((s, i) => (
-              <li key={s.title} className="bg-white p-10">
-                <span className="font-serif text-lg text-brass">
-                  {String(i + 1).padStart(2, "0")}
-                </span>
-                <h3 className="mt-6 font-serif text-3xl font-medium text-navy-900">{s.title}</h3>
-                <p className="mt-4 leading-relaxed text-muted">{s.body}</p>
-              </li>
-            ))}
-          </ol>
-        </div>
-      </section>
-
-      <CtaBand />
-    </>
-  );
+    </main>
+  )
 }
