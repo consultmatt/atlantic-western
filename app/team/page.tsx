@@ -69,7 +69,7 @@ export default function TeamPage() {
               <div className="lg:col-span-3">
                 <h2 className="font-serif text-3xl font-semibold text-foreground">{member.name}</h2>
                 <p className="mt-1 text-sm font-semibold uppercase tracking-wider text-accent">{member.title}</p>
-                <ExpandableBio bio={member.bio} />
+                <ExpandableBio intro={member.bio} paragraphs={member.fullBio} />
                 {member.focus && member.focus.length > 0 && (
                   <div className="mt-6 flex flex-wrap gap-2">
                     {member.focus.map((f) => (
