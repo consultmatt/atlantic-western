@@ -1,50 +1,71 @@
 import type { Metadata } from "next"
+import { transactions } from "@/lib/transactions"
 import { ServiceDetail } from "@/components/service-detail"
-import { services } from "@/lib/site"
 
 export const metadata: Metadata = {
   title: "Asset Management",
-  description: services.find(s => s.slug === "asset-management")?.summary || "Asset management services",
+  description:
+    "Atlantic Western builds and executes comprehensive asset management plans for financial institutions, government agencies, funds and private owners across the United States.",
 }
 
 export default function AssetManagementPage() {
+  const work = transactions
+    .filter((t) => t.service === "management" || t.service === "finance")
+    .slice(0, 6)
+
   return (
     <ServiceDetail
       hero={{
-        eyebrow: "Services",
-        title: "Asset Management",
-        description: "Institutional-grade oversight and reporting for commercial and equestrian real estate portfolios.",
-        image: "/images/asset-office.png",
-        imageAlt: "Office building",
+        eyebrow: "Asset Management",
+        title: "Protecting and compounding value across every asset class",
+        description:
+          "Institutional-grade strategy meets hands-on execution — turning underperforming real estate into optimized, disposition-ready assets.",
+        image: "/images/transaction-lennar-corporate-center.png",
+        imageAlt: "Aerial view of the Lennar Corporate Center, a four-building office park in Miami, Florida",
       }}
       intro={{
-        eyebrow: "Fiduciary discipline",
-        heading: "Protecting and enhancing asset value",
+        eyebrow: "A depth of experience",
+        heading: "A strategic approach to providing solutions",
         paragraphs: [
-          "Our asset management practice provides institutional-quality reporting, budgeting, and strategic planning for owners and investors.",
-          "We combine local market knowledge with rigorous financial oversight to maximize returns while preserving capital.",
+          "Atlantic Western's particular expertise is the formation and implementation of comprehensive asset management plans, developed over many years working directly with financial institutions, government agencies, Wall Street-based bulk portfolio owners and individual owners of real estate assets throughout the United States.",
+          "We begin each assignment by carefully determining how best to deploy our skills, services and expertise to generate expedient, cost-effective solutions — aligning every decision with our client's investment objectives.",
         ],
       }}
       highlights={[
-        "Monthly and quarterly reporting packages",
-        "Budget preparation and variance analysis",
-        "Capital expenditure planning",
-        "Lease administration and tenant relations",
+        "Decades advising banks, agencies, funds and private owners nationwide",
+        "A creditor's perspective combined with deep operating experience",
+        "Plans built for both value enhancement and capital recovery",
+        "Senior principals engaged directly on every mandate",
       ]}
       capabilities={{
-        eyebrow: "Capabilities",
-        title: "What we deliver",
+        eyebrow: "What we deliver",
+        title: "Asset management services",
         items: [
-          "Portfolio performance reporting",
-          "Property-level budgeting",
-          "CapEx project management",
-          "Investor communications",
+          "Asset Stabilization & Acquisition",
+          "Increased Cash Flow & Value Enhancement",
+          "Receiver Services",
+          "Litigation Management",
+          "Disposition & Capital Recovery",
+          "Debt & Equity Restructurings",
         ],
       }}
+      testimonial={{
+        quote:
+          "The Atlantic Western team played a significant role in maximizing the returns of this multi-million dollar real estate loan and OREO portfolio. At PNC we firmly believe in the value of outsourcing key real estate investment matters to experts who understand the various geographic and special dynamic needs of each real estate asset.",
+        attribution: "PNC Bank",
+      }}
+      work={{
+        eyebrow: "Representative work",
+        title: "Assets we have managed and repositioned",
+        viewAllHref: "/experience",
+        viewAllLabel: "View all experience",
+        transactions: work,
+      }}
       cta={{
-        eyebrow: "Next step",
-        title: "Discuss your portfolio",
-        description: "Contact us to learn how we can support your asset management needs.",
+        eyebrow: "Have a portfolio or asset to optimize?",
+        title: "Put an institutional asset management team to work",
+        description:
+          "From stabilization and value enhancement to disposition and capital recovery, Atlantic Western designs and executes the plan that maximizes your return.",
       }}
     />
   )
