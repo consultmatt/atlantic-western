@@ -1,38 +1,29 @@
-import type { Metadata } from "next";
-import CtaBand from "@/components/CtaBand";
-import PropertyCard from "@/components/PropertyCard";
-import { PageHero } from "@/components/ui";
-import { getActiveOfferings } from "@/data/properties";
+import type { Metadata } from "next"
+import { PageHero } from "@/components/page-hero"
+import { OfferingListings } from "@/components/offering-listings"
+import { CtaBand } from "@/components/cta-band"
 
 export const metadata: Metadata = {
   title: "Offerings",
-  description: "Commercial real estate opportunities currently offered by the firm.",
-};
+  description: "Current and recent commercial real estate offerings from Atlantic Western.",
+}
 
 export default function OfferingsPage() {
-  const offerings = getActiveOfferings();
   return (
-    <>
+    <main>
       <PageHero
-        eyebrow="Current Offerings"
-        title="Opportunities currently in market"
-        intro="Contact our team to request an offering memorandum, financial package or property tour. Additional off-market opportunities are available to qualified investors."
+        eyebrow="Current Opportunities"
+        title="Properties available for acquisition"
+        description="A selection of on-market and off-market opportunities across equestrian, land, and commercial real estate."
+        image="/images/asset-land.png"
+        imageAlt="Development land"
       />
-      <section className="bg-white py-16 lg:py-24">
-        <div className="mx-auto max-w-7xl px-6 lg:px-10">
-          <p className="border-b border-line pb-6 text-sm text-muted">
-            {offerings.length} active offerings
-          </p>
-          <ul className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-            {offerings.map((p, i) => (
-              <li key={p.id}>
-                <PropertyCard property={p} priority={i < 3} />
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
-      <CtaBand />
-    </>
-  );
+      <OfferingListings />
+      <CtaBand
+        eyebrow="Off-market"
+        title="Many of our best opportunities never reach the market"
+        description="Contact us to discuss acquisition criteria or a property you'd like to sell."
+      />
+    </main>
+  )
 }
