@@ -42,7 +42,7 @@ export default function ServicesPage() {
                   href={href}
                   className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-primary transition-colors hover:text-accent"
                 >
-                  {"href" in service && service.href ? "Learn more" : "Contact Us"}
+                  {"href" in service && service.href ? "Learn more" : "Discuss an engagement"}
                   <ArrowRight className="size-4" />
                 </Link>
               </div>
