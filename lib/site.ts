@@ -86,6 +86,28 @@ export const offerings = [
     image: '/images/asset-equestrian.png',
     imageAlt: 'Equestrian estate in Wellington',
     description: 'Equine estates, polo facilities, and agricultural land throughout Wellington and South Florida.',
+    intro: 'A selection of equestrian, polo, and agricultural properties Atlantic Western has represented.',
+    listings: [
+      {
+        name: 'Windsome Farms',
+        address: 'Wellington, FL',
+        description: '80-acre equestrian complex with polo fields, barns, and residences.',
+        salePrice: '$17,450,000',
+        status: 'Sold',
+      },
+      {
+        name: 'Travieso Polo Farm',
+        address: 'Wellington, FL',
+        description: 'Polo facility with multiple fields and supporting infrastructure.',
+        status: 'Sold',
+      },
+      {
+        name: 'Villa Gubbio',
+        address: 'Palm Beach Polo, Wellington, FL',
+        description: 'Equestrian estate with residence and polo facilities.',
+        status: 'Sold',
+      },
+    ],
   },
   {
     slug: 'florida-office-industrial',
@@ -94,6 +116,29 @@ export const offerings = [
     image: '/images/asset-office.png',
     imageAlt: 'Office building',
     description: 'Class A and value-add office, flex, and industrial assets across South and Central Florida.',
+    intro: 'Representative office, flex, and industrial assets marketed for sale and lease.',
+    listings: [
+      {
+        name: 'Pompano Industrial Complex',
+        address: '601 NW 12th Ave, Pompano Beach, FL',
+        description: 'Three contiguous industrial buildings totaling 76,764 SF.',
+        salePrice: '$5,500,000',
+        leaseRate: '$5.50 PSF NNN',
+        status: 'Off Market',
+      },
+      {
+        name: 'Bank of America Office',
+        address: 'West Palm Beach, FL',
+        description: 'Class A office building.',
+        status: 'Sold',
+      },
+      {
+        name: 'Lennar Corporate Center',
+        address: 'Palm Beach County, FL',
+        description: 'Corporate office campus.',
+        status: 'Sold',
+      },
+    ],
   },
   {
     slug: 'florida-retail',
@@ -102,6 +147,21 @@ export const offerings = [
     image: '/images/asset-retail.png',
     imageAlt: 'Retail center',
     description: 'Anchored retail centers, net lease, and value-add retail opportunities throughout Florida.',
+    intro: 'Retail and net lease assets Atlantic Western has represented.',
+    listings: [
+      {
+        name: 'Hillsboro Square',
+        address: 'Deerfield Beach, FL',
+        description: 'Anchored retail center.',
+        status: 'Sold',
+      },
+      {
+        name: 'Worth Plaza',
+        address: 'Palm Beach County, FL',
+        description: 'Neighborhood retail center.',
+        status: 'Sold',
+      },
+    ],
   },
   {
     slug: 'florida-commercial-development-land',
@@ -110,6 +170,21 @@ export const offerings = [
     image: '/images/asset-land.png',
     imageAlt: 'Development land',
     description: 'Development land and commercial sites ready for acquisition or entitlement.',
+    intro: 'Development land and commercial sites Atlantic Western has advised on.',
+    listings: [
+      {
+        name: '225 Acres Development Land',
+        address: 'Palm Beach County, FL',
+        description: 'Development land opportunity.',
+        status: 'Sold',
+      },
+      {
+        name: 'Wellington Development Land',
+        address: 'Wellington, FL',
+        description: 'Development tract in Wellington.',
+        status: 'Sold',
+      },
+    ],
   },
 ]
 
