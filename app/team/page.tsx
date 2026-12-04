@@ -1,6 +1,6 @@
 import type { Metadata } from "next"
 import Image from "next/image"
-import { site } from "@/lib/site"
+import { team } from "@/lib/site"
 import { PageHero } from "@/components/page-hero"
 import { ExpandableBio } from "@/components/expandable-bio"
 import { CtaBand } from "@/components/cta-band"
@@ -22,7 +22,7 @@ export default function TeamPage() {
       />
       <section className="mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-28">
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-3">
-          {site.team.map((member) => (
+          {team.map((member) => (
             <div key={member.name} className="rounded-lg border border-border bg-card p-8">
               <div className="aspect-square w-32 overflow-hidden rounded-full bg-muted">
                 {member.image && (
