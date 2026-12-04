@@ -1,10 +1,10 @@
 import type { Metadata } from "next"
 import { ServiceDetail } from "@/components/service-detail"
-import { site } from "@/lib/site"
+import { services } from "@/lib/site"
 
 export const metadata: Metadata = {
   title: "Asset Management",
-  description: site.services.find(s => s.slug === "asset-management")?.summary || "Asset management services",
+  description: services.find(s => s.slug === "asset-management")?.summary || "Asset management services",
 }
 
 export default function AssetManagementPage() {
