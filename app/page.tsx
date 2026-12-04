@@ -76,7 +76,7 @@ export default function HomePage() {
                 href="/contact"
                 className="inline-flex items-center justify-center gap-2 rounded-md bg-accent px-7 py-3.5 text-sm font-semibold text-accent-foreground transition-colors hover:bg-accent/90"
               >
-                Start a Conversation
+                Contact Us
                 <ArrowRight className="size-4" />
               </Link>
               <Link
