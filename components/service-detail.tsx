@@ -117,7 +117,111 @@ export function ServiceDetail({
         </div>
       </section>
 
-      {/* Capabilities and rest of component continue as in original */}
+      {/* Capabilities */}
+      <section className="border-y border-border bg-secondary/40">
+        <div className="mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-28">
+          <div className="grid gap-12 lg:grid-cols-2 lg:gap-16">
+            <div>
+              <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">
+                {capabilities.eyebrow}
+              </p>
+              <h2 className="mt-3 text-balance font-serif text-3xl font-semibold leading-tight text-foreground sm:text-4xl">
+                {capabilities.title}
+              </h2>
+            </div>
+            <ul className="space-y-3">
+              {capabilities.items.map((item) => (
+                <li key={item} className="flex items-start gap-3">
+                  <CheckCircle2 className="mt-0.5 size-5 shrink-0 text-accent" aria-hidden="true" />
+                  <span className="leading-relaxed text-foreground">{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      {secondaryImage && (
+        <section className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
+          <div className="overflow-hidden rounded-lg">
+            <Image
+              src={secondaryImage.src}
+              alt={secondaryImage.alt}
+              width={1200}
+              height={600}
+              className="h-auto w-full object-cover"
+            />
+          </div>
+          {secondaryImage.caption && (
+            <p className="mt-3 text-center text-sm text-muted-foreground">{secondaryImage.caption}</p>
+          )}
+        </section>
+      )}
+
+      {testimonial && (
+        <section className="bg-primary text-primary-foreground">
+          <div className="mx-auto max-w-4xl px-6 py-20 text-center lg:py-28">
+            <blockquote className="font-serif text-2xl font-medium leading-relaxed sm:text-3xl">
+              &ldquo;{testimonial.quote}&rdquo;
+            </blockquote>
+            <p className="mt-6 text-sm font-semibold uppercase tracking-wider text-accent">
+              {testimonial.attribution}
+            </p>
+          </div>
+        </section>
+      )}
+
+      {work && work.transactions.length > 0 && (
+        <section className="mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-28">
+          <div className="flex items-end justify-between">
+            <div>
+              <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">
+                {work.eyebrow}
+              </p>
+              <h2 className="mt-3 font-serif text-3xl font-semibold text-foreground sm:text-4xl">
+                {work.title}
+              </h2>
+            </div>
+            <Link
+              href={work.viewAllHref}
+              className="hidden items-center gap-2 text-sm font-semibold text-primary hover:text-accent sm:inline-flex"
+            >
+              {work.viewAllLabel}
+              <ArrowRight className="size-4" />
+            </Link>
+          </div>
+          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {work.transactions.slice(0, 3).map((t) => (
+              <Link
+                key={t.slug}
+                href={`/experience/${t.slug}`}
+                className="group overflow-hidden rounded-lg border border-border bg-card transition-shadow hover:shadow-lg"
+              >
+                <div className="aspect-[16/10] overflow-hidden bg-muted">
+                  <Image
+                    src={t.image || assetClassImages[t.assetClass] || "/placeholder.svg"}
+                    alt={t.title}
+                    width={600}
+                    height={375}
+                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                </div>
+                <div className="p-5">
+                  <p className="text-xs font-semibold uppercase tracking-wider text-accent">
+                    {assetClassLabels[t.assetClass]}
+                  </p>
+                  <h3 className="mt-1 font-serif text-lg font-semibold text-foreground group-hover:text-primary">
+                    {t.title}
+                  </h3>
+                  <p className="mt-1 text-sm text-muted-foreground">{t.location}</p>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
+
+      <CtaBand eyebrow={cta.eyebrow} title={cta.title} description={cta.description} />
     </main>
   )
 }
