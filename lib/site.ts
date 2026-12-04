@@ -78,64 +78,79 @@ export const mainNav = [
   { label: 'News', href: '/news' },
 ]
 
-export const offerings = [
-  {
-    slug: 'equestrian-polo-agricultural-land',
-    title: 'Equestrian, Polo & Agricultural Land',
-    href: '/equestrian-polo-agricultural-land',
-    image: '/images/asset-equestrian.png',
-    imageAlt: 'Equestrian estate in Wellington',
-    description: 'Equine estates, polo facilities, and agricultural land throughout Wellington and South Florida.',
-    intro: 'A selection of equestrian, polo, and agricultural properties Atlantic Western has represented.',
-    listings: [
-      {
-        name: 'Windsome Farms',
-        address: 'Wellington, FL',
-        description: '80-acre equestrian complex with polo fields, barns, and residences.',
-        salePrice: '$17,450,000',
-        status: 'Sold',
-      },
-      {
-        name: 'Travieso Polo Farm',
-        address: 'Wellington, FL',
-        description: 'Polo facility with multiple fields and supporting infrastructure.',
-        status: 'Sold',
-      },
-      {
-        name: 'Villa Gubbio',
-        address: 'Palm Beach Polo, Wellington, FL',
-        description: 'Equestrian estate with residence and polo facilities.',
-        status: 'Sold',
-      },
-    ],
-  },
+export type OfferingListing = {
+  name: string
+  sqft?: string
+  acres?: string
+  saleOrLease?: string
+  address?: string
+  description?: string
+  leaseRate?: string
+  salePrice?: string
+  status?: string
+  county?: string
+  category?: string
+  href?: string
+}
+
+export type Offering = {
+  slug: string
+  title: string
+  href: string
+  image: string
+  imageAlt: string
+  description: string
+  intro?: string
+  listings?: OfferingListing[]
+  counties?: string[]
+  filterByCounty?: boolean
+}
+
+export const offerings: Offering[] = [
   {
     slug: 'florida-office-industrial',
     title: 'Florida Office & Industrial',
     href: '/florida-office-industrial',
-    image: '/images/asset-office.png',
-    imageAlt: 'Office building',
-    description: 'Class A and value-add office, flex, and industrial assets across South and Central Florida.',
-    intro: 'Representative office, flex, and industrial assets marketed for sale and lease.',
+    image: '/images/transaction-bank-of-america-office.png',
+    imageAlt: 'Bank of America office building complex in West Palm Beach, Florida',
+    description: 'Class A and value-add office, flex and industrial assets across South and Central Florida.',
+    intro: 'A representative selection of office, flex and industrial assets Atlantic Western has marketed for sale and lease across South and Central Florida — from single-tenant condominiums to multi-building distribution complexes.',
     listings: [
       {
         name: 'Pompano Industrial Complex',
+        sqft: '78,764 SF',
+        saleOrLease: 'Sale or Lease',
         address: '601 NW 12th Ave, Pompano Beach, FL',
-        description: 'Three contiguous industrial buildings totaling 76,764 SF.',
-        salePrice: '$5,500,000',
+        description: 'Just west of I-95. Three contiguous industrial buildings ranging from 24,000 SF to 29,000 SF each, totaling 76,764 SF available for single or multiple tenants.',
         leaseRate: '$5.50 PSF NNN',
+        salePrice: '$5,500,000 ($69 PSF)',
         status: 'Off Market',
       },
       {
-        name: 'Bank of America Office',
-        address: 'West Palm Beach, FL',
-        description: 'Class A office building.',
+        name: 'Flex & Warehouse Facility',
+        sqft: '87,317 SF',
+        saleOrLease: 'For Sale',
+        address: 'Palm Beach Gardens, FL',
+        description: 'Situated on 10.3 acres with a 61,317 SF air-conditioned warehouse, a 26,000 SF flex office building, and an outparcel approved for an additional 40,000 SF of office space.',
+        salePrice: '$6,700,000',
         status: 'Sold',
       },
       {
-        name: 'Lennar Corporate Center',
-        address: 'Palm Beach County, FL',
-        description: 'Corporate office campus.',
+        name: 'Bank Foreclosure',
+        sqft: '3,959 SF',
+        saleOrLease: 'For Lease',
+        address: '3900 SW 30th Avenue, Fort Lauderdale, FL',
+        description: 'Suites 1 & 2 are combined as one suite.',
+        leaseRate: '$14 NNN',
+        status: 'Sold',
+      },
+      {
+        name: 'Wellington Reserve Office Condominium',
+        sqft: '15,800 SF',
+        saleOrLease: 'For Sale',
+        address: '1037 SR 7, Wellington, FL',
+        description: 'Available for immediate occupancy. Third floor, Building B.',
+        salePrice: '$1,075,000',
         status: 'Sold',
       },
     ],
@@ -147,7 +162,7 @@ export const offerings = [
     image: '/images/asset-retail.png',
     imageAlt: 'Retail center',
     description: 'Anchored retail centers, net lease, and value-add retail opportunities throughout Florida.',
-    intro: 'Retail and net lease assets Atlantic Western has represented.',
+    intro: 'Retail and net lease assets Atlantic Western has represented across Florida.',
     listings: [
       {
         name: 'Hillsboro Square',
@@ -178,10 +193,28 @@ export const offerings = [
         description: 'Development land opportunity.',
         status: 'Sold',
       },
+    ],
+  },
+  {
+    slug: 'equestrian-polo-agricultural-land',
+    title: 'Equestrian, Polo & Agricultural Land',
+    href: '/equestrian-polo-agricultural-land',
+    image: '/images/asset-equestrian.png',
+    imageAlt: 'Equestrian estate in Wellington',
+    description: 'Equine estates, turn-key polo facilities and large agricultural and ranch holdings.',
+    intro: 'A selection of equestrian, polo, and agricultural properties Atlantic Western has represented throughout Wellington and South Florida.',
+    listings: [
       {
-        name: 'Wellington Development Land',
+        name: 'Windsome Farms',
         address: 'Wellington, FL',
-        description: 'Development tract in Wellington.',
+        description: '80-acre equestrian complex with polo fields, barns, and residences.',
+        salePrice: '$17,450,000',
+        status: 'Sold',
+      },
+      {
+        name: 'Travieso Polo Farm',
+        address: 'Wellington, FL',
+        description: 'Polo facility with multiple fields and supporting infrastructure.',
         status: 'Sold',
       },
     ],
