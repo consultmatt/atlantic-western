@@ -191,7 +191,7 @@ export function ServiceDetail({
             </Link>
           </div>
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {work.transactions.slice(0, 3).map((t) => (
+            {work.transactions.map((t) => (
               <Link
                 key={t.slug}
                 href={`/experience/${t.slug}`}
