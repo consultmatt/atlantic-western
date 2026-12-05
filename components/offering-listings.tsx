@@ -2,7 +2,6 @@
 
 import { useMemo, useState } from "react"
 import Link from "next/link"
-import Image from "next/image"
 import { MapPin, ArrowRight } from "lucide-react"
 import type { OfferingListing } from "@/lib/site"
 
@@ -33,23 +32,6 @@ function normalizeStatus(status?: string): "Available" | "Off Market" | "Sold" |
   if (s.includes("off")) return "Off Market"
   if (s.includes("available")) return "Available"
   return "Other"
-}
-
-function getFallbackImage(listing: OfferingListing): string {
-  const cat = (listing.category || "").toLowerCase()
-  if (cat.includes("equestrian") || cat.includes("polo") || cat.includes("horse")) {
-    return "/images/asset-equestrian.png"
-  }
-  if (cat.includes("agricultural") || cat.includes("farm") || cat.includes("ranch") || cat.includes("nursery")) {
-    return "/images/asset-agricultural.png"
-  }
-  if (cat.includes("retail")) return "/images/asset-retail.png"
-  if (cat.includes("office")) return "/images/asset-office.png"
-  if (cat.includes("industrial") || cat.includes("warehouse") || cat.includes("flex")) {
-    return "/images/asset-industrial.png"
-  }
-  if (cat.includes("land") || cat.includes("development")) return "/images/asset-land.png"
-  return "/images/asset-land.png"
 }
 
 const STATUS_OPTIONS = ["All", "Available", "Off Market", "Sold"] as const
@@ -161,19 +143,15 @@ export function OfferingListings({
       {visible.length > 0 ? (
         <div className="mt-8 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
           {visible.map((listing) => {
-            const imageSrc = listing.image || getFallbackImage(listing)
             const inner = (
               <>
-                <div className="relative h-48 overflow-hidden">
-                  <Image
-                    src={imageSrc}
-                    alt={listing.name}
-                    fill
-                    className="object-cover transition-transform duration-500 group-hover:scale-105"
-                  />
+                <div className="flex items-start justify-between gap-3">
+                  <h2 className="text-pretty font-serif text-lg font-semibold leading-snug text-foreground">
+                    {listing.name}
+                  </h2>
                   {listing.status && (
                     <span
-                      className={`absolute left-4 top-4 rounded-full px-3 py-1 text-[0.65rem] font-semibold uppercase tracking-wider ${statusTone(
+                      className={`shrink-0 rounded-full px-3 py-1 text-[0.65rem] font-semibold uppercase tracking-wider ${statusTone(
                         listing.status,
                       )}`}
                     >
@@ -181,45 +159,39 @@ export function OfferingListings({
                     </span>
                   )}
                 </div>
-                <div className="flex flex-1 flex-col p-6">
-                  <h2 className="text-pretty font-serif text-lg font-semibold leading-snug text-foreground">
-                    {listing.name}
-                  </h2>
 
-                  {listing.category && (
-                    <p className="mt-1 text-xs font-medium uppercase tracking-wider text-accent">
-                      {listing.category}
-                    </p>
-                  )}
+                {listing.category && (
+                  <p className="mt-1 text-xs font-medium uppercase tracking-wider text-accent">
+                    {listing.category}
+                  </p>
+                )}
 
-                  {listing.address && (
-                    <p className="mt-2 flex items-start gap-1.5 text-sm text-muted-foreground">
-                      <MapPin className="mt-0.5 size-4 shrink-0 text-accent" aria-hidden="true" />
-                      {listing.address}
-                    </p>
-                  )}
+                {listing.address && (
+                  <p className="mt-2 flex items-start gap-1.5 text-sm text-muted-foreground">
+                    <MapPin className="mt-0.5 size-4 shrink-0 text-accent" aria-hidden="true" />
+                    {listing.address}
+                  </p>
+                )}
 
-                  {listing.description && (
-                    <p className="mt-4 text-pretty text-sm leading-relaxed text-muted-foreground">
-                      {listing.description}
-                    </p>
-                  )}
+                {listing.description && (
+                  <p className="mt-4 text-pretty text-sm leading-relaxed text-muted-foreground">
+                    {listing.description}
+                  </p>
+                )}
 
-                  <dl className="mt-auto pt-5">
-                    <DetailRow label="Acres" value={listing.acres} />
-                    <DetailRow label="Size" value={listing.sqft} />
-                    <DetailRow label="Availability" value={listing.saleOrLease} />
-                    <DetailRow label="Lease Rate" value={listing.leaseRate} />
-                    <DetailRow label="Sale Price" value={listing.salePrice} />
-                  </dl>
+                <dl className="mt-auto pt-5">
+                  <DetailRow label="Acres" value={listing.acres} />
+                  <DetailRow label="Availability" value={listing.saleOrLease} />
+                  <DetailRow label="Lease Rate" value={listing.leaseRate} />
+                  <DetailRow label="Sale Price" value={listing.salePrice} />
+                </dl>
 
-                  {listing.href && (
-                    <span className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-primary transition-colors group-hover:text-accent">
-                      View listing & photos
-                      <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
-                    </span>
-                  )}
-                </div>
+                {listing.href && (
+                  <span className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-primary transition-colors group-hover:text-accent">
+                    View listing & photos
+                    <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
+                  </span>
+                )}
               </>
             )
 
@@ -230,7 +202,7 @@ export function OfferingListings({
                 <Link
                   key={key}
                   href={listing.href}
-                  className="group flex flex-col overflow-hidden rounded-lg border border-border bg-card transition-shadow hover:border-accent hover:shadow-lg"
+                  className="group flex flex-col rounded-lg border border-border bg-card p-6 transition-shadow hover:border-accent hover:shadow-lg"
                 >
                   {inner}
                 </Link>
@@ -240,7 +212,7 @@ export function OfferingListings({
             return (
               <article
                 key={key}
-                className="group flex flex-col overflow-hidden rounded-lg border border-border bg-card transition-shadow hover:shadow-lg"
+                className="flex flex-col rounded-lg border border-border bg-card p-6 transition-shadow hover:shadow-lg"
               >
                 {inner}
               </article>
