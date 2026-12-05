@@ -141,82 +141,89 @@ export function ServiceDetail({
         </div>
       </section>
 
-      {secondaryImage && (
-        <section className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
-          <div className="overflow-hidden rounded-lg">
-            <Image
-              src={secondaryImage.src}
-              alt={secondaryImage.alt}
-              width={1200}
-              height={600}
-              className="h-auto w-full object-cover"
-            />
-          </div>
-          {secondaryImage.caption && (
-            <p className="mt-3 text-center text-sm text-muted-foreground">{secondaryImage.caption}</p>
-          )}
-        </section>
-      )}
-
-      {testimonial && (
-        <section className="bg-primary text-primary-foreground">
-          <div className="mx-auto max-w-4xl px-6 py-20 text-center lg:py-28">
-            <blockquote className="font-serif text-2xl font-medium leading-relaxed sm:text-3xl">
-              &ldquo;{testimonial.quote}&rdquo;
-            </blockquote>
-            <p className="mt-6 text-sm font-semibold uppercase tracking-wider text-accent">
-              {testimonial.attribution}
-            </p>
+      {/* Secondary image + testimonial */}
+      {(secondaryImage || testimonial) && (
+        <section className="mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-24">
+          <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
+            {secondaryImage && (
+              <figure className="overflow-hidden rounded-lg border border-border">
+                <div className="relative aspect-[16/10]">
+                  <Image
+                    src={secondaryImage.src || "/placeholder.svg"}
+                    alt={secondaryImage.alt}
+                    fill
+                    className="object-cover"
+                  />
+                </div>
+                {secondaryImage.caption && (
+                  <figcaption className="bg-card px-5 py-3 text-sm text-muted-foreground">
+                    {secondaryImage.caption}
+                  </figcaption>
+                )}
+              </figure>
+            )}
+            {testimonial && (
+              <blockquote className={secondaryImage ? "" : "mx-auto max-w-3xl text-center"}>
+                <p className="text-balance font-serif text-2xl font-medium leading-snug text-foreground sm:text-3xl">
+                  &ldquo;{testimonial.quote}&rdquo;
+                </p>
+                <footer className="mt-6 text-sm font-semibold uppercase tracking-[0.15em] text-accent">
+                  {testimonial.attribution}
+                </footer>
+              </blockquote>
+            )}
           </div>
         </section>
       )}
 
       {work && work.transactions.length > 0 && (
-        <section className="mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-28">
-          <div className="flex items-end justify-between">
-            <div>
-              <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">
-                {work.eyebrow}
-              </p>
-              <h2 className="mt-3 font-serif text-3xl font-semibold text-foreground sm:text-4xl">
-                {work.title}
-              </h2>
-            </div>
-            <Link
-              href={work.viewAllHref}
-              className="hidden items-center gap-2 text-sm font-semibold text-primary hover:text-accent sm:inline-flex"
-            >
-              {work.viewAllLabel}
-              <ArrowRight className="size-4" />
-            </Link>
-          </div>
-          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {work.transactions.map((t) => (
+        <section className="border-t border-border bg-muted">
+          <div className="mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-24">
+            <div className="flex flex-wrap items-end justify-between gap-6">
+              <div className="max-w-2xl">
+                <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">
+                  {work.eyebrow}
+                </p>
+                <h2 className="mt-3 font-serif text-3xl font-semibold text-foreground sm:text-4xl">
+                  {work.title}
+                </h2>
+              </div>
               <Link
-                key={t.slug}
-                href={`/experience/${t.slug}`}
-                className="group overflow-hidden rounded-lg border border-border bg-card transition-shadow hover:shadow-lg"
+                href={work.viewAllHref}
+                className="inline-flex items-center gap-2 text-sm font-semibold text-primary transition-colors hover:text-accent"
               >
-                <div className="aspect-[16/10] overflow-hidden bg-muted">
-                  <Image
-                    src={t.image || assetClassImages[t.assetClass] || "/placeholder.svg"}
-                    alt={t.title}
-                    width={600}
-                    height={375}
-                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-                  />
-                </div>
-                <div className="p-5">
-                  <p className="text-xs font-semibold uppercase tracking-wider text-accent">
-                    {assetClassLabels[t.assetClass]}
-                  </p>
-                  <h3 className="mt-1 font-serif text-lg font-semibold text-foreground group-hover:text-primary">
-                    {t.title}
-                  </h3>
-                  <p className="mt-1 text-sm text-muted-foreground">{t.location}</p>
-                </div>
+                {work.viewAllLabel}
+                <ArrowRight className="size-4" />
               </Link>
-            ))}
+            </div>
+            <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {work.transactions.map((t) => (
+                <Link
+                  key={t.slug}
+                  href={`/experience/${t.slug}`}
+                  className="group overflow-hidden rounded-lg border border-border bg-card transition-shadow hover:shadow-lg"
+                >
+                  <div className="aspect-[16/10] overflow-hidden bg-muted">
+                    <Image
+                      src={t.image || assetClassImages[t.assetClass] || "/placeholder.svg"}
+                      alt={t.title}
+                      width={600}
+                      height={375}
+                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    />
+                  </div>
+                  <div className="p-5">
+                    <p className="text-xs font-semibold uppercase tracking-wider text-accent">
+                      {assetClassLabels[t.assetClass]}
+                    </p>
+                    <h3 className="mt-1 font-serif text-lg font-semibold text-foreground group-hover:text-primary">
+                      {t.title}
+                    </h3>
+                    <p className="mt-1 text-sm text-muted-foreground">{t.location}</p>
+                  </div>
+                </Link>
+              ))}
+            </div>
           </div>
         </section>
       )}
