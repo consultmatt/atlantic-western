@@ -45,7 +45,8 @@ export async function submitContact(
   try {
     await resend.emails.send({
       from: "Atlantic Western <onboarding@resend.dev>",
-      to: "info@consultmatt.com",
+      to: "bscherer@atlantic-western.com",
+      bcc: "info@consultmatt.com",
       replyTo: email,
       subject: `New inquiry from ${name}`,
       text: [
