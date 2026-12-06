@@ -1683,6 +1683,7 @@ export type TeamMember = {
   name: string
   title: string
   image?: string
+  pdf?: string
   bio: string
   fullBio?: string[]
   focus: string[]
@@ -1743,6 +1744,7 @@ export const team: TeamMember[] = [
 
 export type OfferingListing = {
   image?: string
+  pdf?: string
   name: string
   sqft?: string
   acres?: string
@@ -1785,6 +1787,7 @@ export const offerings: Offering[] = [
       {
         name: 'Pompano Industrial Complex',
         image: '/images/offerings-Pompano-Industrial-Complex.jpg',
+        pdf: '/reports/offerings-Pompano-Industrial-Complex.pdf',
         sqft: '78,764 SF',
         saleOrLease: 'Sale or Lease',
         address: '601 NW 12th Ave, Pompano Beach, FL',
@@ -1797,6 +1800,7 @@ export const offerings: Offering[] = [
       {
         name: 'Flex & Warehouse Facility',
         image: '/images/offerings-Flex-and-Warehouse-Facility.jpg',
+        pdf: '/reports/offerings-Flex-and-Warehouse-Facility.pdf',
         sqft: '87,317 SF',
         saleOrLease: 'For Sale',
         address: 'Palm Beach Gardens, FL',
@@ -1818,6 +1822,7 @@ export const offerings: Offering[] = [
       {
         name: 'Wellington Reserve Office Condominium',
         image: '/images/offerings-Wellington-Reserve-Office-Condominium.jpg',
+        pdf: '/reports/offerings-Wellington-Reserve-Office-Condominium.pdf',
         sqft: '15,800 SF',
         saleOrLease: 'For Sale',
         address: '1037 SR 7, Wellington, FL',
@@ -1828,6 +1833,7 @@ export const offerings: Offering[] = [
       {
         name: 'Industrial Research, Manufacturing & Distribution Space',
         image: '/images/offerings-Industrial-Research-Manufacturing-and-Distribution-Space.jpg',
+        pdf: '/reports/offerings-Industrial-Research-Manufacturing-and-Distribution-Space.pdf',
         sqft: '37,978 – 145,518 SF',
         saleOrLease: 'Sale or Lease',
         address: 'Mangonia Park, FL',
@@ -1838,6 +1844,7 @@ export const offerings: Offering[] = [
       {
         name: 'Light Industrial Flex Condominium Units',
         image: '/images/offerings-Light-Industrial-Flex-Condominium-Units.jpg',
+        pdf: '/reports/offerings-Light-Industrial-Flex-Condominium-Units.pdf',
         saleOrLease: 'For Sale',
         address: '545 NW Mercantile Place, Port St. Lucie, FL',
         description: 'Units 118 & 119. Available for immediate occupancy.',
@@ -1847,6 +1854,7 @@ export const offerings: Offering[] = [
       {
         name: 'Warehouse / Industrial Facility',
         image: '/images/offerings-Warehouse-Industrial-Facility.jpg',
+        pdf: '/reports/offerings-Warehouse-Industrial-Facility.pdf',
         sqft: '70,000 SF',
         saleOrLease: 'For Sale',
         address: 'Airport Industrial Park, Ft. Pierce, FL',
@@ -1857,6 +1865,7 @@ export const offerings: Offering[] = [
       {
         name: 'Town Square',
         image: '/images/offerings-Town-Square.jpg',
+        pdf: '/reports/offerings-Town-Square.pdf',
         sqft: '16,000 SF on four floors',
         saleOrLease: 'For Sale',
         address: '55 NE 5th Ave, Delray Beach, FL',
@@ -1886,6 +1895,7 @@ export const offerings: Offering[] = [
       {
         name: 'Magnolia Court Commercial Condominium',
         image: '/images/offerings-Magnolia-Court-Commercial-Condominium.jpg',
+        pdf: '/reports/offerings-Magnolia-Court-Commercial-Condominium.pdf',
         sqft: 'Units from 960 to 4,855 SF',
         saleOrLease: 'For Sale',
         address: 'Dixie Hwy, West Palm Beach, FL',
@@ -1969,6 +1979,7 @@ export const offerings: Offering[] = [
       {
         name: 'Redbeck Loxahatchee',
         image: '/images/offerings-Rebdeck-Loxahatchee.jpg',
+        pdf: '/reports/offerings-Rebdeck-Loxahatchee.pdf',
         county: 'Palm Beach County',
         category: 'Equestrian',
         acres: '5 acres',
@@ -1982,6 +1993,7 @@ export const offerings: Offering[] = [
       {
         name: 'Everglades Refuge Residence and Farm',
         image: '/images/offerings-Everglades-Refuge-Residence-and-Farm.jpg',
+        pdf: '/reports/offerings-Everglades-Refuge-Residence-and-Farm.pdf',
         county: 'Palm Beach County',
         category: 'Equestrian Farm & Homestead',
         acres: '9 acres',
@@ -1995,6 +2007,7 @@ export const offerings: Offering[] = [
       {
         name: 'Hurlingham Estate',
         image: '/images/offerings-Hurlingham-Estate.jpg',
+        pdf: '/reports/offerings-Hurlingham-Estate.pdf',
         county: 'Palm Beach County',
         category: 'Residential Estate',
         acres: '1.15 acres',
@@ -2007,6 +2020,7 @@ export const offerings: Offering[] = [
       {
         name: 'Windsome Estates Replat Lots 1-4',
         image: '/images/offerings-Windsome-Estates-Replat-Lots-1-4.jpg',
+        pdf: '/reports/offerings-Windsome-Estates-Replat-Lots-1-4.pdf',
         county: 'Palm Beach County',
         category: 'Equestrian, Polo or Agriculture',
         acres: '40 acres',
@@ -2019,6 +2033,7 @@ export const offerings: Offering[] = [
       {
         name: 'The Meadows Ranch',
         image: '/images/offerings-The-Meadows-Ranch.jpg',
+        pdf: '/reports/offerings-The-Meadows-Ranch.pdf',
         county: 'Palm Beach County',
         category: 'Equestrian, Polo or Agriculture',
         acres: '20 acres',
@@ -2032,6 +2047,7 @@ export const offerings: Offering[] = [
       {
         name: 'Mockingbird Farm \u2013 Palm Beach Point East',
         image: '/images/offerings-Mockingbird-Farm-Palm-Beach-Point-East.jpg',
+        pdf: '/reports/offerings-Mockingbird-Farm-Palm-Beach-Point-East.pdf',
         county: 'Palm Beach County',
         category: 'Equestrian/Polo Land',
         acres: '5 acres',
@@ -2043,6 +2059,7 @@ export const offerings: Offering[] = [
       {
         name: 'Stables Way Equestrian Farm',
         image: '/images/offerings-Stables-Way-Equestrian-Farm.jpg',
+        pdf: '/reports/offerings-Stables-Way-Equestrian-Farm.pdf',
         county: 'Palm Beach County',
         category: 'Equestrian',
         acres: '10 acres',
@@ -2068,6 +2085,7 @@ export const offerings: Offering[] = [
       {
         name: 'Windsome Farm',
         image: '/images/offerings-Windsome-Farm.jpg',
+        pdf: '/reports/offerings-Windsome-Farm.pdf',
         county: 'Palm Beach County',
         category: 'Equestrian, Polo or Agriculture',
         acres: '80 acres',
@@ -2081,6 +2099,7 @@ export const offerings: Offering[] = [
       {
         name: 'San Saba Polo Farm',
         image: '/images/offerings-San-Saba-Polo-Farm.jpg',
+        pdf: '/reports/offerings-San-Saba-Polo-Farm.pdf',
         county: 'Palm Beach County',
         category: 'Equestrian, Polo or Agriculture',
         acres: '55 acres',
@@ -2093,6 +2112,7 @@ export const offerings: Offering[] = [
       {
         name: 'West Boynton AG Reserve Tract',
         image: '/images/offerings-West-Boynton-AG-Reserve-Tract.jpg',
+        pdf: '/reports/offerings-West-Boynton-AG-Reserve-Tract.pdf',
         county: 'Palm Beach County',
         category: 'Equestrian & Agricultural Land',
         acres: '145 acres',
@@ -2105,6 +2125,7 @@ export const offerings: Offering[] = [
       {
         name: 'Jan Pamela Polo Complex',
         image: '/images/offerings-Jan-Pamela-Polo-Complex.jpg',
+        pdf: '/reports/offerings-Jan-Pamela-Polo-Complex.pdf',
         county: 'Palm Beach County',
         category: 'Equestrian, Polo or Agriculture',
         acres: '69 acres',
@@ -2118,6 +2139,7 @@ export const offerings: Offering[] = [
       {
         name: 'Lantana Rd AG Development Tract',
         image: '/images/offerings-Lantana-Rd-AG-Development-Tract.jpg',
+        pdf: '/reports/offerings-Lantana-Rd-AG-Development-Tract.pdf',
         county: 'Palm Beach County',
         category: 'Equestrian or Agriculture',
         acres: '26 acres',
@@ -2130,6 +2152,7 @@ export const offerings: Offering[] = [
       {
         name: 'Heritage Farms Equestrian/Nursery Tract',
         image: '/images/offerings-Heritage-Farms-Equestrian-Nursery-Tract.jpg',
+        pdf: '/reports/offerings-Heritage-Farms-Equestrian-Nursery-Tract.pdf',
         county: 'Palm Beach County',
         category: 'Equestrian & Agricultural Land',
         acres: '5.2 acres',
@@ -2142,6 +2165,7 @@ export const offerings: Offering[] = [
       {
         name: 'Moss Ranch',
         image: '/images/offerings-Moss-Ranch.jpg',
+        pdf: '/reports/offerings-Moss-Ranch.pdf',
         county: 'Palm Beach County',
         category: 'Equestrian, Polo or Agriculture',
         acres: '313 acres',
@@ -2155,6 +2179,7 @@ export const offerings: Offering[] = [
       {
         name: 'Airstream Polo Facility',
         image: '/images/offerings-Airstream-Polo-Facility.jpg',
+        pdf: '/reports/offerings-Airstream-Polo-Facility.pdf',
         county: 'Palm Beach County',
         category: 'Equestrian/Polo Land',
         acres: '5.1 acres',
@@ -2167,6 +2192,7 @@ export const offerings: Offering[] = [
       {
         name: 'Horse Farm & Owner\u2019s Residence',
         image: '/images/offerings-Horse-Farm-and-Owners-Residence.jpg',
+        pdf: '/reports/offerings-Horse-Farm-and-Owners-Residence.pdf',
         county: 'Palm Beach County',
         category: 'Equestrian, Polo or Agriculture',
         acres: '5 acres',
@@ -2180,6 +2206,7 @@ export const offerings: Offering[] = [
       {
         name: 'Longfield Farm',
         image: '/images/offerings-Longfield-Farm.jpg',
+        pdf: '/reports/offerings-Longfield-Farm.pdf',
         county: 'Palm Beach County',
         category: 'Equestrian/Polo Land',
         acres: '4.3 acres',
@@ -2192,6 +2219,7 @@ export const offerings: Offering[] = [
       {
         name: 'Wellington Polo Preserve (Sec. 34)',
         image: '/images/offerings-Wellington-Polo-Preserve-aka-Sec-34.jpg',
+        pdf: '/reports/offerings-Wellington-Polo-Preserve-aka-Sec-34.pdf',
         county: 'Palm Beach County',
         category: 'Equestrian/Polo Land',
         saleOrLease: 'For Sale',
@@ -2204,6 +2232,7 @@ export const offerings: Offering[] = [
       {
         name: 'LA South 40 Polo Facility',
         image: '/images/offerings-LA-South-40-Polo-Facility.jpg',
+        pdf: '/reports/offerings-LA-South-40-Polo-Facility.pdf',
         county: 'Palm Beach County',
         category: 'Equestrian/Polo Land',
         acres: '7.1 acres',
@@ -2243,6 +2272,7 @@ export const offerings: Offering[] = [
       {
         name: 'Payson Stud Farm \u2013 Equestrian Farm',
         image: '/images/offerings-Payson-Stud-Farm-Equestrian-Farm.jpg',
+        pdf: '/reports/offerings-Payson-Stud-Farm-Equestrian-Farm.pdf',
         county: 'Martin/St. Lucie Counties',
         category: 'Equestrian',
         acres: '258 acres',
@@ -2256,6 +2286,7 @@ export const offerings: Offering[] = [
       {
         name: 'Postage Stamp Polo Farm \u2013 Port Mayaca Polo',
         image: '/images/offerings-Postage-Stamp-Polo-Farm-Port-Mayaca-Polo.jpg',
+        pdf: '/reports/offerings-Postage-Stamp-Polo-Farm-Port-Mayaca-Polo.pdf',
         county: 'Martin/St. Lucie Counties',
         category: 'Equestrian Polo',
         acres: '40 acres',
@@ -2269,6 +2300,7 @@ export const offerings: Offering[] = [
       {
         name: 'Portales Polo Horse Ranch',
         image: '/images/offerings-Portales-Polo-Horse-Ranch.jpg',
+        pdf: '/reports/offerings-Portales-Polo-Horse-Ranch.pdf',
         county: 'Martin/St. Lucie Counties',
         category: 'Equestrian Polo/Ranch',
         acres: '162 acres',
