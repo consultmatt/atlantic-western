@@ -29,6 +29,7 @@ const featuredCategories: { assetClass: AssetClass; blurb: string; image?: strin
 ]
 
 const heroSlugs = [
+  "cityplace-south-tower",
   "windsome-farms-80-acre",
   "travieso-polo-farm-south-forty",
   "villa-gubbio-palm-beach-polo",
