@@ -2259,6 +2259,8 @@ export const offerings: Offering[] = [
       },
       {
         name: 'Port Mayaca Polo Club \u2013 Lot 23',
+        image: '/images/offerings-Port-Mayaca-Polo-Club-Lot-6-La-Tablita.jpg',
+        pdf: '/reports/offerings-Port-Mayaca-Polo-Club-Lot-23.pdf',
         county: 'Martin/St. Lucie Counties',
         category: 'Equestrian Polo',
         acres: '20 acres',
