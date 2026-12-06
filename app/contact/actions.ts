@@ -1,5 +1,7 @@
 "use server"
 
+import { Resend } from "resend"
+
 export type ContactState = {
   status: "idle" | "success" | "error"
   message: string
@@ -9,6 +11,8 @@ export type ContactState = {
 function isValidEmail(email: string) {
   return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)
 }
+
+const resend = new Resend(process.env.RESEND_API_KEY)
 
 export async function submitContact(
   _prev: ContactState,
@@ -38,8 +42,31 @@ export async function submitContact(
     return { status: "success", message: "Thank you — your message has been received." }
   }
 
-  // In production, forward the inquiry to email/CRM here.
-  console.log("[v0] New contact inquiry:", { name, email, phone, interest, message })
+  try {
+    await resend.emails.send({
+      from: "Atlantic Western <onboarding@resend.dev>",
+      to: "info@consultmatt.com",
+      replyTo: email,
+      subject: `New inquiry from ${name}`,
+      text: [
+        `Name: ${name}`,
+        `Email: ${email}`,
+        phone ? `Phone: ${phone}` : null,
+        interest ? `Interest: ${interest}` : null,
+        "",
+        "Message:",
+        message,
+      ]
+        .filter(Boolean)
+        .join("\n"),
+    })
+  } catch (err) {
+    console.error("Failed to send contact email:", err)
+    return {
+      status: "error",
+      message: "Something went wrong sending your message. Please try again or email us directly.",
+    }
+  }
 
   return {
     status: "success",
