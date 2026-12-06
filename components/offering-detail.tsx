@@ -1,4 +1,5 @@
 import Link from "next/link"
+import Image from "next/image"
 import { ArrowRight, MapPin } from "lucide-react"
 import type { Offering } from "@/lib/site"
 import { site } from "@/lib/site"
@@ -58,6 +59,27 @@ export function OfferingDetail({ offering }: { offering: Offering }) {
                 key={listing.name + (listing.address ?? "")}
                 className="flex flex-col rounded-lg border border-border bg-card p-6 transition-shadow hover:shadow-lg"
               >
+                {listing.image && (
+                  listing.pdf ? (
+                    <a href={listing.pdf} target="_blank" rel="noopener noreferrer" className="relative -mx-6 -mt-6 mb-4 block h-48 overflow-hidden">
+                      <Image
+                        src={listing.image}
+                        alt={listing.name}
+                        fill
+                        className="object-cover transition-transform duration-300 hover:scale-105"
+                      />
+                    </a>
+                  ) : (
+                    <div className="relative -mx-6 -mt-6 mb-4 h-48 overflow-hidden">
+                      <Image
+                        src={listing.image}
+                        alt={listing.name}
+                        fill
+                        className="object-cover"
+                      />
+                    </div>
+                  )
+                )}
                 <div className="flex items-start justify-between gap-3">
                   <h2 className="text-pretty font-serif text-lg font-semibold leading-snug text-foreground">
                     {listing.name}
