@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react"
 import Link from "next/link"
+import Image from "next/image"
 import { MapPin, ArrowRight } from "lucide-react"
 import type { OfferingListing } from "@/lib/site"
 
@@ -145,6 +146,16 @@ export function OfferingListings({
           {visible.map((listing) => {
             const inner = (
               <>
+                {listing.image && (
+                  <div className="relative -mx-6 -mt-6 mb-4 h-48 overflow-hidden">
+                    <Image
+                      src={listing.image}
+                      alt={listing.name}
+                      fill
+                      className="object-cover"
+                    />
+                  </div>
+                )}
                 <div className="flex items-start justify-between gap-3">
                   <h2 className="text-pretty font-serif text-lg font-semibold leading-snug text-foreground">
                     {listing.name}
