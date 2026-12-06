@@ -1038,7 +1038,7 @@ export const transactions: Transaction[] = [
     outcome:
       'Atlantic Western was engaged by Emmes to assist in their purchase of this center and to provide exclusive management and leasing services in the physical rehabilitation and re-leasing of this asset. Over a 3 year period, this center was re-anchored and occupancy increased to 98%. In 2002, Atlantic Western was exclusively engaged by the client to execute an institutional sales program which was successfully completed within six months, generating a $7,200,000 cash sale to a private investment group.',
     image: '/images/transaction-twin-oak-plaza.png',
-  },,
+  },
   {
     slug: 'universal-plaza-lauderhill-florida',
     title: 'Universal Plaza, Lauderhill, Florida',
