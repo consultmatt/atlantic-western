@@ -1823,6 +1823,20 @@ export const transactions: Transaction[] = [
     outcome: 'During 2010-2011, Atlantic Western was exclusively engaged as co-brokers with Hall & Hall to provide brokerage services for this $35,000,000 trophy/legacy ranch in central Florida; which efforts successfully resulted in the sale of 50% interest in the ranch.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_070_Image_0001.jpg',
   },
+  {
+    slug: 'cityplace-south-tower',
+    title: 'CityPlace South Tower — 420-Unit Luxury Condominium',
+    location: 'West Palm Beach, Florida',
+    assetClass: 'multifamily',
+    service: 'management',
+    clientType: 'institutional',
+    client: 'Scotia Bank as Agents, New York, NY',
+    value: '$134,700,000',
+    year: '2010',
+    overview: '420 unit luxury condominium project in West Palm Beach, Florida.',
+    outcome: 'Throughout 2009-2010, Atlantic Western provided asset management and strategic advisory services to the lender group that foreclosed on its $134,700,000 mortgage secured by this property. Atlantic Western assisted the lender in the recovery and ownership operation of the asset, including formation and execution of a comprehensive business plan and budget for the property and association management, leasing, and retail sale program for the individual condominium units.',
+    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_049_Image_0001.jpg',
+  },
 
 ]
 
