@@ -101,7 +101,7 @@ export default async function NewsArticlePage({
             className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-primary hover:text-accent"
           >
             <Download className="size-4" />
-            Download PDF
+            Click here to view land report
           </a>
         )}
 
