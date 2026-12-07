@@ -138,6 +138,7 @@ export const news: NewsItem[] = [
     title: 'The Wellington Land Report \u2013 2025',
     category: 'Land Report',
     date: '2025',
+    pdfUrl: '/reports/2025-Wellington-Land-Report.pdf',
     subtitle:
       'Prepared by Atlantic Western Realty Corporation \u00b7 Brad Scherer, President \u00b7 November 2025 \u00b7 Volume XIX',
     excerpt:
@@ -300,6 +301,7 @@ export const news: NewsItem[] = [
     title: 'The Wellington Land Report \u2013 2024',
     category: 'Land Report',
     date: '2024',
+    pdfUrl: '/reports/2024-Wellington-Land-Report-final.pdf',
     subtitle:
       'Prepared by Atlantic Western Realty Corporation \u00b7 Brad Scherer, President \u00b7 November 2024 \u00b7 Volume XVIII',
     excerpt:
@@ -463,6 +465,7 @@ export const news: NewsItem[] = [
     title: 'The Wellington Land Report \u2013 2023',
     category: 'Land Report',
     date: '2023',
+    pdfUrl: '/reports/2023-Wellington-Land-Report.pdf',
     subtitle:
       'Prepared by Atlantic Western Realty Corporation \u00b7 Brad Scherer, President \u00b7 November 2023 \u00b7 Volume XVII',
     excerpt:
@@ -634,6 +637,7 @@ export const news: NewsItem[] = [
     title: 'The Wellington Land Report \u2013 2022',
     category: 'Land Report',
     date: '2022',
+    pdfUrl: '/reports/2022-Wellington-Land-Report-reduced.pdf',
     subtitle:
       'Prepared by Atlantic Western Realty Corporation \u00b7 Brad Scherer, President \u00b7 November 2022 \u00b7 Volume XVI',
     excerpt:
@@ -810,6 +814,7 @@ export const news: NewsItem[] = [
     title: 'The Wellington Land Report \u2013 2020',
     category: 'Land Report',
     date: '2020',
+    pdfUrl: '/reports/2020-Wellington-Land-Report.pdf',
     subtitle:
       'Prepared by Atlantic Western Realty Corporation \u00b7 Brad Scherer, President \u00b7 September 2020 \u00b7 Volume XIV',
     excerpt:
@@ -999,6 +1004,7 @@ export const news: NewsItem[] = [
     title: 'The Wellington Land Report \u2013 2019',
     category: 'Land Report',
     date: '2019',
+    pdfUrl: '/reports/2019-Wellington-Land-Report-2019.pdf',
     subtitle:
       'Prepared by Atlantic Western Realty Corporation \u00b7 Brad Scherer, President \u00b7 June 2019 \u00b7 Volume XIII',
     excerpt:
@@ -1195,6 +1201,7 @@ export const news: NewsItem[] = [
     title: 'The Wellington Land Report \u2013 2017',
     category: 'Land Report',
     date: '2017',
+    pdfUrl: '/reports/2017-AWRC-Well-Land-Report.pdf',
     subtitle:
       'Prepared by Atlantic Western Realty Corporation \u00b7 Brad Scherer, President \u00b7 June 2017 \u00b7 Volume XII',
     excerpt:
