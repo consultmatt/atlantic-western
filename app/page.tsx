@@ -113,7 +113,7 @@ export default function HomePage() {
               Atlantic Western was founded in 1983 with a simple premise: that sophisticated real estate owners and investors deserve the rigor of a large firm with the focus and accountability of a boutique.
             </p>
             <p>
-              Today we advise clients on the acquisition, disposition, financing and management of commercial, land and equestrian real estate throughout Florida — with particular depth in Wellington’s equestrian and polo market.
+              Today we advise clients on the acquisition, disposition, financing and management of commercial, land and equestrian real estate throughout Florida — with particular depth in South Florida commercial development, land, and Wellington equestrian land assets.
             </p>
           </div>
         </div>
