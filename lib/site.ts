@@ -134,6 +134,22 @@ export const news: NewsItem[] = [
     ],
   },
   {
+  {
+    slug: 'wellington-land-report-2026',
+    title: 'The Wellington Land Report – 2026',
+    category: 'Land Report',
+    date: '2026',
+    pdfUrl: '/reports/2026-wellington-land-report.pdf',
+    subtitle:
+      'Prepared by Atlantic Western Realty Corporation · Brad Scherer, President · 2026',
+    excerpt:
+      'The latest Wellington Land Report analyzing equestrian land transactions, market trends, and pricing across the Wellington market.',
+    body: [
+      'Atlantic Western continues as one of South Florida\'s leading brokers in significant agricultural, equestrian and development land transactions. To assist our clients in identifying market trends, opportunities and values, we periodically publish The Wellington Land Report. In this edition, we highlight Wellington area real estate transactions and trends.',
+    ],
+  },
+
+  {
     slug: 'wellington-land-report-november-2025',
     title: 'The Wellington Land Report \u2013 2025',
     category: 'Land Report',
