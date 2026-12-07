@@ -134,7 +134,6 @@ export const news: NewsItem[] = [
     ],
   },
   {
-  {
     slug: 'wellington-land-report-2026',
     title: 'The Wellington Land Report – 2026',
     category: 'Land Report',
