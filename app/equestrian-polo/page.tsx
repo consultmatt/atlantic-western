@@ -40,10 +40,32 @@ const advantages = [
 ]
 
 const landmarkSlugs = [
-  "gulfstream-polo-club-assemblage",
-  "windsome-farms-80-acre",
-  "la-herradura-polo-complex",
+  "wellington-equestrian-sales",
+  "palm-beach-equine-sports-complex",
+  "wellington-10-acre-homestead",
+  "villa-gubbio-palm-beach-polo",
+  "travieso-polo-farm-south-forty",
+  "payson-stud-258-acre",
   "windsome-estates-replat-40-acre-uspa-sale",
+  "international-polo-club-valuation",
+  "port-mayaca-plantation-phase-2",
+  "sale-of-100-acres-martin-county",
+  "windsome-farms-80-acre",
+  "san-saba-polo-farm",
+  "payson-park-thoroughbred-facility",
+  "572-acres-agricultural-land-indiantown",
+  "escape-ranch-14000-acres",
+  "king-ranch-agricultural-land",
+  "la-herradura-polo-complex",
+  "catamount-polo-farm",
+  "camaro-farms-agricultural-land",
+  "wellington-nursery",
+  "agricultural-land-vero-beach-florida",
+  "mecca-farms-agr-160-acre",
+  "pines-golf-center-loxahatchee",
+  "trucane-1200-acre-farm",
+  "trucane-2200-acre-farm",
+  "wellington-golf-country-club",
 ]
 
 const FEATURE_THRESHOLD = 5_000_000
@@ -71,7 +93,7 @@ export default function EquestrianPoloPage() {
       if (bLandmark !== -1) return 1
       return parseYear(b) - parseYear(a)
     })
-    .slice(0, 6)
+    .slice(0, 26)
 
   return (
     <main>
