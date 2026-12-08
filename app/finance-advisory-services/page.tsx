@@ -8,10 +8,31 @@ export const metadata: Metadata = {
     "For over 35 years Atlantic Western has provided real estate finance and advisory services to institutional and private clients — debt and equity origination, workouts, valuation and disposition strategy.",
 }
 
+const advisorySlugs = [
+  "sheraton-harbor-place-ft-myers-fl",
+  "the-bridge-hotel-boca-raton-florida",
+  "church-loans-commercial-land",
+  "cityplace-south-tower",
+  "bank-of-america-ground-lease-belmont-shore",
+  "bank-of-america-office-building",
+  "commercial-property-sale-mixed-use-office-retail",
+  "transfer-of-development-rights-tdr-west-palm-beach-florida",
+  "port-mayaca-plantation-phase-2",
+  "camaro-farms-agricultural-land",
+  "grand-cru-apartment-portfolio-florida",
+  "carol-city-apartments-dade-county-florida",
+  "magnolia-court-commercial-condos",
+  "reflections-office-towers",
+  "hillsboro-square-retail-center",
+  "universal-plaza-power-center",
+  "square-one-industrial-complex-west-palm-beach-florida",
+  "brandywine-office-complex-west-palm-beach-florida",
+]
+
 export default function FinanceAdvisoryPage() {
-  const work = transactions
-    .filter((t) => t.service === "finance" || t.service === "workout" || t.service === "acquisition")
-    .slice(0, 6)
+  const work = advisorySlugs
+    .map((slug) => transactions.find((t) => t.slug === slug))
+    .filter((t): t is (typeof transactions)[number] => Boolean(t))
 
   return (
     <ServiceDetail
