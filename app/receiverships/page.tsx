@@ -8,10 +8,20 @@ export const metadata: Metadata = {
     "Four decades of workout advisory, litigation and commercial receivership experience. Brad Scherer is a recognized Florida court-appointed receiver and expert witness in Federal and State Court.",
 }
 
+const receivershipSlugs = [
+  "square-one-industrial-complex-west-palm-beach-florida",
+  "brandywine-office-complex-west-palm-beach-florida",
+  "port-st-lucie-shopping-center-st-lucie-florida",
+  "forest-hill-plaza-west-palm-beach-florida",
+  "jefferson-plaza-ft-pierce-florida",
+  "coca-cola-warehouse-leesburg-florida",
+  "rampmaster-warehouse-vero-beach-florida",
+]
+
 export default function ReceivershipsPage() {
-  const work = transactions
-    .filter((t) => t.service === "receivership" || t.service === "workout")
-    .slice(0, 6)
+  const work = receivershipSlugs
+    .map((slug) => transactions.find((t) => t.slug === slug))
+    .filter((t): t is (typeof transactions)[number] => Boolean(t))
 
   return (
     <ServiceDetail
