@@ -8,10 +8,28 @@ export const metadata: Metadata = {
     "Atlantic Western specializes in enhancing land values through innovative management, entitlement, development, financing and brokerage — turning underutilized land into maximum value.",
 }
 
+const landSlugs = [
+  "heavy-industrial-n-rock-road",
+  "225-acres-development-land-st-lucie",
+  "7-38-acres-development-land-tamarac",
+  "st-george-island-residential-lots",
+  "church-loans-commercial-land",
+  "lara-547-acres-industrial-land",
+  "wellington-polo-complex",
+  "pines-golf-center-loxahatchee",
+  "trucane-1200-acre-farm",
+  "trucane-2200-acre-farm",
+  "turnpike-frontage-tracts",
+  "wellington-golf-country-club",
+  "572-acres-agricultural-land-indiantown",
+  "mecca-farms-agr-160-acre",
+  "camaro-farms-agricultural-land",
+]
+
 export default function LandServicesPage() {
-  const work = transactions
-    .filter((t) => t.assetClass === "land" || t.assetClass === "agricultural")
-    .slice(0, 6)
+  const work = landSlugs
+    .map((slug) => transactions.find((t) => t.slug === slug))
+    .filter((t): t is (typeof transactions)[number] => Boolean(t))
 
   return (
     <ServiceDetail
