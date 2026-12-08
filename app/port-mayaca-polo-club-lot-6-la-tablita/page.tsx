@@ -1,6 +1,6 @@
 import type { Metadata } from "next"
 import Link from "next/link"
-import { MapPin, ArrowLeft } from "lucide-react"
+import { MapPin, ArrowLeft, Download } from "lucide-react"
 import { ListingGallery, type GalleryImage } from "@/components/listing-gallery"
 import { CtaBand } from "@/components/cta-band"
 
@@ -56,7 +56,18 @@ export default function PortMayacaPage() {
               Port Mayaca, Martin County, Florida
             </p>
           </div>
-          <p className="text-lg font-semibold text-primary">Call for Details</p>
+          <div className="flex flex-col items-end gap-2">
+            <p className="text-lg font-semibold text-primary">Call for Details</p>
+            <a
+              href="/reports/Port-Mayaca-Polo-Project-Brochure.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 text-sm font-semibold text-accent hover:text-accent/80"
+            >
+              <Download className="size-4" />
+              Download PDF
+            </a>
+          </div>
         </div>
 
         <div className="mt-8">
