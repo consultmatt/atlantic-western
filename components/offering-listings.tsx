@@ -214,6 +214,17 @@ export function OfferingListings({
                     <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
                   </span>
                 )}
+                {listing.pdf && (
+                  <a
+                    href={listing.pdf}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-2 inline-flex items-center gap-2 text-sm font-semibold text-accent hover:text-accent/80"
+                    onClick={(e) => e.stopPropagation()}
+                  >
+                    Download PDF
+                  </a>
+                )}
               </>
             )
 
