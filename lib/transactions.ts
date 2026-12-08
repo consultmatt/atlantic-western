@@ -86,6 +86,7 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Various Private Clients',
     year: '1984 - To Date',
+    sortYear: '2026',
     overview:
       'Equestrian and Agricultural Development Acreage, Wellington, Florida.',
     outcome:
