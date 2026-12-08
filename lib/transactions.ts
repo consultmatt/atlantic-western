@@ -78,6 +78,21 @@ export const assetClassImages: Record<AssetClass, string> = {
 
 export const transactions: Transaction[] = [
   {
+    slug: 'wellington-equestrian-sales',
+    title: 'Wellington Equestrian Sales',
+    location: 'Wellington, Florida',
+    assetClass: 'equestrian',
+    service: 'brokerage',
+    clientType: 'private',
+    client: 'Various Private Clients',
+    year: '1984 - To Date',
+    overview:
+      'Equestrian and Agricultural Development Acreage, Wellington, Florida.',
+    outcome:
+      'For over 44 years, Atlantic Western has remained one of the primary market makers for high value equestrian and agricultural land in the Wellington and surrounding markets; executing over 10,000 acres comprising over $800,000,000 in total sales and advisory assignments.',
+    image: '/images/AWRC-Wellington-2024.jpg',
+  },
+  {
     slug: 'commercial-property-sale-mixed-use-office-retail',
     title: 'Commercial Property Sale',
     location: 'Southern California',
