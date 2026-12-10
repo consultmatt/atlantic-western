@@ -30,6 +30,7 @@ const featuredCategories: { assetClass: AssetClass; blurb: string; image?: strin
 
 const heroSlugs = [
   "cityplace-south-tower",
+  "wellington-equestrian-sales",
   "windsome-farms-80-acre",
   "225-acres-development-land-st-lucie",
   "centurion-office-tower-west-palm-beach-florida",
