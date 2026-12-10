@@ -79,7 +79,7 @@ export const assetClassImages: Record<AssetClass, string> = {
 export const transactions: Transaction[] = [
   {
     slug: 'wellington-equestrian-sales',
-    title: 'Wellington Equestrian Sales',
+    title: '44 Years Selling Wellington Land',
     location: 'Wellington, Florida',
     assetClass: 'equestrian',
     service: 'brokerage',
