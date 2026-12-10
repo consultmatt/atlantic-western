@@ -1080,19 +1080,7 @@ export const transactions: Transaction[] = [
     outcome: 'Atlantic Western was engaged to provide comprehensive property management, leasing and construction management services in connection with the physical and economic rehabilitation of this un-anchored center.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_033_Image_0001.jpg',
   },
-  {
-    slug: 'equestrian-development-land-wellington-florida',
-    title: 'Equestrian Development Land, Wellington, Florida',
-    location: 'Florida',
-    assetClass: 'equestrian',
-    service: 'brokerage',
-    clientType: 'private',
-    client: 'Private Interests',
-    overview: '112 acres - Undeveloped Land | Wellington, FL',
-    outcome: 'Atlantic Western assisted a private client in its as-is sale of this 112 acre tract, which was completed on an all cash basis for $14,400,000 within 10 months of engagement. Subsequently, as exclusive agents, engaged by the buyer, Atlantic Western created and executed a marketing and sales program for the development, sub-division and resale of this property.',
-    value: '$14,400,000',
-    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_088_Image_0001.jpg',
-  },
+
   {
     slug: 'nursery-acreage-wellington-florida',
     title: 'Nursery Acreage - Wellington, Florida',
