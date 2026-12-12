@@ -2043,6 +2043,7 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Private Client',
     year: '2024',
+    value: '$138,000',
     overview: 'Units 118 & 119 at 545 NW Mercantile Place, Port St. Lucie. Unit 118: $57,600 ($40 PSF), Unit 119: $80,400 ($40 PSF).',
     outcome: 'Atlantic Western represented the owner in the sale of these light industrial flex condominium units in Port St. Lucie.',
     image: '/images/offerings-Light-Industrial-Flex-Condominium-Units.jpg',
