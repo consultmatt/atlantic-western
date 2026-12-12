@@ -102,7 +102,6 @@ export const transactions: Transaction[] = [
     service: 'brokerage',
     clientType: 'private',
     client: 'Private Clients',
-    year: '2026',
     overview:
       '13,200 SF mixed-use office and retail building.',
     outcome:
@@ -152,7 +151,6 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Private Clients',
     value: '$1,875,000',
-    year: '2026',
     overview:
       'Parking lot and fast-food restaurant leased by Win-Dow Restaurant.',
     outcome:
@@ -169,7 +167,6 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Palm Beach Equine Sports Complex, LLC',
     value: '$25,000,000',
-    year: '2025',
     overview:
       'One of Wellington\u2019s oldest and most iconic equine commercial boarding facilities, this 42-acre property sits in the heart of the prestigious Equestrian Preserve. It features more than 340 stalls, comprehensive training facilities, and related commercial uses including veterinary and feed-store operations — with only three owners since its development in the mid-1970s.',
     outcome:
@@ -185,7 +182,6 @@ export const transactions: Transaction[] = [
     service: 'brokerage',
     clientType: 'private',
     client: 'Gracie Street Interior Design, Inc.',
-    year: '2025',
     overview:
       'Advisory to the principal and owner of Gracie Street Interiors on the sale of their downtown West Palm Beach commercial building, followed by tenant representation for their relocation.',
     outcome:
@@ -202,7 +198,6 @@ export const transactions: Transaction[] = [
     clientType: 'funds',
     client: 'United States Polo Association',
     value: '$110,000,000',
-    year: '2022',
     overview:
       'The 160-acre International Polo Club (IPC) complex in Wellington is the iconic hub of high goal polo in America and home of the United States Polo Association\u2019s (USPA) US Open Championship and the Gauntlet of Polo, consisting of 6 championship polo fields, stadium and equestrian infrastructure \u2014 the land under which was originally sold by Atlantic Western to IPC\u2019s original developer in 1997.',
     outcome:
@@ -251,7 +246,6 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Tommy Lee Jones',
     value: '$11,500,000',
-    year: '2019',
     overview:
       'San Saba Polo Farm, Wellington, Florida \u2014 55 acres with 2 polo fields, 48 stables, housing and related infrastructure.',
     outcome:
@@ -269,7 +263,6 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Private',
     value: '$13,000,000',
-    year: '2024',
     overview:
       'Originally known as Villa Gubbio and constructed in 2000 by the well-known luxury builder Laszlo Wagner, this two-story, Tuscan-designed 10,500 sf residence located in the exclusive Bridle Path sub-division of Palm Beach Polo & Country Club has long been considered one of the finest luxury homes in Wellington.',
     outcome:
@@ -286,7 +279,6 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Remuda Atl\u00e1ntico, LLC',
     value: '$3,400,000',
-    year: '2024',
     overview:
       'In 2024, Atlantic Western negotiated the $3,400,000 private treaty sale of this turn-key polo facility, within South Forty Polo Club \u2014 the only fractional equity polo club in the United States.',
     outcome:
@@ -303,7 +295,6 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Longfield Farm Florida & Clearwater Polo',
     value: '$3,700,000',
-    year: '2023',
     overview:
       'A 7.5-acre turn-key polo facility within South Forty Polo Club, the only fractional-equity polo club in the United States. Atlantic Western negotiated the $3,700,000 private treaty sale of this property \u2014 the highest price paid to date for a property within South Forty Polo Club.',
     outcome:
@@ -320,7 +311,6 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Payson Park Thoroughbred Training Center, Inc.',
     value: '$5,100,000',
-    year: '2023',
     overview:
       'Following Atlantic Western\u2019s advisory role in assisting the owner during 2015-2018 in its sale of the Payson Park Training Center, in 2023, the owner\u2019s representatives elected to market and sell the remaining 258 acres.',
     outcome:
@@ -337,7 +327,6 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'PSF POLO LLC',
     value: '$3,000,000',
-    year: '2023',
     overview:
       'Following Atlantic Western\u2019s 2020 sale of 40 acres within Port Mayaca Polo Club, PSF Polo developed a state of the art polo facility including a 28-stall barn, clubhouse, tournament field and equestrian infrastructure.',
     outcome:
@@ -354,7 +343,6 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'United States Polo Association',
     value: '$12,400,000',
-    year: '2023',
     overview:
       'Windsome Estates Replat \u2014 40 acres, Wellington, Florida.',
     outcome:
@@ -372,7 +360,6 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Affiliates of H & J Contracting, Inc.',
     value: '$1,500,000',
-    year: '2023',
     overview:
       '10 acres zoned heavy industrial on N. Rock Road, in St. Lucie County\u2019s Russakis Business Park.',
     outcome:
@@ -389,7 +376,6 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Private Interests',
     value: '$1,550,000',
-    year: '2021',
     overview:
       'Originally developed by the legendary 10-goal polo star Memo Gracida, the 162-acre Portales Polo Horse Ranch includes 3 barns, two regulation polo fields, 21 paddocks, together with an 85+-acre improved pasture and support infrastructure.',
     outcome:
@@ -406,7 +392,6 @@ export const transactions: Transaction[] = [
     clientType: 'funds',
     client: 'International Farming Corp. Affiliates',
     value: '$17,930,000',
-    year: '2020',
     overview:
       '969+ acres of agricultural ranch land in Palm Beach County sold in two tranches to affiliates of Florida Power & Light.',
     outcome:
@@ -423,7 +408,6 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Ashbourne Farms & BlueGrass South Properties',
     value: '$5,200,000',
-    year: '2020',
     overview:
       'This 30-acre farm is one of the largest improved equestrian facilities in Loxahatchee, including a stable, polo field, improved Grand Prix riding ring, various residences and maintenance facilities.',
     outcome:
@@ -440,7 +424,6 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Windsome Farms Limited',
     value: '$17,450,000',
-    year: '2020',
     overview:
       'Windsome Farms was Wellington\u2019s largest and most iconic equestrian facility available for sale. Exquisitely developed and maintained, this unique 80-acre property includes a 52-stall European-designed stable, a 5-acre Bermuda-grass Grand Prix field, sand jumping ring, training and championship dressage rings, together with paddocks, support and maintenance facilities, apartments, and residences.',
     outcome:
@@ -456,7 +439,6 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Private Clients',
     value: '$2,050,000',
-    year: '2025',
     overview:
       'A five-acre equestrian property in Loxahatchee — sold by Atlantic Western twice within a three-year period.',
     outcome:
@@ -473,7 +455,6 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Private Client',
     value: '$3,000,000',
-    year: '2025',
     overview:
       'Owned by the same family for over 24 years, this 10-acre homestead included a residence and stabling with end-of-road privacy that challenged exposure.',
     outcome:
@@ -506,7 +487,6 @@ export const transactions: Transaction[] = [
     clientType: 'funds',
     client: 'International Farming Corp. Affiliates',
     value: '$4,000,000',
-    year: '2017',
     overview:
       '300+ acres, Palm Beach County, Florida.',
     outcome:
@@ -523,7 +503,6 @@ export const transactions: Transaction[] = [
     clientType: 'funds',
     client: 'Gramercy Property Trust',
     value: '$900,000',
-    year: '2016',
     overview:
       '12,315 SF office building complex, West Palm Beach, Florida.',
     outcome:
@@ -541,7 +520,6 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Loxahatchee Pines Golf Center',
     value: '$2,100,000',
-    year: '1999, 2004 & 2015',
     overview:
       '20-acre par-3 executive golf course and proshop on Southern Boulevard, West Palm Beach, Florida.',
     outcome:
@@ -559,7 +537,6 @@ export const transactions: Transaction[] = [
     clientType: 'institutional',
     client: 'FL Indrio LLC (an affiliate of Lehman Brothers)',
     value: '$1,795,000',
-    year: '2014',
     overview:
       '225 acres of development land at I-95 and Midway Road in Saint Lucie County, Florida.',
     outcome:
@@ -577,7 +554,6 @@ export const transactions: Transaction[] = [
     clientType: 'institutional',
     client: 'FL 5931 W Commercial Blvd. LLC (an affiliate of Lehman Brothers)',
     value: '$900,000',
-    year: '2013',
     overview:
       '7.38 acres of commercial development land on West Commercial Boulevard in Tamarac, Broward County, Florida.',
     outcome:
@@ -594,7 +570,6 @@ export const transactions: Transaction[] = [
     service: 'brokerage',
     clientType: 'private',
     client: 'Private Interests',
-    year: '2012',
     overview:
       'Payson Park \u2014 a 405-acre legendary Thoroughbred training facility in Indiantown, Florida, offered for sale for the first time in over 30 years.',
     outcome:
@@ -628,7 +603,6 @@ export const transactions: Transaction[] = [
     clientType: 'institutional',
     client: 'FL Indiantown LLC (an affiliate of Lehman Brothers)',
     value: '$3,660,800',
-    year: '2012',
     overview:
       '572 acres of agricultural and development land, formerly known as the Quillen Acreage, in Indiantown, Florida.',
     outcome:
@@ -646,7 +620,6 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Mecca Farm Affiliates & Hughes Construction Affiliates',
     value: '$2,400,000',
-    year: '2022',
     overview:
       '6.8 acres at the Northwest Corner of Acme Dairy Rd. and Boynton Beach Blvd. in Palm Beach County\u2019s AG Reserve, Palm Beach County, Florida.',
     outcome:
@@ -663,7 +636,6 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Port Mayaca Development Company and related interests',
     value: '$9,500,000',
-    year: '2021',
     overview:
       'Phase 2 Port Mayaca Plantation \u2014 565+ acres, Martin County, Florida.',
     outcome:
@@ -679,7 +651,6 @@ export const transactions: Transaction[] = [
     service: 'brokerage',
     clientType: 'private',
     client: 'Private Interests',
-    year: '2021',
     overview:
       '100+ acres owned by affiliates of Florida Power & Light (FPL), located in NW Marion County, Florida.',
     outcome:
@@ -697,7 +668,6 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Mecca Farm Affiliates',
     value: '$1,400,000',
-    year: '2021',
     overview:
       '6.8 acres at the Northwest Corner of Acme Dairy Rd. and Boynton Beach Blvd. in Palm Beach County\u2019s AG Reserve, Palm Beach County, Florida.',
     outcome:
@@ -714,7 +684,6 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Mecca Farm Affiliates & Private Investors',
     value: '$16,300,000',
-    year: '2019',
     overview:
       '160+ acres \u2014 AGR Farm Land, Palm Beach County, Florida.',
     outcome:
@@ -731,7 +700,6 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Private Investors',
     value: '$12,025,000',
-    year: '2018',
     overview:
       '37+ acres, Palm Beach County, Florida.',
     outcome:
@@ -749,7 +717,6 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Private Interests',
     value: '$13,600,000',
-    year: '2007',
     overview:
       'Three agricultural tracts totaling 37.5 acres situated along the Florida Turnpike in Lake Worth, Florida.',
     outcome:
@@ -800,7 +767,6 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Ironwood Properties, Delray Beach, FL',
     value: '$10,000,000',
-    year: '2006',
     // Order directly after the 2007 La Herradura deal while still displaying 2006.
     sortYear: '2007',
     overview:
@@ -819,7 +785,6 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Private Interests, Wellington, FL',
     value: '$6,500,000',
-    year: '2005',
     // Order directly after The Strand deal while still displaying 2005.
     sortYear: '2007',
     overview:
@@ -856,7 +821,6 @@ export const transactions: Transaction[] = [
     client:
       'First Bank, N.A., West Palm Beach, FL & American Financial Realty Trust, Philadelphia, PA',
     value: '$9,800,000',
-    year: '2005',
     // Order directly after the Publix outparcels deal while still displaying 2005.
     sortYear: '2007',
     overview:
@@ -874,7 +838,6 @@ export const transactions: Transaction[] = [
     service: 'brokerage',
     clientType: 'private',
     client: 'Wellington Golf Group, LLC, Wellington, Florida',
-    year: '2004',
     // Order directly after the Sale of Office Building deal.
     sortYear: '2007',
     overview:
@@ -893,7 +856,6 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Lara Enterprises, Coral Springs, Florida',
     value: '$5,500,000',
-    year: '2004',
     // Order directly after the Sale of Wellington Golf & Country Club deal.
     sortYear: '2007',
     overview: '547 acres of undeveloped industrial land in Palm Beach County, Florida.',
@@ -910,7 +872,6 @@ export const transactions: Transaction[] = [
     service: 'brokerage',
     clientType: 'private',
     client: 'Ironwood Properties',
-    year: '2004',
     // Order directly after the Sale of 547 Acres deal.
     sortYear: '2007',
     overview:
@@ -928,7 +889,6 @@ export const transactions: Transaction[] = [
     service: 'brokerage',
     clientType: 'private',
     client: 'Woolbright Development Corp.',
-    year: '2004',
     // Order directly after the 10,000 SF Commercial Condominiums deal.
     sortYear: '2007',
     overview:
@@ -947,7 +907,6 @@ export const transactions: Transaction[] = [
     clientType: 'funds',
     client: 'American Financial Realty Trust, Philadelphia, PA',
     value: '$7,000,000',
-    year: '2004',
     overview:
       'The Wachovia Bank Building, a historic Class B office building on Banyan Street in the heart of downtown West Palm Beach.',
     outcome:
@@ -964,7 +923,6 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Ironwood Properties, Delray Beach, Florida',
     value: '$3,500,000',
-    year: '2004',
     overview:
       'A boutique office building situated in the heart of downtown Delray Beach.',
     outcome:
@@ -997,7 +955,6 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Silverlake Enterprises, Loxahatchee, Florida',
     value: '$5,625,000',
-    year: '2004',
     overview:
       'A 59 acre nursery on open acreage in Wellington, sold for equestrian development purposes.',
     outcome:
@@ -1014,7 +971,6 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Intracoastal Health Systems',
     value: '$3,500,000',
-    year: '2003',
     overview:
       "St. Mary's Medical Office Building, a multi-tenant medical office property in Royal Palm Beach.",
     outcome:
@@ -1030,7 +986,6 @@ export const transactions: Transaction[] = [
     service: 'brokerage',
     clientType: 'private',
     client: 'Woolbright Development Corp.',
-    year: '2003',
     overview:
       'Universal Plaza, a power center fronting University Drive in Lauderhill.',
     outcome:
@@ -1046,7 +1001,6 @@ export const transactions: Transaction[] = [
     service: 'management',
     clientType: 'private',
     client: 'High Rock Lake Company',
-    year: '2003',
     overview:
       'Worth Plaza, an un-anchored neighborhood center fronting Lake Worth Road in suburban Lake Worth.',
     outcome:
@@ -1063,7 +1017,6 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Private Interests',
     value: '$14,400,000',
-    year: '2003',
     overview:
       '112 acres of undeveloped equestrian development land in Wellington.',
     outcome:
@@ -1080,7 +1033,6 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Private Interests',
     value: '$3,000,000',
-    year: '2002',
     overview:
       'A 40 acre full-service polo and equestrian complex in Wellington.',
     outcome:
@@ -1097,7 +1049,6 @@ export const transactions: Transaction[] = [
     clientType: 'institutional',
     client: 'Emmes Asset Management, New York, NY',
     value: '$7,200,000',
-    year: '2002',
     overview:
       'Twin Oak Plaza, a Winn-Dixie anchored center fronting Davie Boulevard in Ft. Lauderdale.',
     outcome:
@@ -1620,7 +1571,6 @@ export const transactions: Transaction[] = [
     slug: 'palm-beach-polo-wellington-florida',
     title: 'Palm Beach Polo, Wellington, Florida',
     year: '2026',
-    year: '2026',
     location: 'Florida',
     assetClass: 'equestrian',
     service: 'brokerage',
@@ -1892,7 +1842,6 @@ export const transactions: Transaction[] = [
     clientType: 'institutional',
     client: 'Church Loans & Investment Trust',
     value: '$1,300,000',
-    year: '2011',
     overview: 'Foreclosed 1.5 acre commercial tract in Miami-Dade County, Florida.',
     outcome: 'Exclusively engaged by this nationwide lender, Atlantic Western facilitated the $1,300,000 sale of this commercial tract to an institutional buyer.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_072_Image_0001.jpg',
@@ -1907,7 +1856,6 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Trucane Sugar Corp. / Lake Point LLC',
     value: '$23,000,000',
-    year: '2008',
     overview: '1,200 acres of sugar cane and citrus farm land at Pt. Mayaca, Martin County, Florida.',
     outcome: 'In 2008, in connection with Lakepoint Phase I, Atlantic Western facilitated the entitlements and sale of this 1,200 acre sugar cane and citrus farm to investors for $23,000,000. Atlantic Western also arranged and facilitated $41,000,000 in operating debt that financed the purchase.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_075_Image_0001.jpg',
@@ -1921,7 +1869,6 @@ export const transactions: Transaction[] = [
     service: 'brokerage',
     clientType: 'private',
     client: 'Trucane Sugar Corp. / Lake Point LLC',
-    year: '2004',
     overview: '2,200 acres of sugar cane and citrus farm land at Pt. Mayaca, Martin County, Florida.',
     outcome: 'In 2004, Atlantic Western assisted the owner of this sugar cane and citrus farm to identify possible disposition alternatives. Within 3 months, Atlantic Western assembled a group of investors that contracted to acquire the first phase of over 1,000 acres.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_079_Image_0001.jpg',
@@ -1936,7 +1883,6 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Private Interests',
     value: '$35,000,000',
-    year: '2011',
     overview: '14,000 acres known as the Escape Ranch; considered to be one of the finest recreational/conservation ranches in Florida.',
     outcome: 'During 2010-2011, Atlantic Western was exclusively engaged as co-brokers with Hall & Hall to provide brokerage services for this $35,000,000 trophy/legacy ranch in central Florida; which efforts successfully resulted in the sale of 50% interest in the ranch.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_070_Image_0001.jpg',
@@ -2004,7 +1950,6 @@ export const transactions: Transaction[] = [
     service: 'brokerage',
     clientType: 'private',
     client: 'Camaro Farms, Inc., Pahokee, FL',
-    year: '1999',
     overview: 'Western Palm Beach County, FL | 1,350 acre farm.',
     outcome: "Atlantic Western was engaged as a strategic advisor for the owner's negotiation with South Florida Water Management's acquisition of this strategic parcel as part of the Everglades restoration project.",
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_095_Image_0001.jpg',
