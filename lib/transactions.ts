@@ -96,6 +96,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'commercial-property-sale-mixed-use-office-retail',
     title: 'Commercial Property Sale',
+    year: '2026',
     location: 'Southern California',
     assetClass: 'office',
     service: 'brokerage',
@@ -144,6 +145,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'commercial-property-sale-window-restaurant',
     title: 'Commercial Property Sale',
+    year: '2026',
     location: 'Southern California',
     assetClass: 'retail',
     service: 'brokerage',
@@ -160,6 +162,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'palm-beach-equine-sports-complex',
     title: 'Palm Beach Equine Sports Complex',
+    year: '2026',
     location: 'Southfields, Wellington, Florida',
     assetClass: 'equestrian',
     service: 'brokerage',
@@ -176,6 +179,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'gracie-street-interiors',
     title: 'Lease to Gracie Street Interiors',
+    year: '2004',
     location: 'West Palm Beach, Florida',
     assetClass: 'retail',
     service: 'brokerage',
@@ -191,6 +195,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'international-polo-club-valuation',
     title: 'Valuation & Advisory for International Polo Club',
+    year: '2022',
     location: 'Wellington, Florida',
     assetClass: 'equestrian',
     service: 'finance',
@@ -239,6 +244,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'san-saba-polo-farm',
     title: 'Sale of San Saba Polo Farm \u2014 55-Acre Polo & Equestrian Complex',
+    year: '1992',
     location: 'Wellington, Florida',
     assetClass: 'equestrian',
     service: 'brokerage',
@@ -255,6 +261,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'villa-gubbio-palm-beach-polo',
     title: 'Sale of Residence \u2014 Palm Beach Polo & Country Club',
+    year: '1992',
     location: 'Palm Beach Polo & Country Club, Wellington, Florida',
     address: '2981 Hurlingham Dr., Palm Beach Polo & Country Club, Wellington, Florida',
     assetClass: 'multifamily',
@@ -272,6 +279,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'travieso-polo-farm-south-forty',
     title: 'Sale of Travieso Polo Farm \u2014 South Forty Polo Club',
+    year: '1992',
     location: 'Wellington, Florida',
     assetClass: 'equestrian',
     service: 'brokerage',
@@ -288,6 +296,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'longfield-polo-farm-south-forty',
     title: 'Sale of Longfield Polo Farm \u2014 South Forty Polo Club',
+    year: '1992',
     location: 'Wellington, Florida',
     assetClass: 'equestrian',
     service: 'brokerage',
@@ -304,6 +313,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'payson-stud-258-acre',
     title: 'Sale of Payson Stud 258-Acre Horse Farm',
+    year: '1992',
     location: 'Martin County, Florida',
     assetClass: 'equestrian',
     service: 'brokerage',
@@ -320,6 +330,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'port-mayaca-40-acre-polo-farm',
     title: 'Sale of 40-Acre Polo Farm \u2014 Port Mayaca Polo Club',
+    year: '1992',
     location: 'Martin County, Florida',
     assetClass: 'equestrian',
     service: 'brokerage',
@@ -336,6 +347,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'windsome-estates-replat-uspa',
     title: 'Sale of 40 Acres Windsome Estates Replat',
+    year: '1992',
     location: 'Wellington, Florida',
     assetClass: 'land',
     service: 'brokerage',
@@ -352,6 +364,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'heavy-industrial-n-rock-road',
     title: 'Sale of Heavy Industrial Development Land \u2014 N. Rock Road',
+    year: '1992',
     location: 'St. Lucie County, Florida',
     address: 'N. Rock Road, Russakis Business Park, St. Lucie County, FL',
     assetClass: 'industrial',
@@ -369,6 +382,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'portales-polo-horse-ranch',
     title: 'Sale of Portales \u2014 162-Acre Polo Horse Farm & Ranch',
+    year: '1992',
     location: 'Martin County, Florida',
     assetClass: 'equestrian',
     service: 'brokerage',
@@ -385,6 +399,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'moss-ranch-969-acre',
     title: 'Sale of 969+ Acres to FPL',
+    year: '1992',
     location: 'Palm Beach County, Florida',
     assetClass: 'agricultural',
     service: 'brokerage',
@@ -401,6 +416,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'ashbourne-30-acre-equestrian',
     title: 'Sale of 30-Acre Equestrian Complex',
+    year: '1992',
     location: 'Loxahatchee, Florida',
     assetClass: 'equestrian',
     service: 'acquisition',
@@ -417,6 +433,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'windsome-farms-80-acre',
     title: 'Sale of Windsome Farms \u2014 80-Acre Equestrian Complex',
+    year: '1992',
     location: 'Wellington, Florida',
     assetClass: 'equestrian',
     service: 'brokerage',
@@ -432,6 +449,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'loxahatchee-5-acre-equestrian',
     title: 'Sale of 5-Acre Equestrian Property',
+    year: '1992',
     location: 'Loxahatchee, Florida',
     assetClass: 'equestrian',
     service: 'brokerage',
@@ -448,6 +466,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'wellington-10-acre-homestead',
     title: 'Sale of 10-Acre Equestrian Homestead',
+    year: '1992',
     location: 'Wellington, Florida',
     assetClass: 'equestrian',
     service: 'brokerage',
@@ -480,6 +499,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'land-sale-300-acres-fpl',
     title: 'Land Sale of 300+ Acres to FPL',
+    year: '1997',
     location: 'Palm Beach County, Florida',
     assetClass: 'agricultural',
     service: 'brokerage',
@@ -496,6 +516,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'bank-of-america-office-building',
     title: 'Sale of Bank of America Office Building',
+    year: '1992',
     location: 'West Palm Beach, Florida',
     assetClass: 'office',
     service: 'brokerage',
@@ -512,6 +533,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'pines-golf-center-loxahatchee',
     title: 'Sale of Pines Golf Center',
+    year: '1992',
     location: 'West Palm Beach, Florida',
     address: 'SR 80, Southern Boulevard, West Palm Beach, FL',
     assetClass: 'land',
@@ -529,6 +551,7 @@ export const transactions: Transaction[] = [
   {
     slug: '225-acres-development-land-st-lucie',
     title: 'Sale of 225 Acres Development Land',
+    year: '1992',
     location: 'Saint Lucie County, Florida',
     address: 'I-95 & Midway Road, Saint Lucie County, FL',
     assetClass: 'land',
@@ -546,6 +569,7 @@ export const transactions: Transaction[] = [
   {
     slug: '7-38-acres-development-land-tamarac',
     title: 'Sale of 7.38 Acres Development Land',
+    year: '1992',
     location: 'Tamarac, Broward County, Florida',
     address: '5931 W Commercial Blvd, Tamarac, Broward County, FL',
     assetClass: 'land',
@@ -563,6 +587,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'payson-park-thoroughbred-facility',
     title: 'Payson Park \u2014 405-Acre Thoroughbred Training Facility',
+    year: '2012',
     location: 'Indiantown, Florida',
     address: 'Kanner Highway (SR-76), Indiantown, FL',
     assetClass: 'equestrian',
@@ -595,6 +620,7 @@ export const transactions: Transaction[] = [
   {
     slug: '572-acres-agricultural-land-indiantown',
     title: 'Sale of 572 Acres of Agricultural Land',
+    year: '1992',
     location: 'Indiantown, Florida',
     address: 'Formerly the Quillen Acreage, Indiantown, FL',
     assetClass: 'agricultural',
@@ -612,6 +638,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'self-storage-development-land',
     title: 'Sale of 2 Acres for Self-Storage Development',
+    year: '1992',
     location: 'AG Reserve, Palm Beach County, Florida',
     address: 'NW Corner of Acme Dairy Rd. & Boynton Beach Blvd., AG Reserve, Palm Beach County, FL',
     assetClass: 'land',
@@ -629,6 +656,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'port-mayaca-plantation-phase-2',
     title: 'Sellout of 360 Acres in Martin County, FL',
+    year: '2021',
     location: 'Martin County, Florida',
     assetClass: 'equestrian',
     service: 'management',
@@ -645,6 +673,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'sale-of-100-acres-martin-county',
     title: 'Sale of 100 Acres in Marion County, Florida',
+    year: '1992',
     location: 'Marion County, Florida',
     assetClass: 'equestrian',
     service: 'brokerage',
@@ -660,6 +689,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'sale-of-1-5-acre-outparcel-palm-beach',
     title: 'Sale of 1.5 Acres Outparcel in Palm Beach County',
+    year: '1992',
     location: 'AG Reserve, Palm Beach County, Florida',
     address: 'NW Corner of Acme Dairy Rd. & Boynton Beach Blvd., AG Reserve, Palm Beach County, FL',
     assetClass: 'land',
@@ -677,6 +707,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'mecca-farms-agr-160-acre',
     title: 'Sale of Mecca Farms \u2014 160+ Acre AGR Farmland',
+    year: '1992',
     location: 'Palm Beach County, Florida',
     assetClass: 'land',
     service: 'brokerage',
@@ -693,6 +724,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'mattamy-37-acre-mixed-use',
     title: 'Sale of 37-Acre Mixed-Use Tract in Palm Beach County',
+    year: '1992',
     location: 'Palm Beach County, Florida',
     assetClass: 'land',
     service: 'brokerage',
@@ -709,6 +741,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'turnpike-frontage-tracts',
     title: 'Sale of 37.5 Acres of Turnpike Frontage Tracts',
+    year: '1992',
     location: 'Lake Worth, Florida',
     address: 'Lake Worth, Florida',
     assetClass: 'land',
@@ -760,6 +793,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'the-strand-development-tract',
     title: 'Sale of Development Land',
+    year: '1992',
     location: 'Delray Beach, Florida',
     assetClass: 'land',
     service: 'brokerage',
@@ -778,6 +812,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'catamount-polo-farm',
     title: 'Sale of Catamount Polo Farm',
+    year: '1992',
     location: 'Wellington, Florida',
     assetClass: 'equestrian',
     service: 'brokerage',
@@ -813,6 +848,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'reflections-office-towers',
     title: 'Sale of Office Building',
+    year: '1992',
     location: 'West Palm Beach, Florida',
     assetClass: 'office',
     service: 'brokerage',
@@ -832,6 +868,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'wellington-golf-country-club',
     title: 'Sale of Wellington Golf & Country Club',
+    year: '1992',
     location: 'Wellington, Florida',
     assetClass: 'land',
     service: 'brokerage',
@@ -849,6 +886,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'lara-547-acres-industrial-land',
     title: 'Sale of 547 Acres',
+    year: '1992',
     location: 'Palm Beach County, Florida',
     assetClass: 'land',
     service: 'brokerage',
@@ -866,6 +904,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'magnolia-court-commercial-condos',
     title: '10,000 SF Commercial Condominiums',
+    year: '2004',
     location: 'West Palm Beach, Florida',
     assetClass: 'office',
     service: 'brokerage',
@@ -883,6 +922,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'hillsboro-square-retail-center',
     title: 'Management & Sale of 127,000 SF Retail Center',
+    year: '2002',
     location: 'Deerfield Beach, Florida',
     assetClass: 'retail',
     service: 'brokerage',
@@ -900,6 +940,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'wachovia-bank-office-building',
     title: 'Lease & Sale of 58,000 SF Office',
+    year: '2004',
     location: 'West Palm Beach, Florida',
     assetClass: 'office',
     service: 'brokerage',
@@ -916,6 +957,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'delray-boutique-office-building',
     title: 'Sale of 16,000 SF Office Building',
+    year: '1992',
     location: 'Delray Beach, Florida',
     assetClass: 'office',
     service: 'brokerage',
@@ -948,6 +990,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'wellington-nursery',
     title: 'Sale of Nursery',
+    year: '1992',
     location: 'Wellington, Florida',
     assetClass: 'retail',
     service: 'brokerage',
@@ -964,6 +1007,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'st-marys-medical-office',
     title: 'Sale of 30,000 SF Medical Office',
+    year: '1992',
     location: 'Royal Palm Beach, Florida',
     assetClass: 'office',
     service: 'brokerage',
@@ -980,6 +1024,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'universal-plaza-power-center',
     title: 'Management & Sale of 225,000 SF Retail Plaza',
+    year: '2002',
     location: 'Lauderhill, Florida',
     assetClass: 'retail',
     service: 'brokerage',
@@ -995,6 +1040,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'worth-plaza-retail-center',
     title: 'Management, Leasing, & Construction of 89,000 SF Retail Center',
+    year: '1994',
     location: 'Lake Worth, Florida',
     assetClass: 'retail',
     service: 'management',
@@ -1010,6 +1056,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'wellington-development-land-112',
     title: 'Sale of Development Land',
+    year: '1992',
     location: 'Wellington, Florida',
     assetClass: 'land',
     service: 'brokerage',
@@ -1026,6 +1073,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'wellington-polo-complex',
     title: 'Sale of Polo Complex',
+    year: '1992',
     location: 'Wellington, Florida',
     assetClass: 'land',
     service: 'brokerage',
@@ -1042,6 +1090,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'twin-oak-plaza',
     title: 'Management, Leasing & Sale of 114,886 SF Retail Plaza',
+    year: '1994',
     location: 'Ft. Lauderdale, Florida',
     assetClass: 'retail',
     service: 'management',
@@ -1284,6 +1333,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'commercial-acreage-wellington-florida',
     title: 'Commercial Acreage, Wellington, Florida',
+    year: '2026',
     location: 'Florida',
     assetClass: 'land',
     service: 'brokerage',
@@ -1344,6 +1394,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'commercial-acreage-powerline-industrial-center-pompano-beach',
     title: 'Commercial Acreage, Powerline Industrial Center, Pompano Beach, FL',
+    year: '2026',
     location: 'FL',
     assetClass: 'retail',
     service: 'brokerage',
@@ -1520,6 +1571,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'commercial-acreage-palm-beach-and-indian-river-counties-flor',
     title: 'Commercial Acreage, Palm Beach and Indian River Counties, Florida',
+    year: '2026',
     location: 'Florida',
     assetClass: 'land',
     service: 'brokerage',
@@ -1532,6 +1584,8 @@ export const transactions: Transaction[] = [
   {
     slug: 'palm-beach-polo-wellington-florida',
     title: 'Palm Beach Polo, Wellington, Florida',
+    year: '2026',
+    year: '2026',
     location: 'Florida',
     assetClass: 'equestrian',
     service: 'brokerage',
@@ -1620,6 +1674,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'wellington-marketplace-center-wellington-florida',
     title: 'Wellington Marketplace Center, Wellington, Florida',
+    year: '1994',
     location: 'Florida',
     assetClass: 'retail',
     service: 'brokerage',
@@ -1775,6 +1830,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'church-loans-commercial-land',
     title: 'Church Loans & Investment Trust — Sale of Commercial Land',
+    year: '2011',
     location: 'Miami-Dade County, Florida',
     assetClass: 'land',
     service: 'brokerage',
@@ -1789,6 +1845,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'trucane-1200-acre-farm',
     title: 'Trucane Sugar Corp. — $23,000,000 Sale of 1,200 Acres',
+    year: '2008',
     location: 'Pt. Mayaca, Martin County, Florida',
     assetClass: 'land',
     service: 'brokerage',
@@ -1803,6 +1860,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'trucane-2200-acre-farm',
     title: 'Trucane Sugar Corp. — Purchase & Sale of 2,200 Acres',
+    year: '2008',
     location: 'Pt. Mayaca, Martin County, Florida',
     assetClass: 'agricultural',
     service: 'brokerage',
@@ -1816,6 +1874,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'escape-ranch-14000-acres',
     title: 'Escape Ranch — Sale of 14,000 Acres',
+    year: '2011',
     location: 'Kenansville, Osceola County, Florida',
     assetClass: 'agricultural',
     service: 'brokerage',
@@ -1884,6 +1943,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'camaro-farms-agricultural-land',
     title: 'Camaro Farms — 1,350-Acre Agricultural Land',
+    year: '1999',
     location: 'Palm Beach County, Florida',
     assetClass: 'agricultural',
     service: 'brokerage',
