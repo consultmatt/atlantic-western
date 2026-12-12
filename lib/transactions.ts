@@ -1389,7 +1389,7 @@ export const transactions: Transaction[] = [
     overview: 'Centurion Office Tower | Forum Way, West Palm Beach, FL | 145,000 sf class A office',
     outcome: 'As advisors to Apollo, Atlantic Western originated, underwrote and closed the $55,000,000 equity and debt refinancing of the Master Limited Partnership which owned a 700,000 sf portfolio of class A office buildings, including the Centurion Tower. Atlantic Western subsequently advised Apollo in the sale of its partnership interests to Crocker Real Estate Investment Trust.',
     value: '$55,000,000',
-    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_010_Image_0001.jpg',
+    image: '/images/Centurion-Building-Hero.jpg',
   },
   {
     slug: 'glades-twin-office-boca-raton-florida',
