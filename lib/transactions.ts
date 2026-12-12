@@ -992,7 +992,7 @@ export const transactions: Transaction[] = [
     title: 'Sale of Nursery',
     year: '1992',
     location: 'Wellington, Florida',
-    assetClass: 'retail',
+    assetClass: 'agricultural',
     service: 'brokerage',
     clientType: 'private',
     client: 'Silverlake Enterprises, Loxahatchee, Florida',
