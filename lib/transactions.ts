@@ -1822,6 +1822,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'loggers-run-boca-raton-florida',
     title: 'Loggers Run, Boca Raton , Florida',
+    image: '/placeholder.svg',
     year: '1991',
     location: 'Florida',
     assetClass: 'retail',
@@ -1834,6 +1835,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'sample-square-deerfield-beach-florida',
     title: 'Sample Square, Deerfield Beach, Florida',
+    image: '/placeholder.svg',
     year: '1991',
     location: 'Florida',
     assetClass: 'retail',
