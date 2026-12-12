@@ -1107,6 +1107,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'universal-plaza-lauderhill-florida',
     title: 'Universal Plaza, Lauderhill, Florida',
+    year: '2004',
     location: 'Florida',
     assetClass: 'retail',
     service: 'brokerage',
@@ -1120,6 +1121,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'worth-plaza-lake-worth-florida',
     title: 'Worth Plaza, Lake Worth, Florida',
+    year: '2003',
     location: 'Florida',
     assetClass: 'retail',
     service: 'brokerage',
@@ -1133,6 +1135,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'nursery-acreage-wellington-florida',
     title: 'Nursery Acreage - Wellington, Florida',
+    year: '2004',
     location: 'Florida',
     assetClass: 'equestrian',
     service: 'brokerage',
@@ -1146,6 +1149,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'equestrian-development-land-wellington-florida',
     title: 'Equestrian Development Land, Wellington, Florida',
+    year: '2002',
     location: 'Florida',
     assetClass: 'equestrian',
     service: 'brokerage',
@@ -1158,6 +1162,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'twin-oak-plaza-ft-lauderdale-florida',
     title: 'Twin Oak Plaza, Ft. Lauderdale, Florida',
+    year: '2002',
     location: 'Florida',
     assetClass: 'retail',
     service: 'brokerage',
@@ -1171,6 +1176,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'coral-palm-plaza-coral-springs-florida',
     title: 'Coral Palm Plaza, Coral Springs, Florida',
+    year: '2002',
     location: 'Florida',
     assetClass: 'retail',
     service: 'brokerage',
@@ -1183,6 +1189,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'transfer-of-development-rights-tdr-west-palm-beach-florida',
     title: 'Transfer of Development Rights (TDR), West Palm Beach, Florida',
+    year: '2001',
     location: 'Florida',
     assetClass: 'land',
     service: 'brokerage',
@@ -1195,6 +1202,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'magnolia-townhomes-west-palm-beach-florida',
     title: 'Magnolia Townhomes, West Palm Beach, Florida',
+    year: '2001',
     location: 'Florida',
     assetClass: 'multifamily',
     service: 'brokerage',
@@ -1208,6 +1216,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'industrial-land-volusia-county-florida',
     title: 'Industrial Land, Volusia County, Florida',
+    year: '2001',
     location: 'Florida',
     assetClass: 'industrial',
     service: 'brokerage',
@@ -1220,6 +1229,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'binks-forest-golf-amp-country-club-florida',
     title: 'Binks Forest Golf &amp; Country Club, Florida',
+    year: '2001',
     location: 'Florida',
     assetClass: 'land',
     service: 'brokerage',
@@ -1233,6 +1243,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'brandywine-office-complex-west-palm-beach-florida',
     title: 'Brandywine Office Complex, West Palm Beach, Florida',
+    year: '2000',
     location: 'Florida',
     assetClass: 'office',
     service: 'brokerage',
@@ -1245,6 +1256,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'plantation-village-shopping-center-plantation-florida',
     title: 'Plantation Village Shopping Center, Plantation, Florida',
+    year: '1999',
     location: 'Florida',
     assetClass: 'retail',
     service: 'brokerage',
@@ -1258,6 +1270,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'lantana-center-lantana-florida',
     title: 'Lantana Center, Lantana, Florida',
+    year: '1999',
     location: 'Florida',
     assetClass: 'retail',
     service: 'brokerage',
@@ -1271,6 +1284,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'agricultural-land-palm-beach-county-florida',
     title: 'Agricultural Land, Palm Beach County, Florida',
+    year: '1998',
     location: 'Florida',
     assetClass: 'land',
     service: 'brokerage',
@@ -1283,6 +1297,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'carol-city-apartments-dade-county-florida',
     title: 'Carol City Apartments, Dade County, Florida',
+    year: '1998',
     location: 'Florida',
     assetClass: 'multifamily',
     service: 'brokerage',
@@ -1296,6 +1311,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'agricultural-land-wellington-florida',
     title: 'Agricultural Land, Wellington, Florida',
+    year: '1998',
     location: 'Florida',
     assetClass: 'equestrian',
     service: 'brokerage',
@@ -1309,6 +1325,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'port-st-lucie-shopping-center-st-lucie-florida',
     title: 'Port St. Lucie Shopping Center, St. Lucie, Florida',
+    year: '1998',
     location: 'Florida',
     assetClass: 'retail',
     service: 'brokerage',
@@ -1321,6 +1338,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'forest-hill-plaza-west-palm-beach-florida',
     title: 'Forest Hill Plaza, West Palm Beach, Florida',
+    year: '1998',
     location: 'Florida',
     assetClass: 'retail',
     service: 'brokerage',
@@ -1346,6 +1364,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'southgate-aka-champions-gate-orlando-florida',
     title: 'Southgate aka Champions Gate, Orlando, Florida',
+    year: '1997',
     location: 'Florida',
     assetClass: 'land',
     service: 'brokerage',
@@ -1358,6 +1377,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'irci-citrus-grove-martin-county-florida',
     title: 'IRCI Citrus Grove, Martin County, Florida',
+    year: '1997',
     location: 'Florida',
     assetClass: 'land',
     service: 'brokerage',
@@ -1370,6 +1390,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'jefferson-plaza-ft-pierce-florida',
     title: 'Jefferson Plaza, Ft. Pierce, Florida',
+    year: '1997',
     location: 'Florida',
     assetClass: 'retail',
     service: 'brokerage',
@@ -1382,6 +1403,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'lago-plaza-hialeah-florida',
     title: 'Lago Plaza, Hialeah, Florida',
+    year: '1997',
     location: 'Florida',
     assetClass: 'retail',
     service: 'brokerage',
@@ -1407,6 +1429,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'centurion-office-tower-west-palm-beach-florida',
     title: 'Centurion Office Tower, West Palm Beach, Florida',
+    year: '1996',
     location: 'Florida',
     assetClass: 'office',
     service: 'brokerage',
@@ -1420,6 +1443,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'glades-twin-office-boca-raton-florida',
     title: 'Glades Twin Office, Boca Raton, Florida',
+    year: '1996',
     location: 'Florida',
     assetClass: 'office',
     service: 'brokerage',
@@ -1433,6 +1457,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'sanctuary-office-complex-boca-raton-florida',
     title: 'Sanctuary Office Complex, Boca Raton, Florida',
+    year: '1996',
     location: 'Florida',
     assetClass: 'office',
     service: 'brokerage',
@@ -1446,6 +1471,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'centrepark-office-tower-west-palm-beach-florida',
     title: 'Centrepark Office Tower, West Palm Beach, Florida',
+    year: '1996',
     location: 'Florida',
     assetClass: 'office',
     service: 'brokerage',
@@ -1459,6 +1485,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'northpoint-office-tower-west-palm-beach-florida',
     title: 'Northpoint Office Tower, West Palm Beach, Florida',
+    year: '1996',
     location: 'Florida',
     assetClass: 'office',
     service: 'brokerage',
@@ -1472,6 +1499,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'prosperity-gardens-pb-gardens-fl',
     title: 'Prosperity Gardens, PB Gardens, FL',
+    year: '1996',
     location: 'FL',
     assetClass: 'office',
     service: 'brokerage',
@@ -1484,6 +1512,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'worthington-office-park-west-palm-beach-florida',
     title: 'Worthington Office Park, West Palm Beach, Florida',
+    year: '1996',
     location: 'Florida',
     assetClass: 'office',
     service: 'brokerage',
@@ -1497,6 +1526,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'corporate-courts-office-complex-miami-lakes-florida',
     title: 'Corporate Courts Office Complex, Miami Lakes, Florida',
+    year: '1996',
     location: 'Florida',
     assetClass: 'office',
     service: 'brokerage',
@@ -1510,6 +1540,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'grand-cru-apartment-portfolio-florida',
     title: 'Grand Cru Apartment Portfolio, Florida',
+    year: '1995-1996',
     location: 'Florida',
     assetClass: 'multifamily',
     service: 'brokerage',
@@ -1522,6 +1553,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'square-one-industrial-complex-west-palm-beach-florida',
     title: 'Square One Industrial Complex, West Palm Beach, Florida',
+    year: '1995',
     location: 'Florida',
     assetClass: 'industrial',
     service: 'brokerage',
@@ -1534,6 +1566,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'coca-cola-warehouse-leesburg-florida',
     title: 'Coca-Cola Warehouse, Leesburg, Florida',
+    year: '1995',
     location: 'Florida',
     assetClass: 'industrial',
     service: 'brokerage',
@@ -1546,6 +1579,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'carriage-homes-of-boynton-boynton-beach-florida',
     title: 'Carriage Homes of Boynton, Boynton Beach, Florida',
+    year: '1995',
     location: 'Florida',
     assetClass: 'multifamily',
     service: 'brokerage',
@@ -1559,6 +1593,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'agricultural-land-vero-beach-florida',
     title: 'Agricultural Land, Vero Beach, Florida',
+    year: '1995',
     location: 'Florida',
     assetClass: 'land',
     service: 'brokerage',
@@ -1598,6 +1633,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'agricultural-tract-wellington-florida',
     title: 'Agricultural Tract, Wellington, Florida',
+    year: '1994',
     location: 'Florida',
     assetClass: 'land',
     service: 'brokerage',
@@ -1610,6 +1646,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'rampmaster-warehouse-vero-beach-florida',
     title: 'Rampmaster Warehouse, Vero Beach, Florida',
+    year: '1994',
     location: 'Florida',
     assetClass: 'office',
     service: 'brokerage',
@@ -1622,6 +1659,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'tequesta-plaza-tequesta-florida',
     title: 'Tequesta Plaza, Tequesta, Florida',
+    year: '1994',
     location: 'Florida',
     assetClass: 'retail',
     service: 'brokerage',
@@ -1635,6 +1673,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'ballantrae-golf-and-yacht-club-st-lucie-florida',
     title: 'Ballantrae Golf and Yacht Club, St. Lucie, Florida',
+    year: '1993',
     location: 'Florida',
     assetClass: 'land',
     service: 'brokerage',
@@ -1648,6 +1687,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'crystal-corporate-center-boca-raton-florida',
     title: 'Crystal Corporate Center, Boca Raton, Florida',
+    year: '1993',
     location: 'Florida',
     assetClass: 'office',
     service: 'brokerage',
@@ -1661,6 +1701,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'royal-palm-financial-center-stuart-florida',
     title: 'Royal Palm Financial Center, Stuart, Florida',
+    year: '1993',
     location: 'Florida',
     assetClass: 'office',
     service: 'brokerage',
@@ -1688,6 +1729,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'stuart-marketplace-stuart-florida',
     title: 'Stuart Marketplace, Stuart, Florida',
+    year: '1993',
     location: 'Florida',
     assetClass: 'retail',
     service: 'brokerage',
@@ -1701,6 +1743,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'rutgers-plaza-jacksonville-florida',
     title: 'Rutgers Plaza, Jacksonville, Florida',
+    year: '1993',
     location: 'Florida',
     assetClass: 'retail',
     service: 'brokerage',
@@ -1713,6 +1756,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'boca-palms-racquet-club-boca-raton-florida',
     title: 'Boca Palms Racquet Club, Boca Raton, Florida',
+    year: '1993',
     location: 'Florida',
     assetClass: 'multifamily',
     service: 'brokerage',
@@ -1726,6 +1770,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'inverrary-gardens-apartments-inverrary-florida',
     title: 'Inverrary Gardens Apartments, Inverrary, Florida',
+    year: '1993',
     location: 'Florida',
     assetClass: 'multifamily',
     service: 'brokerage',
@@ -1739,6 +1784,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'the-bridge-hotel-boca-raton-florida',
     title: 'The Bridge Hotel, Boca Raton, Florida',
+    year: '1991',
     location: 'Florida',
     assetClass: 'hospitality',
     service: 'brokerage',
@@ -1751,6 +1797,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'sheraton-harbor-place-ft-myers-fl',
     title: 'Sheraton Harbor Place, Ft. Myers, FL',
+    year: '1992',
     location: 'FL',
     assetClass: 'hospitality',
     service: 'brokerage',
@@ -1763,6 +1810,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'plaza-de-diego-rio-piedras-puerto-rico',
     title: 'Plaza de Diego, Rio Piedras, Puerto Rico',
+    year: '1991',
     location: 'Puerto Rico',
     assetClass: 'retail',
     service: 'brokerage',
@@ -1774,6 +1822,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'loggers-run-boca-raton-florida',
     title: 'Loggers Run, Boca Raton , Florida',
+    year: '1991',
     location: 'Florida',
     assetClass: 'retail',
     service: 'brokerage',
@@ -1785,6 +1834,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'sample-square-deerfield-beach-florida',
     title: 'Sample Square, Deerfield Beach, Florida',
+    year: '1991',
     location: 'Florida',
     assetClass: 'retail',
     service: 'brokerage',
