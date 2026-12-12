@@ -1396,7 +1396,7 @@ export const transactions: Transaction[] = [
     title: 'Commercial Acreage, Powerline Industrial Center, Pompano Beach, FL',
     year: '2026',
     location: 'FL',
-    assetClass: 'retail',
+    assetClass: 'industrial',
     service: 'brokerage',
     clientType: 'private',
     client: 'Emmes Asset Management, Inc., New York, NY',
