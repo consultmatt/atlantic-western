@@ -1854,7 +1854,7 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Resolution Trust Corporation',
     overview: 'A 100,000 s.f. multi -structure industrial and mini-warehouse project',
-    image: '/placeholder.svg'
+    image: '/placeholder.svg',
     outcome: 'After two years of non-earning status, and failed workout attempts by the lender, within six months of assignment, this asset was converted to a performing debt restructure. Two years after follow-up management, this was producing yields in excess of 10% with an overall occupancy of 90%.',
   },
   {
@@ -1866,7 +1866,7 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Resolution Trust Corporation/CSFB',
     overview: 'A 37,000 s.f. class A office building',
-    image: '/placeholder.svg'
+    image: '/placeholder.svg',
     outcome: 'Directed the successful acquisition as REO through foreclosure proceedings, and in a seven month period, staff supervised the leasing and management efforts that increased occupancy from 17% to over 50%. Within 13 months, the property was successfully sold on an all cash basis for 85% of appraised value.',
   },
   {
@@ -1878,7 +1878,7 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Resolution Trust Corporation/CSFB',
     overview: 'A 27,000 s.f. class A office building',
-    image: '/placeholder.svg'
+    image: '/placeholder.svg',
     outcome: 'Directed the successful acquisition as REO through foreclosure proceedings, and in a seven month period, staff supervised the leasing and management efforts that increased occupancy from 17% to over 50%. Within 13 months, the property was successfully sold on an all cash basis for 85% of appraised value.',
   },
 
