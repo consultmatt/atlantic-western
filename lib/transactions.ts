@@ -2093,6 +2093,20 @@ export const transactions: Transaction[] = [
     outcome: 'Atlantic Western represented the owner in the sale of this office centre in West Palm Beach.',
     image: '/images/offerings-Reflections-Office-Centre.jpg',
   },
+  {
+    slug: '150-acres-platted-subdivision-wellington',
+    title: '150 Acres, Platted Sub-division — Wellington',
+    location: 'Wellington, Florida',
+    assetClass: 'equestrian',
+    service: 'advisory',
+    clientType: 'private',
+    client: 'J-5 Wellington Preserve, LLC',
+    value: '$14,367,000',
+    year: '2011-2012',
+    overview: '150 acres | Platted Sub-division | Wellington, Florida',
+    outcome: 'In 2011-12, Atlantic Western represented the buyer in the $14,367,000 partial bulk-acquisition of a distressed sub-division in Wellington, Florida. Over the next year Atlantic Western provided post-closing entitlement, design, advisory and project management services to permit and construct a private polo & equestrian complex including 5 polo fields and supporting infrastructure. Services included oversight of site plan preparation, ERP/SFWMD permitting, Master Plan Amendment Approvals, Land Development Permitting, project design and engineering, re-platting, construction contracting and financing.',
+    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_067_Image_0001.jpg',
+  },
 
 ]
 
