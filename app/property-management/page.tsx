@@ -8,8 +8,42 @@ export const metadata: Metadata = {
     "Hands-on, detail-driven property management for retail, commercial, industrial, residential and land assets — with consistent reporting and relentless value enhancement.",
 }
 
+const managementSlugs = [
+  "cityplace-south-tower",
+  "hillsboro-square-retail-center",
+  "universal-plaza-power-center",
+  "worth-plaza-retail-center",
+  "twin-oak-plaza",
+  "coral-palm-plaza-coral-springs-florida",
+  "brandywine-office-complex-west-palm-beach-florida",
+  "plantation-village-shopping-center-plantation-florida",
+  "lantana-center-lantana-florida",
+  "carol-city-apartments-dade-county-florida",
+  "port-st-lucie-shopping-center-st-lucie-florida",
+  "forest-hill-plaza-west-palm-beach-florida",
+  "jefferson-plaza-ft-pierce-florida",
+  "lago-plaza-hialeah-florida",
+  "worthington-office-park-west-palm-beach-florida",
+  "corporate-courts-office-complex-miami-lakes-florida",
+  "grand-cru-apartment-portfolio-florida",
+  "square-one-industrial-complex-west-palm-beach-florida",
+  "tequesta-plaza-tequesta-florida",
+  "wellington-marketplace-center-wellington-florida",
+  "stuart-marketplace-stuart-florida",
+  "rutgers-plaza-jacksonville-florida",
+  "loggers-run-boca-raton-florida",
+  "sample-square-deerfield-beach-florida",
+  "plaza-de-diego-rio-piedras-puerto-rico",
+  "gold-coast-properties-margate-florida",
+  "reflections-in-the-park-boca-raton-florida",
+  "hillsboro-financial-center-deerfield-beach-florida",
+  "nursery-acreage-wellington-florida",
+]
+
 export default function PropertyManagementPage() {
-  const work = transactions.filter((t) => t.service === "management").slice(0, 6)
+  const work = managementSlugs
+    .map((slug) => transactions.find((t) => t.slug === slug))
+    .filter((t): t is (typeof transactions)[number] => Boolean(t))
 
   return (
     <ServiceDetail
