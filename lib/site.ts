@@ -1779,6 +1779,8 @@ export type OfferingListing = {
   county?: string
   category?: string
   href?: string
+  brochure?: string
+  website?: string
 }
 
 export type Offering = {
