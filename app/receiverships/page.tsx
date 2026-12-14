@@ -44,6 +44,12 @@ export default function ReceivershipsPage() {
           "Brad Scherer, President of Atlantic Western, is an admitted and recognized expert in commercial real estate matters in both Federal Court as well as State Court, and an experienced Florida Court Appointed Receiver. To date, he has been nominated/appointed as a receiver in over 20 different cases and matters in State Court jurisdictions including Broward, Palm Beach, Martin & St. Lucie Counties in Florida.",
         ],
       }}
+      secondaryImage={{
+        src: "/images/service-receiverships-condo.jpg",
+        alt: "Luxury high-rise condominium tower at dusk in Palm Beach County",
+        caption:
+          "Engaged by Scotia Bank on a $119mm foreclosure of a 420-unit condominium — Atlantic Western secured title, served on the Condo Board, repositioned the asset and assisted the lender's bulk-sale recovery.",
+      }}
       highlights={[
         "Recognized expert in Federal and State Court proceedings",
         "Appointed or nominated as receiver in 20+ Florida cases",
