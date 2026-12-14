@@ -1302,7 +1302,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'commercial-acreage-wellington-florida',
     title: 'Commercial Acreage, Wellington, Florida',
-    year: '2026',
+    year: '1996',
     location: 'Florida',
     assetClass: 'land',
     service: 'brokerage',
