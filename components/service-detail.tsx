@@ -70,7 +70,7 @@ export function ServiceDetail({
 
       {/* Intro */}
       <section className="mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-28">
-        <div className="grid gap-12 lg:grid-cols-[1fr_auto] lg:items-start lg:gap-16">
+        <div className="grid gap-12 lg:grid-cols-[1fr_400px] lg:items-start lg:gap-16">
           <div className="max-w-2xl">
             <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">
               {intro.eyebrow}
@@ -99,6 +99,23 @@ export function ServiceDetail({
               {site.contact.phone}
             </a>
           </div>
+          {secondaryImage && (
+            <figure className="overflow-hidden rounded-lg border border-border lg:sticky lg:top-24">
+              <div className="relative aspect-[4/3]">
+                <Image
+                  src={secondaryImage.src || "/placeholder.svg"}
+                  alt={secondaryImage.alt}
+                  fill
+                  className="object-cover"
+                />
+              </div>
+              {secondaryImage.caption && (
+                <figcaption className="bg-primary px-5 py-4 text-sm leading-relaxed text-primary-foreground">
+                  {secondaryImage.caption}
+                </figcaption>
+              )}
+            </figure>
+          )}
         </div>
 
         {/* Highlights */}
