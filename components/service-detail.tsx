@@ -70,7 +70,7 @@ export function ServiceDetail({
 
       {/* Intro */}
       <section className="mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-28">
-        <div className="grid gap-12 lg:grid-cols-[1fr_400px] lg:items-start lg:gap-16">
+        <div className="grid gap-12 lg:grid-cols-[1fr_320px] lg:items-start lg:gap-12">
           <div className="max-w-2xl">
             <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">
               {intro.eyebrow}
@@ -84,38 +84,40 @@ export function ServiceDetail({
               ))}
             </div>
           </div>
-          <div className="flex flex-col gap-3 sm:flex-row lg:flex-col lg:pt-14">
-            <Link
-              href="/contact"
-              className="inline-flex items-center justify-center gap-2 rounded-md bg-accent px-6 py-3 text-sm font-semibold text-accent-foreground transition-colors hover:bg-accent/90"
-            >
-              Contact Us
-              <ArrowRight className="size-4" />
-            </Link>
-            <a
-              href={`tel:${site.contact.phoneHref}`}
-              className="inline-flex items-center justify-center gap-2 rounded-md border border-border px-6 py-3 text-sm font-semibold text-foreground transition-colors hover:bg-muted"
-            >
-              {site.contact.phone}
-            </a>
+          <div className="flex flex-col gap-6">
+            <div className="flex flex-col gap-3 sm:flex-row lg:flex-col">
+              <Link
+                href="/contact"
+                className="inline-flex items-center justify-center gap-2 rounded-md bg-accent px-6 py-3 text-sm font-semibold text-accent-foreground transition-colors hover:bg-accent/90"
+              >
+                Contact Us
+                <ArrowRight className="size-4" />
+              </Link>
+              <a
+                href={`tel:${site.contact.phoneHref}`}
+                className="inline-flex items-center justify-center gap-2 rounded-md border border-border px-6 py-3 text-sm font-semibold text-foreground transition-colors hover:bg-muted"
+              >
+                {site.contact.phone}
+              </a>
+            </div>
+            {secondaryImage && (
+              <figure className="overflow-hidden rounded-lg border border-border">
+                <div className="relative aspect-[16/10]">
+                  <Image
+                    src={secondaryImage.src || "/placeholder.svg"}
+                    alt={secondaryImage.alt}
+                    fill
+                    className="object-cover"
+                  />
+                </div>
+                {secondaryImage.caption && (
+                  <figcaption className="bg-primary px-4 py-3 text-xs leading-relaxed text-primary-foreground">
+                    {secondaryImage.caption}
+                  </figcaption>
+                )}
+              </figure>
+            )}
           </div>
-          {secondaryImage && (
-            <figure className="overflow-hidden rounded-lg border border-border lg:sticky lg:top-24">
-              <div className="relative aspect-[4/3]">
-                <Image
-                  src={secondaryImage.src || "/placeholder.svg"}
-                  alt={secondaryImage.alt}
-                  fill
-                  className="object-cover"
-                />
-              </div>
-              {secondaryImage.caption && (
-                <figcaption className="bg-primary px-5 py-4 text-sm leading-relaxed text-primary-foreground">
-                  {secondaryImage.caption}
-                </figcaption>
-              )}
-            </figure>
-          )}
         </div>
 
         {/* Highlights */}
