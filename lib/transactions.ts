@@ -222,13 +222,13 @@ export const transactions: Transaction[] = [
   },
   {
     slug: 'windsome-estates-replat-40-acre-uspa-sale',
-    title: 'USPA Representation in the purchase and sale of the 40 acre Windsome subdivision',
+    title: 'Re-Sale of 40 Acres Windsome Estates Replat',
     location: 'Wellington, Florida',
     assetClass: 'land',
     service: 'brokerage',
     clientType: 'private',
     client: 'Private Interests',
-    value: '$12,400,000',
+    value: '$13,650,000',
     year: '2022',
     overview:
       'Windsome Estates Replat \u2014 40 acres, Wellington, Florida.',
