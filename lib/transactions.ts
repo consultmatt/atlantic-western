@@ -1844,7 +1844,7 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Resolution Trust Corporation/CSFB',
     overview: 'A 27,000 s.f. class A office building',
-    image: '/placeholder.svg',
+    image: '/images/hillsboro-financial-center-deerfield-beach.jpg',
     outcome: 'Directed the successful acquisition as REO through foreclosure proceedings, and in a seven month period, staff supervised the leasing and management efforts that increased occupancy from 17% to over 50%. Within 13 months, the property was successfully sold on an all cash basis for 85% of appraised value.',
   },
 
