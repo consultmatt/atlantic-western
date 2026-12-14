@@ -401,7 +401,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'moss-ranch-969-acre',
     title: 'Sale of 969+ Acres to FPL',
-    year: '2020',
+    year: '2017',
     location: 'Palm Beach County, Florida',
     assetClass: 'agricultural',
     service: 'brokerage',
@@ -611,7 +611,7 @@ export const transactions: Transaction[] = [
   {
     slug: '572-acres-agricultural-land-indiantown',
     title: 'Sale of 572 Acres of Agricultural Land',
-    year: '2011',
+    year: '2012',
     location: 'Indiantown, Florida',
     address: 'Formerly the Quillen Acreage, Indiantown, FL',
     assetClass: 'agricultural',
@@ -829,7 +829,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'reflections-office-towers',
     title: 'Sale of Office Building',
-    year: '1992',
+    year: '2005',
     location: 'West Palm Beach, Florida',
     assetClass: 'office',
     service: 'brokerage',
@@ -1383,7 +1383,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'commercial-acreage-powerline-industrial-center-pompano-beach',
     title: 'Commercial Acreage, Powerline Industrial Center, Pompano Beach, FL',
-    year: '2026',
+    year: '1997',
     location: 'FL',
     assetClass: 'industrial',
     service: 'brokerage',
