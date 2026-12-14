@@ -176,7 +176,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'palm-beach-equine-sports-complex',
     title: 'Palm Beach Equine Sports Complex',
-    year: '2026',
+    year: '2025',
     location: 'Southfields, Wellington, Florida',
     assetClass: 'equestrian',
     service: 'brokerage',
@@ -192,7 +192,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'gracie-street-interiors',
     title: 'Lease to Gracie Street Interiors',
-    year: '2004',
+    year: '2025',
     location: 'West Palm Beach, Florida',
     assetClass: 'retail',
     service: 'brokerage',
@@ -255,7 +255,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'san-saba-polo-farm',
     title: 'Sale of San Saba Polo Farm \u2014 55-Acre Polo & Equestrian Complex',
-    year: '2017',
+    year: '2019',
     location: 'Wellington, Florida',
     assetClass: 'equestrian',
     service: 'brokerage',
@@ -528,7 +528,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'pines-golf-center-loxahatchee',
     title: 'Sale of Pines Golf Center',
-    year: '2005',
+    year: '1999, 2004, 2015',
     location: 'West Palm Beach, Florida',
     address: 'SR 80, Southern Boulevard, West Palm Beach, FL',
     assetClass: 'land',
@@ -693,7 +693,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'mecca-farms-agr-160-acre',
     title: 'Sale of Mecca Farms \u2014 160+ Acre AGR Farmland',
-    year: '2018',
+    year: '2019',
     location: 'Palm Beach County, Florida',
     assetClass: 'land',
     service: 'brokerage',
@@ -848,7 +848,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'wellington-golf-country-club',
     title: 'Sale of Wellington Golf & Country Club',
-    year: '2003',
+    year: '2004',
     location: 'Wellington, Florida',
     assetClass: 'land',
     service: 'brokerage',
@@ -954,7 +954,7 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'BC Properties, Miami, Florida',
     value: '$35,500,000',
-    year: '2004',
+    year: '2003 - 2004',
     overview:
       'Lennar Corporate Center, a four-building office park positioned along SR 836 in Miami.',
     outcome:
@@ -1750,7 +1750,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'the-bridge-hotel-boca-raton-florida',
     title: 'The Bridge Hotel, Boca Raton, Florida',
-    year: '1991',
+    year: '1992',
     location: 'Florida',
     assetClass: 'hospitality',
     service: 'brokerage',
@@ -1892,7 +1892,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'escape-ranch-14000-acres',
     title: 'Escape Ranch — Sale of 14,000 Acres',
-    year: '2011',
+    year: '2010 - 2011',
     location: 'Kenansville, Osceola County, Florida',
     assetClass: 'agricultural',
     service: 'brokerage',
