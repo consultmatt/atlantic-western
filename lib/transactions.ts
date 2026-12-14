@@ -1557,7 +1557,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'commercial-acreage-palm-beach-and-indian-river-counties-flor',
     title: 'Commercial Acreage, Palm Beach and Indian River Counties, Florida',
-    year: '2026',
+    year: '1995',
     location: 'Florida',
     assetClass: 'land',
     service: 'brokerage',
