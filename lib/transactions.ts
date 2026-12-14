@@ -709,7 +709,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'mattamy-37-acre-mixed-use',
     title: 'Sale of 37-Acre Mixed-Use Tract in Palm Beach County',
-    year: '1992',
+    year: '2018',
     location: 'Palm Beach County, Florida',
     assetClass: 'land',
     service: 'brokerage',
