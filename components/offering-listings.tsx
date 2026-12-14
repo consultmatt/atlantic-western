@@ -225,6 +225,28 @@ export function OfferingListings({
                     Download PDF
                   </a>
                 )}
+                {listing.brochure && (
+                  <a
+                    href={listing.brochure}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-1 inline-flex items-center gap-2 text-sm font-semibold text-accent hover:text-accent/80"
+                    onClick={(e) => e.stopPropagation()}
+                  >
+                    Download Brochure
+                  </a>
+                )}
+                {listing.website && (
+                  <a
+                    href={listing.website}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-1 inline-flex items-center gap-2 text-sm font-semibold text-accent hover:text-accent/80"
+                    onClick={(e) => e.stopPropagation()}
+                  >
+                    Visit Website
+                  </a>
+                )}
               </>
             )
 
