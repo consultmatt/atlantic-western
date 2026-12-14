@@ -2098,7 +2098,7 @@ export const transactions: Transaction[] = [
     title: '150 Acres, Platted Sub-division — Wellington',
     location: 'Wellington, Florida',
     assetClass: 'equestrian',
-    service: 'advisory',
+    service: 'management',
     clientType: 'private',
     client: 'J-5 Wellington Preserve, LLC',
     value: '$14,367,000',
