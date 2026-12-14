@@ -37,9 +37,10 @@ export default function ReceivershipsPage() {
         eyebrow: "40 years of experience",
         heading: "Workout advisory, litigation and commercial receivership",
         paragraphs: [
-          "Atlantic Western's principals have a 40-year track record delivering specialized workout and commercial receivership services to banks, regulatory agencies, Wall Street-based institutional funds and financial firms — on assets throughout the United States with a primary emphasis in South Florida.",
-          "Our backgrounds as bankers and workout specialists give us a creditor's perspective together with extensive operating experience, allowing us to provide the most cost-effective solutions across retail, office, industrial, land, multi-family and residential development projects.",
-          "Brad Scherer, President of Atlantic Western, is an admitted and recognized expert in commercial real estate matters in both Federal and State Court and an experienced Florida court-appointed receiver — nominated or appointed in more than 20 cases across Broward, Palm Beach, Martin and St. Lucie Counties.",
+          "Atlantic Western's principals have a 40-year track record of delivering specialized workout and commercial receivership services to banks, regulatory agencies, Wall Street-based institutional funds and financial firms; on assets throughout the United States with a primary emphasis in South Florida.",
+          "Our backgrounds as bankers and work-out specialists give us the combination of a creditor's perspective together with extensive operating experience — allowing us to provide the most cost-effective solutions on all types of real estate including retail, office, industrial, land as well as multi-family and residential development projects.",
+          "In 2012, Brad Scherer of Atlantic Western was the court appointed receiver for Sabadell Bank on an 87,000 sf warehouse property in Palm Beach County. After addressing many property issues, resolving the foreclosure and securing title in less than 12 months, Atlantic Western successfully brokered the asset sale for the bank.",
+          "Brad Scherer, President of Atlantic Western, is an admitted and recognized expert in commercial real estate matters in both Federal Court as well as State Court, and an experienced Florida Court Appointed Receiver. To date, he has been nominated/appointed as a receiver in over 20 different cases and matters in State Court jurisdictions including Broward, Palm Beach, Martin & St. Lucie Counties in Florida.",
         ],
       }}
       highlights={[
