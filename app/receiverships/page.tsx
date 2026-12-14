@@ -66,12 +66,6 @@ export default function ReceivershipsPage() {
           "New tenant leasing, value enhancement and detailed monthly reporting",
         ],
       }}
-      secondaryImage={{
-        src: "/images/service-receiverships-condo.jpg",
-        alt: "Luxury high-rise condominium tower at dusk in Palm Beach County",
-        caption:
-          "Engaged by Scotia Bank on a $119mm foreclosure of a 420-unit condominium — Atlantic Western secured title, served on the Condo Board, repositioned the asset and assisted the lender's bulk-sale recovery.",
-      }}
       work={{
         eyebrow: "Representative work",
         title: "Selected receivership & workout engagements",
