@@ -9,6 +9,7 @@ export const metadata: Metadata = {
 }
 
 const receivershipSlugs = [
+  "cityplace-south-tower",
   "square-one-industrial-complex-west-palm-beach-florida",
   "brandywine-office-complex-west-palm-beach-florida",
   "port-st-lucie-shopping-center-st-lucie-florida",
