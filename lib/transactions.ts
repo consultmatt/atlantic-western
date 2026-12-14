@@ -2107,6 +2107,19 @@ export const transactions: Transaction[] = [
     outcome: 'In 2011-12, Atlantic Western represented the buyer in the $14,367,000 partial bulk-acquisition of a distressed sub-division in Wellington, Florida. Over the next year Atlantic Western provided post-closing entitlement, design, advisory and project management services to permit and construct a private polo & equestrian complex including 5 polo fields and supporting infrastructure. Services included oversight of site plan preparation, ERP/SFWMD permitting, Master Plan Amendment Approvals, Land Development Permitting, project design and engineering, re-platting, construction contracting and financing.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_067_Image_0001.jpg',
   },
+  {
+    slug: '1601-hill-ave-industrial-complex-mangonia-park',
+    title: '1601 Hill Ave. Industrial Complex — Mangonia Park',
+    location: 'Mangonia Park, Florida',
+    assetClass: 'industrial',
+    service: 'receivership',
+    clientType: 'institutional',
+    client: 'National City Bank & PNC Bank',
+    year: '2010',
+    overview: '234,500 sf Multi-Tenant Industrial Complex | Mangonia Park, Florida',
+    outcome: 'During 2010, Atlantic Western principals were appointed receiver by the court in the foreclosure of this project. Atlantic Western provided comprehensive property management, leasing, and strategic advisory services to the lender on its $5,200,000 mortgage secured by this property, including identifying and proposing comprehensive solutions to environmental, title, drainage, entitlement and other defects impacting the real estate. Thereafter, Atlantic Western assisted the lender in its ultimate sale of its note and mortgage to a third party investor.',
+    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_019_Image_0001.jpg',
+  },
 
 ]
 
