@@ -160,7 +160,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'bank-of-america-office-building',
     title: 'Sale of Bank of America Office Building',
-    year: '2026',
+    year: '2016',
     location: 'West Palm Beach, Florida',
     assetClass: 'office',
     service: 'brokerage',
