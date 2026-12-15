@@ -109,8 +109,6 @@ export const transactions: Transaction[] = [
     image: '/images/transaction-bank-of-america-ground-lease.png',
   },
   {
-    ] = [,
-  {
     slug: 'palm-beach-residence',
     title: '5,000 SF Palm Beach Residence',
     location: 'Palm Beach, Florida',
