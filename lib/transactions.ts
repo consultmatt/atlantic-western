@@ -76,7 +76,7 @@ export const assetClassImages: Record<AssetClass, string> = {
   hospitality: '/images/asset-hospitality.png',
 }
 
-export const transactions: Transaction[
+export const transactions: Transaction[] = [
   {
     slug: 'wellington-equestrian-sales',
     title: '44 Years Selling Wellington Land',
