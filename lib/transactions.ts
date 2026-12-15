@@ -80,7 +80,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'san-saba-polo-farm',
     title: 'Sale of San Saba Polo Farm \u2014 55-Acre Polo & Equestrian Complex',
-    year: '2002',
+    year: '2019',
     location: 'Wellington, Florida',
     assetClass: 'equestrian',
     service: 'brokerage',
@@ -102,7 +102,7 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Private Clients',
     value: '$9,250,000',
-    year: '1995',
+    year: '2026',
     overview:
       'A 5,000 sf residence in Palm Beach handled through a successor-trustee engagement.',
     outcome:
@@ -144,7 +144,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'payson-stud-258-acre',
     title: 'Sale of Payson Stud 258-Acre Horse Farm',
-    year: '2012',
+    year: '2023',
     location: 'Martin County, Florida',
     assetClass: 'equestrian',
     service: 'brokerage',
@@ -160,7 +160,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'port-mayaca-40-acre-polo-farm',
     title: 'Sale of 40-Acre Polo Farm \u2014 Port Mayaca Polo Club',
-    year: '2009 - 2010',
+    year: '2023',
     location: 'Martin County, Florida',
     assetClass: 'equestrian',
     service: 'brokerage',
@@ -257,7 +257,7 @@ export const transactions: Transaction[] = [
   {
     slug: '225-acres-development-land-st-lucie',
     title: 'Sale of 225 Acres Development Land',
-    year: '2018',
+    year: '2014',
     location: 'Saint Lucie County, Florida',
     address: 'I-95 & Midway Road, Saint Lucie County, FL',
     assetClass: 'land',
@@ -301,7 +301,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'mecca-farms-agr-160-acre',
     title: 'Sale of Mecca Farms \u2014 160+ Acre AGR Farmland',
-    year: '2021',
+    year: '2019',
     location: 'Palm Beach County, Florida',
     assetClass: 'land',
     service: 'brokerage',
@@ -333,7 +333,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'palm-beach-equine-sports-complex',
     title: 'Palm Beach Equine Sports Complex',
-    year: '1995',
+    year: '2025',
     location: 'Southfields, Wellington, Florida',
     assetClass: 'equestrian',
     service: 'brokerage',
@@ -349,7 +349,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'ashbourne-30-acre-equestrian',
     title: 'Sale of 30-Acre Equestrian Complex',
-    year: '2002',
+    year: '2020',
     location: 'Loxahatchee, Florida',
     assetClass: 'equestrian',
     service: 'acquisition',
@@ -365,7 +365,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'windsome-farms-80-acre',
     title: 'Sale of Windsome Farms \u2014 80-Acre Equestrian Complex',
-    year: '2002',
+    year: '2020',
     location: 'Wellington, Florida',
     assetClass: 'equestrian',
     service: 'brokerage',
@@ -380,7 +380,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'loxahatchee-5-acre-equestrian',
     title: 'Sale of 5-Acre Equestrian Property',
-    year: '2002',
+    year: '2025',
     location: 'Loxahatchee, Florida',
     assetClass: 'equestrian',
     service: 'brokerage',
@@ -396,7 +396,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'moss-ranch-969-acre',
     title: 'Sale of 969+ Acres to FPL',
-    year: '2018',
+    year: '2020',
     location: 'Palm Beach County, Florida',
     assetClass: 'agricultural',
     service: 'brokerage',
@@ -412,7 +412,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'villa-gubbio-palm-beach-polo',
     title: 'Sale of Residence \u2014 Palm Beach Polo & Country Club',
-    year: '1995',
+    year: '2024',
     location: 'Palm Beach Polo & Country Club, Wellington, Florida',
     address: '2981 Hurlingham Dr., Palm Beach Polo & Country Club, Wellington, Florida',
     assetClass: 'multifamily',
@@ -435,7 +435,7 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Gulfstream Polo Club Owners',
     value: '$18,726,000',
-    year: '2016',
+    year: '2018',
     overview:
       'More than 380 acres including the Gulfstream Polo Club, assembled and entitled for residential development over a 14-year period.',
     outcome:
@@ -445,7 +445,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'sale-of-1-5-acre-outparcel-palm-beach',
     title: 'Sale of 1.5 Acres Outparcel in Palm Beach County',
-    year: '1995',
+    year: '2021',
     location: 'AG Reserve, Palm Beach County, Florida',
     address: 'NW Corner of Acme Dairy Rd. & Boynton Beach Blvd., AG Reserve, Palm Beach County, FL',
     assetClass: 'land',
@@ -469,7 +469,7 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Private Clients',
     value: '$5,460,000',
-    year: '2016',
+    year: '2026',
     overview:
       'A Bank of America branch on a prominent corner in Belmont Shore, California, held on a long-term ground lease. Atlantic Western was engaged by the owner to advise on the renewal of the existing ground lease with the national banking tenant.',
     outcome:
@@ -485,7 +485,7 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'J-5 Wellington Preserve, LLC',
     value: '$14,367,000',
-    year: '2018',
+    year: '2011 - 2012',
     overview: '150 acres | Platted Sub-division | Wellington, Florida',
     outcome: 'In 2011-12, Atlantic Western represented the buyer in the $14,367,000 partial bulk-acquisition of a distressed sub-division in Wellington, Florida. Over the next year Atlantic Western provided post-closing entitlement, design, advisory and project management services to permit and construct a private polo & equestrian complex including 5 polo fields and supporting infrastructure. Services included oversight of site plan preparation, ERP/SFWMD permitting, Master Plan Amendment Approvals, Land Development Permitting, project design and engineering, re-platting, construction contracting and financing.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_067_Image_0001.jpg',
@@ -493,7 +493,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'commercial-property-sale-window-restaurant',
     title: 'Commercial Property Sale',
-    year: '1995',
+    year: '2026',
     location: 'Southern California',
     assetClass: 'retail',
     service: 'brokerage',
@@ -563,7 +563,7 @@ export const transactions: Transaction[] = [
     clientType: 'institutional',
     client: 'Sabadell United Bank',
     value: '$6,100,000',
-    year: '2011-2012',
+    year: '2011 - 2012',
     overview: '87,000 SF Industrial/Office Complex | Palm Beach Gardens, Florida',
     outcome: 'In 2012, Brad Scherer of Atlantic Western was the court appointed receiver for Sabadell Bank on this 87,000 sf warehouse property in Palm Beach County. After addressing many property issues, resolving the foreclosure and securing title in less than 12 months, Atlantic Western successfully brokered the asset sale for the bank.',
     image: '/images/service-receiverships-condo.jpg',
@@ -571,7 +571,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'wellington-10-acre-homestead',
     title: 'Sale of 10-Acre Equestrian Homestead',
-    year: '2002',
+    year: '2025',
     location: 'Wellington, Florida',
     assetClass: 'equestrian',
     service: 'brokerage',
@@ -592,7 +592,7 @@ export const transactions: Transaction[] = [
     service: 'brokerage',
     clientType: 'private',
     client: 'BMC Corporation',
-    year: '1995',
+    year: '2005',
     // Order directly after the Catamount deal while still displaying 2005.
     sortYear: '2007',
     overview:
@@ -604,7 +604,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'escape-ranch-14000-acres',
     title: 'Escape Ranch — Sale of 14,000 Acres',
-    year: '2018',
+    year: '2010-2011',
     location: 'Kenansville, Osceola County, Florida',
     assetClass: 'agricultural',
     service: 'brokerage',
@@ -687,7 +687,7 @@ export const transactions: Transaction[] = [
   {
     slug: '7-38-acres-development-land-tamarac',
     title: 'Sale of 7.38 Acres Development Land',
-    year: '2018',
+    year: '2013',
     location: 'Tamarac, Broward County, Florida',
     address: '5931 W Commercial Blvd, Tamarac, Broward County, FL',
     assetClass: 'land',
@@ -721,7 +721,7 @@ export const transactions: Transaction[] = [
   {
     slug: '572-acres-agricultural-land-indiantown',
     title: 'Sale of 572 Acres of Agricultural Land',
-    year: '2018',
+    year: '2012',
     location: 'Indiantown, Florida',
     address: 'Formerly the Quillen Acreage, Indiantown, FL',
     assetClass: 'agricultural',
@@ -789,7 +789,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'magnolia-court-commercial-condos',
     title: '10,000 SF Commercial Condominiums',
-    year: '1995',
+    year: '2004',
     location: 'West Palm Beach, Florida',
     assetClass: 'office',
     service: 'brokerage',
@@ -806,7 +806,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'bank-of-america-office-building',
     title: 'Sale of Bank of America Office Building',
-    year: '2016',
+    year: '2026',
     location: 'West Palm Beach, Florida',
     assetClass: 'office',
     service: 'brokerage',
@@ -822,7 +822,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'transfer-of-development-rights-tdr-west-palm-beach-florida',
     title: 'Transfer of Development Rights (TDR), West Palm Beach, Florida',
-    year: '1995',
+    year: '2001',
     location: 'Florida',
     assetClass: 'land',
     service: 'brokerage',
@@ -835,7 +835,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'magnolia-townhomes-west-palm-beach-florida',
     title: 'Magnolia Townhomes, West Palm Beach, Florida',
-    year: '1995',
+    year: '2001',
     location: 'Florida',
     assetClass: 'multifamily',
     service: 'brokerage',
@@ -881,7 +881,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'delray-boutique-office-building',
     title: 'Sale of 16,000 SF Office Building',
-    year: '1992',
+    year: '2004',
     location: 'Delray Beach, Florida',
     assetClass: 'office',
     service: 'brokerage',
@@ -911,7 +911,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'st-marys-medical-office',
     title: 'Sale of 30,000 SF Medical Office',
-    year: '1992',
+    year: '2003 - 2004',
     location: 'Royal Palm Beach, Florida',
     assetClass: 'office',
     service: 'brokerage',
@@ -993,7 +993,7 @@ export const transactions: Transaction[] = [
     service: 'finance',
     clientType: 'private',
     client: 'Ironwood Properties, Delray Beach, FL',
-    year: '1995',
+    year: '2008',
     overview: "Michael's Creek, Orchid Island | Antilles, Vero Beach; Cannery Row, Delray Beach | Combined 163 acres approved for 400 residential units.",
     outcome: 'In 2008, Atlantic Western was engaged by Ironwood to provide advisory services in the recapitalization and restructuring of $65,000,000 in development and construction financing on these three projects.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_076_Image_0001.jpg',
@@ -1001,7 +1001,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'coral-palm-plaza-coral-springs-florida',
     title: 'Coral Palm Plaza, Coral Springs, Florida',
-    year: '1997',
+    year: '2002',
     location: 'Florida',
     assetClass: 'retail',
     service: 'brokerage',
@@ -1014,7 +1014,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'forest-hill-plaza-west-palm-beach-florida',
     title: 'Forest Hill Plaza, West Palm Beach, Florida',
-    year: '1995',
+    year: '1998',
     location: 'Florida',
     assetClass: 'retail',
     service: 'brokerage',
@@ -1104,7 +1104,7 @@ export const transactions: Transaction[] = [
     clientType: 'institutional',
     client: 'Caulkins Land Holding Corp., Denver, CO',
     value: '$1,550,000',
-    year: '1994',
+    year: '2007',
     overview:
       'Three tracts totaling 34.8 acres, partially approved for the development of 11 single-family waterfront tracts, situated along the St. Lucie River and Kanner Highway in Martin County, Florida.',
     outcome:
@@ -1168,7 +1168,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'commercial-acreage-wellington-florida',
     title: 'Commercial Acreage, Wellington, Florida',
-    year: '1993',
+    year: '1995',
     location: 'Florida',
     assetClass: 'land',
     service: 'brokerage',
@@ -1207,7 +1207,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'tequesta-plaza-tequesta-florida',
     title: 'Tequesta Plaza, Tequesta, Florida',
-    year: '1997',
+    year: '1994',
     location: 'Florida',
     assetClass: 'retail',
     service: 'brokerage',
@@ -1234,7 +1234,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'brandywine-office-complex-west-palm-beach-florida',
     title: 'Brandywine Office Complex, West Palm Beach, Florida',
-    year: '1995',
+    year: '2000',
     location: 'Florida',
     assetClass: 'office',
     service: 'brokerage',
@@ -1289,7 +1289,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'centrepark-office-tower-west-palm-beach-florida',
     title: 'Centrepark Office Tower, West Palm Beach, Florida',
-    year: '1995',
+    year: '1996',
     location: 'Florida',
     assetClass: 'office',
     service: 'brokerage',
@@ -1316,7 +1316,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'northpoint-office-tower-west-palm-beach-florida',
     title: 'Northpoint Office Tower, West Palm Beach, Florida',
-    year: '1995',
+    year: '1996',
     location: 'Florida',
     assetClass: 'office',
     service: 'brokerage',
@@ -1358,7 +1358,7 @@ export const transactions: Transaction[] = [
     slug: 'sample-square-deerfield-beach-florida',
     title: 'Sample Square, Deerfield Beach, Florida',
     image: '/images/sample-square-deerfield-beach.jpg',
-    year: '1995',
+    year: '1991',
     location: 'Florida',
     assetClass: 'retail',
     service: 'brokerage',
@@ -1423,7 +1423,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'worthington-office-park-west-palm-beach-florida',
     title: 'Worthington Office Park, West Palm Beach, Florida',
-    year: '1995',
+    year: '1996',
     location: 'Florida',
     assetClass: 'office',
     service: 'brokerage',
@@ -1437,7 +1437,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'agricultural-tract-wellington-florida',
     title: 'Agricultural Tract, Wellington, Florida',
-    year: '1993',
+    year: '1994',
     location: 'Florida',
     assetClass: 'land',
     service: 'brokerage',
@@ -1450,7 +1450,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'rampmaster-warehouse-vero-beach-florida',
     title: 'Rampmaster Warehouse, Vero Beach, Florida',
-    year: '1995',
+    year: '1994',
     location: 'Florida',
     assetClass: 'office',
     service: 'brokerage',
@@ -1463,7 +1463,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'rutgers-plaza-jacksonville-florida',
     title: 'Rutgers Plaza, Jacksonville, Florida',
-    year: '1997',
+    year: '1993',
     location: 'Florida',
     assetClass: 'retail',
     service: 'brokerage',
@@ -1476,7 +1476,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'ballantrae-golf-and-yacht-club-st-lucie-florida',
     title: 'Ballantrae Golf and Yacht Club, St. Lucie, Florida',
-    year: '1998',
+    year: '1994',
     location: 'Florida',
     assetClass: 'land',
     service: 'brokerage',
@@ -1504,7 +1504,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'wellington-golf-country-club',
     title: 'Sale of Wellington Golf & Country Club',
-    year: '1993',
+    year: '2004',
     location: 'Wellington, Florida',
     assetClass: 'land',
     service: 'brokerage',
@@ -1521,7 +1521,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'stuart-marketplace-stuart-florida',
     title: 'Stuart Marketplace, Stuart, Florida',
-    year: '2010',
+    year: '1993',
     location: 'Florida',
     assetClass: 'retail',
     service: 'brokerage',
@@ -1576,7 +1576,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'sheraton-harbor-place-ft-myers-fl',
     title: 'Sheraton Harbor Place, Ft. Myers, FL',
-    year: '2010',
+    year: '1992',
     location: 'FL',
     assetClass: 'hospitality',
     service: 'brokerage',
@@ -1589,7 +1589,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'universal-plaza-power-center',
     title: 'Management & Sale of 225,000 SF Retail Plaza',
-    year: '1991',
+    year: '2003',
     location: 'Lauderhill, Florida',
     assetClass: 'retail',
     service: 'brokerage',
@@ -1683,7 +1683,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'land-sale-300-acres-fpl',
     title: 'Land Sale of 300+ Acres to FPL',
-    year: '2018',
+    year: '2017',
     location: 'Palm Beach County, Florida',
     assetClass: 'agricultural',
     service: 'brokerage',
@@ -1716,7 +1716,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'port-mayaca-plantation-phase-2',
     title: 'Sellout of 360 Acres in Martin County, FL',
-    year: '2018',
+    year: '2021',
     location: 'Martin County, Florida',
     assetClass: 'equestrian',
     service: 'management',
@@ -1732,7 +1732,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'sale-of-100-acres-martin-county',
     title: 'Sale of 100 Acres in Marion County, Florida',
-    year: '2018',
+    year: '2021',
     location: 'Marion County, Florida',
     assetClass: 'equestrian',
     service: 'brokerage',
@@ -1747,7 +1747,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'lara-547-acres-industrial-land',
     title: 'Sale of 547 Acres',
-    year: '2018',
+    year: '2004',
     location: 'Palm Beach County, Florida',
     assetClass: 'land',
     service: 'brokerage',
@@ -1764,7 +1764,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'wellington-polo-complex',
     title: 'Sale of Polo Complex',
-    year: '1992',
+    year: '2002',
     location: 'Wellington, Florida',
     assetClass: 'land',
     service: 'brokerage',
@@ -1780,7 +1780,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'twin-oak-plaza',
     title: 'Management, Leasing & Sale of 114,886 SF Retail Plaza',
-    year: '1991',
+    year: '2002',
     location: 'Ft. Lauderdale, Florida',
     assetClass: 'retail',
     service: 'management',
@@ -1796,7 +1796,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'nursery-acreage-wellington-florida',
     title: 'Nursery Acreage - Wellington, Florida',
-    year: '1993',
+    year: '2003',
     location: 'Florida',
     assetClass: 'equestrian',
     service: 'brokerage',
@@ -1849,7 +1849,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'church-loans-commercial-land',
     title: 'Church Loans & Investment Trust — Sale of Commercial Land',
-    year: '1995',
+    year: '2011',
     location: 'Miami-Dade County, Florida',
     assetClass: 'land',
     service: 'brokerage',
@@ -1863,7 +1863,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'trucane-1200-acre-farm',
     title: 'Trucane Sugar Corp. — $23,000,000 Sale of 1,200 Acres',
-    year: '2018',
+    year: '2009 - 2010',
     location: 'Pt. Mayaca, Martin County, Florida',
     assetClass: 'land',
     service: 'brokerage',
@@ -1877,7 +1877,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'trucane-2200-acre-farm',
     title: 'Trucane Sugar Corp. — Purchase & Sale of 2,200 Acres',
-    year: '2018',
+    year: '2009 - 2010',
     location: 'Pt. Mayaca, Martin County, Florida',
     assetClass: 'agricultural',
     service: 'brokerage',
@@ -1936,7 +1936,7 @@ export const transactions: Transaction[] = [
     service: 'receivership',
     clientType: 'institutional',
     client: 'National City Bank & PNC Bank',
-    year: '2001',
+    year: '2010',
     overview: '234,500 sf Multi-Tenant Industrial Complex | Mangonia Park, Florida',
     outcome: 'During 2010, Atlantic Western principals were appointed receiver by the court in the foreclosure of this project. Atlantic Western provided comprehensive property management, leasing, and strategic advisory services to the lender on its $5,200,000 mortgage secured by this property, including identifying and proposing comprehensive solutions to environmental, title, drainage, entitlement and other defects impacting the real estate. Thereafter, Atlantic Western assisted the lender in its ultimate sale of its note and mortgage to a third party investor.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_019_Image_0001.jpg',
