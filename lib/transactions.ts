@@ -897,23 +897,6 @@ export const transactions: Transaction[] = [
     image: '/images/transaction-magnolia-court-commercial-condos.png',
   },
   {
-    slug: 'hillsboro-square-retail-center',
-    title: 'Management & Sale of 127,000 SF Retail Center',
-    year: '2002',
-    location: 'Deerfield Beach, Florida',
-    assetClass: 'retail',
-    service: 'brokerage',
-    clientType: 'private',
-    client: 'Woolbright Development Corp.',
-    // Order directly after the 10,000 SF Commercial Condominiums deal.
-    sortYear: '2007',
-    overview:
-      'Hillsboro Square \u2013 Palm Aire Plaza, a neighborhood retail center fronting Federal Highway in Deerfield Beach.',
-    outcome:
-      'Atlantic Western was engaged in 2004 as the exclusive agent by the owner to execute a sales program for the nursery acreage. The property was sold for $5,625,000 or $95,000 per acre, within 6 months of engagement, for equestrian development purposes.',
-    image: '/images/transaction-hillsboro-square-retail-center.png',
-  },
-  {
     slug: 'wachovia-bank-office-building',
     title: 'Lease & Sale of 58,000 SF Office',
     year: '2004',
@@ -944,22 +927,6 @@ export const transactions: Transaction[] = [
     outcome:
       'Atlantic Western was engaged as the exclusive agent for the owner to execute a RFP/sealed bid sales program for this Medical Office Building which was 100% vacant as of closing. Atlantic Western completed the bid and sales program in 90 days providing a cash sale of $3,500,000 or $116.00 psf.',
     image: '/images/transaction-delray-boutique-office-building.png',
-  },
-  {
-    slug: 'lennar-corporate-center',
-    title: '300,000 SF Complex Purchase & Finance',
-    location: 'Miami, Florida',
-    assetClass: 'office',
-    service: 'finance',
-    clientType: 'private',
-    client: 'BC Properties, Miami, Florida',
-    value: '$35,500,000',
-    year: '2003 - 2004',
-    overview:
-      'Lennar Corporate Center, a four-building office park positioned along SR 836 in Miami.',
-    outcome:
-      "Atlantic Western was engaged to provide advisory services for this investor's acquisition of this 300,000 sf, four building complex. Atlantic Western represented the buyer in the acquisition negotiations and due diligence for the $35,500,000 purchase of the property as well as arranged $24,800,000 of institutional debt for its acquisition, which assignment was completed within 60 days.",
-    image: '/images/transaction-lennar-corporate-center.png',
   },
   {
     slug: 'wellington-nursery',
@@ -1007,21 +974,6 @@ export const transactions: Transaction[] = [
     outcome:
       'Atlantic Western assisted a private client in its as-is sale of this 112 acre tract, which was completed on an all cash basis for $14,400,000 within 10 months of engagement. Subsequently, as exclusive agents, engaged by the buyer, Atlantic Western created and executed a marketing and sales program for the development, sub-division and resale of this property.',
     image: '/images/transaction-universal-plaza-power-center.png',
-  },
-  {
-    slug: 'worth-plaza-retail-center',
-    title: 'Management, Leasing, & Construction of 89,000 SF Retail Center',
-    year: '1994',
-    location: 'Lake Worth, Florida',
-    assetClass: 'retail',
-    service: 'management',
-    clientType: 'private',
-    client: 'High Rock Lake Company',
-    overview:
-      'Worth Plaza, an un-anchored neighborhood center fronting Lake Worth Road in suburban Lake Worth.',
-    outcome:
-      'Atlantic Western was engaged to provide comprehensive property management, leasing and construction management services in connection with the physical and economic rehabilitation of this un-anchored center.',
-    image: '/images/transaction-worth-plaza-retail-center.png',
   },
   {
     slug: 'wellington-development-land-112',
