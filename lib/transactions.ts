@@ -76,7 +76,7 @@ export const assetClassImages: Record<AssetClass, string> = {
   hospitality: '/images/asset-hospitality.png',
 }
 
-export const transactions: Transaction[] = [
+export const transactions: Transaction[
   {
     slug: 'wellington-equestrian-sales',
     title: '44 Years Selling Wellington Land',
@@ -93,6 +93,23 @@ export const transactions: Transaction[] = [
       'For over 44 years, Atlantic Western has remained one of the primary market makers for high value equestrian and agricultural land in the Wellington and surrounding markets; executing over 10,000 acres comprising over $800,000,000 in total sales and advisory assignments.',
     image: '/images/wellington-land-map.jpg',
   },
+  {
+    slug: 'bank-of-america-branch-sale-belmont-shore',
+    title: 'Sale of Bank of America Branch — Belmont Shore',
+    location: 'Belmont Shore, California',
+    address: '5101 East 2nd St., Belmont Shore, CA',
+    assetClass: 'retail',
+    service: 'brokerage',
+    clientType: 'private',
+    client: 'Private Clients',
+    value: '$9,800,000',
+    year: '2026',
+    overview: 'Bank of America Branch, 5101 East 2nd St., Belmont Shore, CA.',
+    outcome: 'After assisting the owner in the renegotiation and extension of the long-term ground lease with Bank of America, Atlantic Western provided sale advisory services resulting in the sale of this property to a 1031 buyer for $9,800,000.',
+    image: '/images/transaction-bank-of-america-ground-lease.png',
+  },
+  {
+    ] = [,
   {
     slug: 'palm-beach-residence',
     title: '5,000 SF Palm Beach Residence',
@@ -157,21 +174,6 @@ export const transactions: Transaction[] = [
     outcome:
       'After several failed attempts to sell this asset, Gramercy engaged Atlantic Western to assist in the marketing and brokerage of this office building, which was challenged by a complicated lease with Bank of America and sub-lease with Guardia. Atlantic Western, working with Ten-X, completed an auction and the $900,000 sale within 60 days of assignment.',
     image: '/images/transaction-bank-of-america-office.png',
-  },
-  {
-    slug: 'bank-of-america-branch-sale-belmont-shore',
-    title: 'Sale of Bank of America Branch — Belmont Shore',
-    location: 'Belmont Shore, California',
-    address: '5101 East 2nd St., Belmont Shore, CA',
-    assetClass: 'retail',
-    service: 'brokerage',
-    clientType: 'private',
-    client: 'Private Clients',
-    value: '$9,800,000',
-    year: '2026',
-    overview: 'Bank of America Branch, 5101 East 2nd St., Belmont Shore, CA.',
-    outcome: 'After assisting the owner in the renegotiation and extension of the long-term ground lease with Bank of America, Atlantic Western provided sale advisory services resulting in the sale of this property to a 1031 buyer for $9,800,000.',
-    image: '/images/transaction-bank-of-america-ground-lease.png',
   },
   {
     slug: 'palm-beach-equine-sports-complex',
