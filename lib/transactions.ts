@@ -151,7 +151,7 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Private Clients',
     value: '$9,800,000',
-    year: '2016',
+    year: '2026',
     overview: 'Bank of America Branch, 5101 East 2nd St., Belmont Shore, CA.',
     outcome: 'After assisting the owner in the renegotiation and extension of the long-term ground lease with Bank of America, Atlantic Western provided sale advisory services resulting in the sale of this property to a 1031 buyer for $9,800,000.',
     image: '/images/transaction-bank-of-america-ground-lease.png',
