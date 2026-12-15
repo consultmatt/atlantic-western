@@ -1963,6 +1963,20 @@ export const transactions: Transaction[] = [
     outcome: 'During 2010, Atlantic Western principals were appointed receiver by the court in the foreclosure of this project. Atlantic Western provided comprehensive property management, leasing, and strategic advisory services to the lender on its $5,200,000 mortgage secured by this property, including identifying and proposing comprehensive solutions to environmental, title, drainage, entitlement and other defects impacting the real estate. Thereafter, Atlantic Western assisted the lender in its ultimate sale of its note and mortgage to a third party investor.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_019_Image_0001.jpg',
   },
+  {
+    slug: 'sabadell-united-bank-87k-industrial',
+    title: 'Sabadell United Bank — 87,000 SF Industrial Complex',
+    location: 'Palm Beach Gardens, Florida',
+    assetClass: 'industrial',
+    service: 'receivership',
+    clientType: 'institutional',
+    client: 'Sabadell United Bank',
+    value: '$6,100,000',
+    year: '2011-2012',
+    overview: '87,000 SF Industrial/Office Complex | Palm Beach Gardens, Florida',
+    outcome: 'In 2012, Brad Scherer of Atlantic Western was the court appointed receiver for Sabadell Bank on this 87,000 sf warehouse property in Palm Beach County. After addressing many property issues, resolving the foreclosure and securing title in less than 12 months, Atlantic Western successfully brokered the asset sale for the bank.',
+    image: '/images/service-receiverships-condo.jpg',
+  },
 
 ]
 
