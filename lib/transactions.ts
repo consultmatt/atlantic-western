@@ -94,7 +94,7 @@ slug: 'san-saba-polo-farm',
     image: '/images/transaction-san-saba-polo-farm.png',
   },
   {
-slug: 'palm-beach-residence',
+    slug: 'palm-beach-residence',
     title: '5,000 SF Palm Beach Residence',
     location: 'Palm Beach, Florida',
     assetClass: 'multifamily',
