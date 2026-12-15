@@ -76,7 +76,7 @@ export const assetClassImages: Record<AssetClass, string> = {
   hospitality: '/images/asset-hospitality.png',
 }
 
-export const transactions: Transaction[
+export const transactions: Transaction[] = [
   {
     slug: 'san-saba-polo-farm',
     title: 'Sale of San Saba Polo Farm \u2014 55-Acre Polo & Equestrian Complex',
