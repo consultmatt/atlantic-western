@@ -1944,7 +1944,7 @@ export const transactions: Transaction[] = [
 
   {
     slug: 'lennar-corporate-center-miami',
-    title: 'Lennar Corporate Center - 300,000 SF $35,500,000 Purchase $24,800,000 Finance',
+    title: 'Lennar Corporate Center, Miami, Florida',
     location: 'Miami, Florida',
     assetClass: 'office',
     service: 'finance',
