@@ -859,7 +859,8 @@ export const transactions: Transaction[] = [
     sortYear: '9954',
     overview: '32 Acres Equestrian/Polo Farms Agricultural/Development Tract | Lake Worth, Florida',
     outcome: 'During 2011, Atlantic Western provided disposition brokerage services to Iberia Bank in connection with their foreclosure on multiple polo farms/agricultural development tracts within Gulfstream Polo Club. Within six months of engagement, Atlantic Western successfully completed all cash sales to third party investors.',
-    image: '/images/Golfstream-Polo-Club-Palm-Beach-County-Florida.jpg'
+    image: '/images/Golfstream-Polo-Club-Palm-Beach-County-Florida.jpg',
+  },
   {
     slug: 'escape-ranch-14000-acres',
     title: 'Escape Ranch — Sale of 14,000 Acres',
