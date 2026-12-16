@@ -617,7 +617,7 @@ export const transactions: Transaction[] = [
     year: '2016',
     overview: 'Placeholder - needs matching',
     outcome: 'This card needs to be matched to an existing transaction or created.',
-    image: '/images/asset-land.png',,
+    image: '/images/asset-land.png',
   {
     slug: 'bank-of-america-office-building',
     title: 'Sale of Bank of America Office Building',
@@ -745,7 +745,7 @@ export const transactions: Transaction[] = [
     year: '2012',
     overview: 'Palm Beach Polo & Country Club, Master HOA | Wellington, Florida',
     outcome: 'In 2012, Atlantic Western was appointed by the Palm Beach County Circuit Court as a monitor to oversee and execute the court ordered turnover and master HOA board election of this 1,214 unit PUD, to the homeowners from its master developer. Such assignment was successfully completed in 90 days.',
-    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_063_Image_0001.jpg',,
+    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_063_Image_0001.jpg',
   {
     slug: 'sabadell-united-bank-87k-industrial',
     title: 'Sabadell United Bank — 87,000 SF Industrial Complex',
@@ -1545,7 +1545,7 @@ export const transactions: Transaction[] = [
     year: '1996',
     overview: 'Centurion Office Tower | Forum Way, West Palm Beach, FL | 145,000 sf class A office',
     outcome: 'As advisors to Apollo, Atlantic Western originated, underwrote and closed the $55,000,000 equity and debt refinancing of the Master Limited Partnership which owned a 700,000 sf portfolio of class A office buildings, including the Centurion Tower. Atlantic Western subsequently advised Apollo in the sale of its partnership interests to Crocker Real Estate Investment Trust.',
-    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_010_Image_0001.jpg',,
+    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_010_Image_0001.jpg',
   {
     slug: 'glades-twin-office-boca-raton-florida',
     title: 'Glades Twin Office, Boca Raton, Florida',
@@ -1746,7 +1746,7 @@ export const transactions: Transaction[] = [
     year: '1994',
     overview: '350 acres, Citrus Grove | Wellington, FL',
     outcome: 'As exclusive listing agent, Atlantic Western advised and directed the marketing efforts for the sale of this orange grove in Palm Beach County. Atlantic Western was subsequently retained by the buyer to execute a sub-division and resale of the tract to various investment interests.',
-    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_099_Image_0001.jpg',,
+    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_099_Image_0001.jpg',
   {
     slug: 'rampmaster-warehouse-vero-beach-florida',
     title: 'Rampmaster Warehouse, Vero Beach, Florida',
@@ -1870,7 +1870,7 @@ export const transactions: Transaction[] = [
     year: '1993',
     overview: 'Boca Palms Racquet Club | Boca Raton, FL | 226 unit Garden Apartment Complex',
     outcome: 'As asset managers for Midlantic, the staff at Atlantic Western provided comprehensive loan workout services in connection with the foreclosure and troubled debt restructuring of a $12,000,000 single borrower exposure, which included this project.',
-    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_099_Image_0001.jpg',,
+    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_099_Image_0001.jpg',
   {
     slug: 'inverrary-gardens-apartments-inverrary-florida',
     title: 'Inverrary Gardens Apartments, Inverrary, Florida',
