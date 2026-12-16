@@ -1484,12 +1484,11 @@ export const transactions: Transaction[] = [
     assetClass: 'land',
     service: 'brokerage',
     clientType: 'private',
-    client: 'Private Interests',
+    client: 'Dornum Holdings, NV (foreign)',
     year: '1996',
-    overview: 'Commercial Acreage | Wellington, Florida',
-    outcome: 'Atlantic Western provided brokerage services for this commercial acreage.',
-    image: '/images/asset-land.png',
-  },
+    overview: '45 acres Zoned Commercial | Wellington, FL',
+    outcome: 'As exclusive listing agents and advisors to this foreign investor, Atlantic Western repositioned this vacant commercial tract and executed a multi-phased sub-division for the sale and eventual development of a 224 unit class A apartment project, office complex, ACLF and hotel.',
+    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_094_Image_0001.jpg'
   {
     slug: 'southgate-champions-gate-orlando-florida',
     title: 'Southgate aka Champions Gate, Orlando, Florida',
