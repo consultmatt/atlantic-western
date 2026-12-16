@@ -1137,7 +1137,7 @@ export const transactions: Transaction[] = [
     year: '2004',
     overview: 'Hillsboro Square - Palm Aire Plaza | Federal Highway, Deerfield Beach, FL 127,000 | sf - neighborhood center',
     outcome: 'Atlantic Western was engaged in 2004 as the exclusive agent by the owner to execute a sales program for the nursery acreage. The property was sold for $5,625,000 or $95,000 per acre, within 6 months of engagement, for equestrian development purposes.',
-    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_031_Image_0001.jpg',
+    image: '/images/offerings-Palm-Aire-Plaza.jpg',
   },
   {
     slug: 'wachovia-bank-office-building',
