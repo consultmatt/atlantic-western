@@ -109,21 +109,19 @@ export const transactions: Transaction[] = [
     image: '/images/transaction-bank-of-america-ground-lease.png',
   },
   {
-    slug: 'commercial-property-sale-window-restaurant',
+    slug: 'commercial-property-sale-5018-belmont-shore',
     title: 'Commercial Property Sale',
-    year: '2026',
-    location: 'Southern California',
+    location: 'Belmont Shore, California',
+    address: '5018 East 2nd St., Belmont Shore, CA',
     assetClass: 'retail',
     service: 'brokerage',
     clientType: 'private',
     client: 'Private Clients',
-    value: '$1,875,000',
-    overview:
-      'Parking lot and fast-food restaurant leased by Win-Dow Restaurant.',
-    outcome:
-      'Atlantic Western provided sale advisory services to the owner in connection with the negotiation of the sale of the property to the existing ground lessee for $1,875,000.',
-    image: '/images/transaction-window-restaurant.png',
-  },
+    value: '$3,750,000',
+    year: '2026',
+    overview: '13,200 sf mixed use office and retail building.',
+    outcome: 'Atlantic Western provided sale advisory services to the owner in connection with the negotiation of the sale of the property to third party investors for $3,750,000.',
+    image: '/images/5018-E-2nd-St-Belmont-Shore-CA.jpg',,
   {
     slug: 'palm-beach-residence',
     title: '5,000 SF Palm Beach Residence',
@@ -156,6 +154,22 @@ export const transactions: Transaction[] = [
     outcome:
       'Atlantic Western provided lease advisory services to the owner in connection with the negotiation of a 10-year extension of the existing ground lease with Bank of America, equating to $5,460,000 in lease value, excluding renewal options.',
     image: '/images/transaction-bank-of-america-ground-lease.png',
+  },
+  {
+    slug: 'commercial-property-sale-window-restaurant',
+    title: 'Commercial Property Sale',
+    year: '2026',
+    location: 'Southern California',
+    assetClass: 'retail',
+    service: 'brokerage',
+    clientType: 'private',
+    client: 'Private Clients',
+    value: '$1,875,000',
+    overview:
+      'Parking lot and fast-food restaurant leased by Win-Dow Restaurant.',
+    outcome:
+      'Atlantic Western provided sale advisory services to the owner in connection with the negotiation of the sale of the property to the existing ground lessee for $1,875,000.',
+    image: '/images/transaction-window-restaurant.png',
   },
   {
     slug: 'commercial-acreage-wellington-florida',
