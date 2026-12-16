@@ -1942,6 +1942,20 @@ export const transactions: Transaction[] = [
     outcome: 'Directed the successful acquisition as REO through foreclosure proceedings, and in a seven month period, staff supervised the leasing and management efforts that increased occupancy from 17% to over 50%. Within 13 months, the property was successfully sold on an all cash basis for 85% of appraised value.',
   },
 
+  {
+    slug: 'lennar-corporate-center-miami',
+    title: 'Lennar Corporate Center - 300,000 SF $35,500,000 Purchase $24,800,000 Finance',
+    location: 'Miami, Florida',
+    assetClass: 'office',
+    service: 'finance',
+    clientType: 'private',
+    client: 'BC Properties, Miami, Florida',
+    value: '$35,500,000',
+    year: '2003 - 2004',
+    overview: 'Lennar Corporate Center SR 836, Miami, FL | 300,000 sf - office park',
+    outcome: "Atlantic Western was engaged to provide advisory services for this investor's acquisition and financing of this 300,000 sf, four building complex. Atlantic Western represented the buyer in the acquisition negotiations and due diligence for the $35,500,000 purchase of the property as well as arranged $24,800,000 of institutional debt for its acquisition; which assignment was completed within 60 days.",
+    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_007_Image_0001.jpg',
+  },
 ]
 
 export function getTransaction(slug: string) {
