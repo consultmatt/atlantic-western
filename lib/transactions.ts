@@ -135,7 +135,8 @@ export const transactions: Transaction[] = [
     sortYear: '9997',
     overview: '5,000 sf Residence in Palm Beach, FL',
     outcome: 'Atlantic Western acted as successor trustee and provided sale advisory services to the owner in connection with the negotiation of the sale of the property to third party buyers for $9,250,000.',
-    image: '/images/transaction-palm-beach-residence.png'
+    image: '/images/transaction-palm-beach-residence.png',
+  },
   {
     slug: 'bank-of-america-ground-lease-belmont-shore',
     title: '10-Year Ground Lease \u2014 Bank of America',
