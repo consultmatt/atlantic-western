@@ -1919,7 +1919,7 @@ export const transactions: Transaction[] = [
     year: '1993',
     overview: 'Boca Palms Racquet Club | Boca Raton, FL | 226 unit Garden Apartment Complex',
     outcome: 'As asset managers for Midlantic, the staff at Atlantic Western provided comprehensive loan workout services in connection with the foreclosure and troubled debt restructuring of a $12,000,000 single borrower exposure, which included this project.',
-    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_099_Image_0001.jpg',
+    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_052_Image_0001.jpg',
     sortYear: '9880',
   },
   {
