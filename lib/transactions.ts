@@ -1501,7 +1501,7 @@ export const transactions: Transaction[] = [
     year: '1997',
     overview: 'Southgate aka Champions Gate | Orlando, Florida',
     outcome: 'Atlantic Western provided brokerage services for this development.',
-    image: '/images/asset-land.png',
+    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_093_Image_0001.jpg',
   },
   {
     slug: 'irci-citrus-grove-martin-county-florida',
