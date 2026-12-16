@@ -1408,7 +1408,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'camaro-farms-agricultural-land',
     title: 'Camaro Farms — 1,350-Acre Agricultural Land',
-    year: '1994',
+    year: '1999',
     location: 'Palm Beach County, Florida',
     assetClass: 'equestrian',
     service: 'brokerage',
