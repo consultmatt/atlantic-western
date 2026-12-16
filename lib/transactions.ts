@@ -783,11 +783,10 @@ export const transactions: Transaction[] = [
     client: 'Sabadell United Bank',
     value: '$6,100,000',
     year: '2011 - 2012',
-    overview: '87,000 SF Industrial/Office Complex | Palm Beach Gardens, Florida',
-    outcome: 'In 2012, Brad Scherer of Atlantic Western was the court appointed receiver for Sabadell Bank on this 87,000 sf warehouse property in Palm Beach County. After addressing many property issues, resolving the foreclosure and securing title in less than 12 months, Atlantic Western successfully brokered the asset sale for the bank.',
-    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_006_Image_0001.jpg',
     sortYear: '9958',
-  },
+    overview: '87,000 SF Industrial/Office Complex | Palm Beach Gardens, Florida',
+    outcome: 'During 2011-12, Atlantic Western provided court appointed receivership and management services for the Property including the repair and remediation of prior roof damage, vandalism, mold infestation, and code violations. In 2013, following the foreclosure, Atlantic Western was engaged as the exclusive listing agent and completed the $6,100,000 sale of the property within 90 days of assignment.',
+    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_006_Image_0001.jpg'
   {
     slug: 'equestrian-development-land-wellington-florida',
     title: 'Equestrian Development Land, Wellington, Florida',
