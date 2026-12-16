@@ -878,7 +878,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'wellington-nursery',
     title: 'Sale of Nursery',
-    year: '2004',
+    year: '2010',
     location: 'Wellington, Florida',
     assetClass: 'land',
     service: 'brokerage',
