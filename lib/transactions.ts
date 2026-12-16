@@ -1013,7 +1013,7 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Jan Pamela Polo, Jackson Hole, WY',
     value: '$21,600,000',
-    year: '2002',
+    year: '2006',
     overview:
       '70-acre polo and equestrian complex in Wellington, Florida.',
     outcome:
