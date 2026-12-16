@@ -1077,7 +1077,8 @@ export const transactions: Transaction[] = [
     year: '2005',
     overview: 'Reflections Office Towers Australian Avenue, West Palm Beach, FL 107,000 SF – Class A Office',
     outcome: 'Originally engaged by First Bank, Atlantic Western provided strategic valuation and advisory services in preparing a business and disposition plan for this multi-tenant class A office complex, which were utilized in First Bank\'s merger with Republic Security Bank, and Wachovia, and ultimately the property\'s acquisition by American Financial Realty Trust (AFRT). AFRT subsequently re-engaged Atlantic Western in 2005 to provide exclusive leasing and re-sale brokerage services, which resulted in the successful leasing of over 22,000 sf of vacancy and the re-sale of the north tower for $9,800,000.',
-    image: '/images/asset-office.png'
+    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_018_Image_0001.jpg',
+  },
   {
     slug: 'wellington-golf-country-club-180-acre',
     title: '180 acre, 36 hole golf course with Country Club',
