@@ -354,7 +354,7 @@ export const transactions: Transaction[] = [
     title: 'Multi-Use Project Valuation — Tuttle Royale',
     location: 'Royal Palm Beach, Florida',
     assetClass: 'land',
-    service: 'advisory',
+    service: 'brokerage',
     clientType: 'private',
     client: 'Southern States Land & Timber Interests',
     value: '$20,360,000',
