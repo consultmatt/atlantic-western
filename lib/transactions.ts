@@ -1033,6 +1033,7 @@ export const transactions: Transaction[] = [
     overview: 'The Strand Development Parcel | Delray Beach, Florida',
     outcome: 'Atlantic Western provided advisory and brokerage services for this development parcel in Delray Beach.',
     image: '/images/asset-land.png',
+  },
   {
     slug: 'catamount-polo-farm',
     title: 'Catamount Polo Farm, Wellington, Florida',
@@ -1046,6 +1047,7 @@ export const transactions: Transaction[] = [
     overview: 'Catamount Polo Farm | 20 acres with private polo field, stable and owner\'s residence, Wellington, FL.',
     outcome: 'Exclusively engaged by the owner in 2005 to market and sell this trophy equestrian asset, Atlantic Western completed the assignment within 9 months of engagement, achieving $6,500,000 all cash — representing one of the highest per-acre sales ever recorded at the time in the asset\'s particular sub-market.',
     image: '/images/transaction-catamount-polo-farm.png',
+  },
   {
     slug: 'commercial-outparcels-publix',
     title: 'Sale-Leaseback of Commercial Outparcels',
