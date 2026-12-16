@@ -325,7 +325,7 @@ export const transactions: Transaction[] = [
     service: 'brokerage',
     clientType: 'private',
     client: 'United States Polo Association',
-    value: '$20,360,000',
+    value: '$13,650,000',
     overview:
       'Windsome Estates Replat \u2014 40 acres, Wellington, Florida.',
     outcome:
