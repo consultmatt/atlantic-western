@@ -1154,22 +1154,17 @@ export const transactions: Transaction[] = [
     sortYear: '9933',
   },
   {
-    slug: 'wellington-golf-country-club',
-    title: 'Sale of Wellington Golf & Country Club',
-    year: '2004',
-    location: 'Wellington, Florida',
-    assetClass: 'land',
+    slug: 'boutique-16000-sf-office-building-delray-beach',
+    title: 'Boutique 16,000 sf Office Building, Downtown Delray Beach, Florida',
+    location: 'Delray Beach, Florida',
+    assetClass: 'office',
     service: 'brokerage',
     clientType: 'private',
-    client: 'Wellington Golf Group, LLC, Wellington, Florida',
-    // Order directly after the Sale of Office Building deal.
-    sortYear: '9932',
-    overview:
-      '180 acre, 36 hole golf course with Country Club including a 38,000 sf clubhouse, tennis center, banquet facilities and supporting maintenance infrastructure located in Wellington, Florida.',
-    outcome:
-      'Engaged by the owner of this facility in late 2004, Atlantic Western Realty conducted a limited and confidential offering to private investors, which procured the all cash sale of the property for $9,000,000 in 2005.',
-    image: '/images/transaction-wellington-golf-country-club.png',
-  },
+    client: 'Private Interests',
+    year: '2004',
+    overview: 'Boutique 16,000 sf Office Building | Downtown Delray Beach, Florida',
+    outcome: 'Atlantic Western provided brokerage services for the sale of this boutique office building.',
+    image: '/images/asset-office.png',
   {
     slug: 'lennar-corporate-center-miami',
     title: 'Lennar Corporate Center, Miami, Florida',
