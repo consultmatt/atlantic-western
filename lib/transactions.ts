@@ -1442,7 +1442,7 @@ export const transactions: Transaction[] = [
     service: 'brokerage',
     clientType: 'institutional',
     client: 'NationsBank, Tampa, FL',
-    year: '1993',
+    year: '1998',
     value: '$800,000',
     overview: '40 acres - Agricultural Nursery | Wellington, FL.',
     outcome: 'As exclusive agents for NationsBank, Atlantic Western was engaged to develop and execute a marketing and sales program for this abandoned nursery facility. Atlantic Western successfully sold the tract for 100% of the established asking price of $800,000 within the six month assignment.',
