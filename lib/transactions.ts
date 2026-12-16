@@ -1660,7 +1660,8 @@ export const transactions: Transaction[] = [
     year: '1996',
     overview: 'Worthington Office Park | Worthington Road, West Palm Beach, FL | 22,000 sf Flex-office',
     outcome: 'As property managers, leasing and exclusive sales agents, Atlantic Western completely rehabilitated this office complex and increased occupancy from 44% to 100% within a two year period. Atlantic Western subsequently sold the asset for $900,000, returning over 50% profit on our client\'s investment.',
-    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_023_Image_0001.jpg'
+    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_023_Image_0001.jpg',
+  },
   {
     slug: 'corporate-courts-office-complex-miami-lakes-florida',
     title: 'Corporate Courts Office Complex, Miami Lakes, Florida',
@@ -1904,6 +1905,7 @@ export const transactions: Transaction[] = [
     overview: 'Rutgers Plaza | Jacksonville, Florida',
     outcome: 'Atlantic Western provided brokerage services for this retail plaza.',
     image: '/images/asset-retail.png',
+  },
   {
     slug: 'boca-palms-racquet-club-boca-raton-florida',
     title: 'Boca Palms Racquet Club, Boca Raton, Florida',
