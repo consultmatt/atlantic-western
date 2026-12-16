@@ -609,6 +609,7 @@ export const transactions: Transaction[] = [
     overview: '160+ acres Palm Beach County, Florida',
     outcome: 'Over a 14 year period, Atlantic Western represented multiple owners of tracts comprising over 380 acres including the Gulfstream Polo Club, and provided comprehensive advisory, entitlement and brokerage services which resulted in the successful re-zoning and sale of various tract assemblages for residential development to Standard Pacific Homes, Lennar Homes and Pulte Homes. In 2018, Atlantic Western completed the 69 acre sale of the second phase of Gulfstream Polo Club to Pulte Homes for approximately $18,726,000.',
     image: '/images/Golfstream-Polo-Club-Palm-Beach-County-Florida.jpg',
+  },
   {
     slug: 'moss-ranch-palm-beach-county',
     title: 'Moss Ranch, Palm Beach County, Florida',
@@ -622,6 +623,7 @@ export const transactions: Transaction[] = [
     overview: '969+ Acres Agricultural Land | Palm Beach County, Florida',
     outcome: 'Atlantic Western provided brokerage services for the sale of this 969+ acre ranch property to Florida Power & Light.',
     image: '/images/asset-land.png',
+  },
   {
     slug: 'sale-of-160-acre-development-tract',
     title: '$49,000,000 Sale of 160-Acre Development Tract',
@@ -773,6 +775,7 @@ export const transactions: Transaction[] = [
     overview: 'Palm Beach Polo & Country Club, Master HOA | Wellington, Florida',
     outcome: 'In 2012, Atlantic Western was appointed by the Palm Beach County Circuit Court as a monitor to oversee and execute the court ordered turnover and master HOA board election of this 1,214 unit PUD, to the homeowners from its master developer. Such assignment was successfully completed in 90 days.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_063_Image_0001.jpg',
+  },
   {
     slug: 'sabadell-united-bank-87k-industrial',
     title: 'Sabadell United Bank — 87,000 SF Industrial Complex',
@@ -787,6 +790,7 @@ export const transactions: Transaction[] = [
     overview: '87,000 SF Industrial/Office Complex | Palm Beach Gardens, Florida',
     outcome: 'During 2011-12, Atlantic Western provided court appointed receivership and management services for the Property including the repair and remediation of prior roof damage, vandalism, mold infestation, and code violations. In 2013, following the foreclosure, Atlantic Western was engaged as the exclusive listing agent and completed the $6,100,000 sale of the property within 90 days of assignment.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_006_Image_0001.jpg',
+  },
   {
     slug: 'j5-wellington-preserve-150-acres',
     title: '150 acres, Platted Sub-division, Wellington, Florida',
@@ -800,6 +804,7 @@ export const transactions: Transaction[] = [
     overview: '150 acres | Platted Sub-division | Wellington, Florida',
     outcome: 'In 2011-12, Atlantic Western represented the buyer in the $14,367,000 partial bulk-acquisition of a distressed sub-division in Wellington, Florida. Over the next year Atlantic Western provided post-closing entitlement, design, advisory and project management services to permit and construct a private polo & equestrian complex including 5 polo fields and supporting infrastructure. Services provided by Atlantic Western included oversight and direction of site plan preparation and regulatory approval, ERP/SFWMD permitting, Master Plan Amendment Approvals, Land Development Permitting, project design and engineering, re-platting, construction contracting and financing.',
     image: '/images/asset-land.png',
+  },
   {
     slug: '49-acre-foreclosed-equestrian-subdivision-wellington',
     title: '49 acre foreclosed Equestrian Sub-Division, Wellington, Florida',
@@ -812,6 +817,7 @@ export const transactions: Transaction[] = [
     overview: '49 acre foreclosed Equestrian Sub-Division | Wellington, Florida',
     outcome: 'Atlantic Western provided disposition brokerage services for this foreclosed equestrian subdivision in Wellington, Florida.',
     image: '/images/asset-land.png',
+  },
   {
     slug: 'church-loans-commercial-land',
     title: 'Church Loans & Investment Trust — Sale of Commercial Land',
