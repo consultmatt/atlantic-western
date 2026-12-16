@@ -900,7 +900,7 @@ export const transactions: Transaction[] = [
     service: 'receivership',
     clientType: 'institutional',
     client: 'National City Bank & PNC Bank',
-    year: '1995',
+    year: '2010',
     overview: '234,500 sf Multi-Tenant Industrial Complex | Mangonia Park, Florida',
     outcome: 'During 2010, Atlantic Western principals were appointed receiver by the court in the foreclosure of this project. Atlantic Western provided comprehensive property management, leasing, and strategic advisory services to the lender on its $5,200,000 mortgage secured by this property, including identifying and proposing comprehensive solutions to environmental, title, drainage, entitlement and other defects impacting the real estate. Thereafter, Atlantic Western assisted the lender in its ultimate sale of its note and mortgage to a third party investor.',
     image: '/images/asset-industrial.png',
