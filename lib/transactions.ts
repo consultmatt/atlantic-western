@@ -991,9 +991,9 @@ export const transactions: Transaction[] = [
     image: '/images/asset-land.png',
   },
   {
-    slug: 'canner-highway-waterfront-development-parcels',
-    title: 'Canner Highway Waterfront Development Parcels',
-    location: 'Florida',
+    slug: 'kanner-highway-waterfront-development-parcels',
+    title: 'Kanner Highway Waterfront Development Parcels, Martin County, Florida',
+    location: 'Martin County, Florida',
     assetClass: 'land',
     service: 'brokerage',
     clientType: 'private',
