@@ -1228,6 +1228,7 @@ export const transactions: Transaction[] = [
     overview: 'Worth Plaza | Lake Worth, Florida',
     outcome: 'Atlantic Western provided brokerage services for this retail plaza.',
     image: '/images/asset-retail.png',
+  },
   {
     slug: 'equestrian-development-land-wellington-florida-pos74',
     title: 'Equestrian Development Land, Wellington, Florida',
@@ -1488,6 +1489,7 @@ export const transactions: Transaction[] = [
     overview: 'Commercial Acreage | Wellington, Florida',
     outcome: 'Atlantic Western provided brokerage services for this commercial acreage.',
     image: '/images/asset-land.png',
+  },
   {
     slug: 'southgate-champions-gate-orlando-florida',
     title: 'Southgate aka Champions Gate, Orlando, Florida',
@@ -1500,6 +1502,7 @@ export const transactions: Transaction[] = [
     overview: 'Southgate aka Champions Gate | Orlando, Florida',
     outcome: 'Atlantic Western provided brokerage services for this development.',
     image: '/images/asset-land.png',
+  },
   {
     slug: 'irci-citrus-grove-martin-county-florida',
     title: 'IRCI Citrus Grove, Martin County, Florida',
