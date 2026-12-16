@@ -1077,6 +1077,7 @@ export const transactions: Transaction[] = [
     overview: 'Reflections Office Tower | West Palm Beach, Florida',
     outcome: 'Atlantic Western provided brokerage services for the sale of this office tower.',
     image: '/images/asset-office.png',
+  },
   {
     slug: 'wellington-golf-country-club-180-acre',
     title: '180 acre, 36 hole golf course with Country Club',
@@ -1090,6 +1091,7 @@ export const transactions: Transaction[] = [
     overview: '180 acre, 36 hole golf course with Country Club | Wellington, Florida',
     outcome: 'Atlantic Western provided brokerage services for the sale of this golf course and country club.',
     image: '/images/transaction-wellington-golf-country-club.png',
+  },
   {
     slug: 'lara-547-acres-industrial-land',
     title: 'Sale of 547 Acres',
@@ -1136,6 +1138,7 @@ export const transactions: Transaction[] = [
     overview: 'Hillsboro Square - Palm Aire Plaza | Deerfield Beach, Florida',
     outcome: 'Atlantic Western provided management and sale services for this retail plaza.',
     image: '/images/asset-retail.png',
+  },
   {
     slug: 'wachovia-bank-office-building',
     title: 'Lease & Sale of 58,000 SF Office',
@@ -1165,6 +1168,7 @@ export const transactions: Transaction[] = [
     overview: 'Boutique 16,000 sf Office Building | Downtown Delray Beach, Florida',
     outcome: 'Atlantic Western provided brokerage services for the sale of this boutique office building.',
     image: '/images/asset-office.png',
+  },
   {
     slug: 'lennar-corporate-center-miami',
     title: 'Lennar Corporate Center, Miami, Florida',
