@@ -78,6 +78,18 @@ export const assetClassImages: Record<AssetClass, string> = {
 
 export const transactions: Transaction[] = [
   {
+    slug: 'wellington-equestrian-sales',
+    title: '44 Years Selling Wellington Land',
+    location: 'Wellington, Florida',
+    assetClass: 'equestrian',
+    service: 'brokerage',
+    clientType: 'private',
+    client: 'Various Private Clients',
+    year: '1984 - To Date',
+    overview: 'Equestrian and Agricultural Development Acreage, Wellington, Florida.',
+    outcome: 'For over 44 years, Atlantic Western has remained one of the primary market makers for high value equestrian and agricultural land in the Wellington and surrounding markets; executing over 10,000 acres comprising over $800,000,000 in total sales and advisory assignments.',
+    image: '/images/wellington-land-map.jpg',
+  {
     slug: 'bank-of-america-branch-sale-belmont-shore',
     title: 'Sale of Bank of America Branch — Belmont Shore',
     location: 'Belmont Shore, California',
