@@ -377,7 +377,7 @@ export const transactions: Transaction[] = [
     year: '2022',
     overview: 'A 74-acre mixed-use development tract known as Tuttle Royale comprising a 29-acre parcel proposed for the development of 411 multi-family units; a 10-acre parcel for the proposed development of an 87,000 sf Charter School; and a 34-acre parcel for the proposed development of 96 townhomes, located on Southern Blvd. in Royal Palm Beach, Florida.',
     outcome: 'Southern States Land & Timber enjoy various sub-surface mineral rights and surface rights of exploration throughout the State of Florida. In connection with this, Atlantic Western provided valuation and advisory services.',
-    image: '/images/asset-land.png',,
+    image: '/images/asset-land.png',
   {
     slug: 'windsome-estates-replat-40-acre-uspa-sale',
     title: 'Re-Sale of 40 Acres Windsome Estates Replat',
