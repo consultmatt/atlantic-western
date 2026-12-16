@@ -1003,7 +1003,7 @@ export const transactions: Transaction[] = [
     image: '/images/asset-land.png',
   {
     slug: 'la-herradura-polo-complex',
-    title: 'Buyside Representative of Jan Pamela Polo & Equestrian Complex',
+    title: 'La Herradura Polo & Equestrian Complex',
     location: 'Wellington, Florida',
     address: 'Wellington, Florida',
     assetClass: 'equestrian',
