@@ -989,6 +989,7 @@ export const transactions: Transaction[] = [
     overview: 'Three agricultural tracts totaling 37.5 acres situated along the Florida Turnpike in Lake Worth, Florida.',
     outcome: 'Atlantic Western provided brokerage services for the sale of these turnpike frontage tracts.',
     image: '/images/asset-land.png',
+  },
   {
     slug: 'canner-highway-waterfront-development-parcels',
     title: 'Canner Highway Waterfront Development Parcels',
@@ -1001,6 +1002,7 @@ export const transactions: Transaction[] = [
     overview: 'Canner Highway Waterfront Development Parcels',
     outcome: 'Atlantic Western provided advisory and brokerage services for these waterfront development parcels.',
     image: '/images/asset-land.png',
+  },
   {
     slug: 'la-herradura-polo-complex',
     title: 'La Herradura Polo & Equestrian Complex',
