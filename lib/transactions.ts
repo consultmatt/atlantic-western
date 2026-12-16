@@ -366,22 +366,7 @@ export const transactions: Transaction[] = [
     image: '/images/transaction-international-polo-club.png',
   },
   {
-    slug: 'self-storage-development-land',
-    title: 'Sale of 2 Acres for Self-Storage Development',
-    year: '2022',
-    location: 'AG Reserve, Palm Beach County, Florida',
-    address: 'NW Corner of Acme Dairy Rd. & Boynton Beach Blvd., AG Reserve, Palm Beach County, FL',
-    assetClass: 'land',
-    service: 'brokerage',
-    clientType: 'private',
-    client: 'Mecca Farm Affiliates & Hughes Construction Affiliates',
-    value: '$2,400,000',
-    overview:
-      '6.8 acres at the Northwest Corner of Acme Dairy Rd. and Boynton Beach Blvd. in Palm Beach County\u2019s AG Reserve, Palm Beach County, Florida.',
-    outcome:
-      'Over a three-year period, Atlantic Western represented affiliates of Mecca Farms in their complicated entitlement and rezoning of this mixed-use parcel, providing advisory and brokerage services and the pre-development sale of a two-acre parcel approved for self-storage to affiliates of Hughes Construction in 2022 for $2,400,000.',
-    image: '/images/transaction-self-storage-mecca.png',
-  },
+    
   {
     slug: 'windsome-estates-replat-40-acre-uspa-sale',
     title: 'Re-Sale of 40 Acres Windsome Estates Replat',
