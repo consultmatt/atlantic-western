@@ -618,6 +618,7 @@ export const transactions: Transaction[] = [
     overview: 'Placeholder - needs matching',
     outcome: 'This card needs to be matched to an existing transaction or created.',
     image: '/images/asset-land.png',
+  },
   {
     slug: 'bank-of-america-office-building',
     title: 'Sale of Bank of America Office Building',
