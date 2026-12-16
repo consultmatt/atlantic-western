@@ -1450,8 +1450,6 @@ export const transactions: Transaction[] = [
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_076_Image_0001.jpg',
   },
   {
-    
-  {
     slug: 'irci-citrus-grove-martin-county-florida',
     title: 'IRCI Citrus Grove, Martin County, Florida',
     year: '1997',
