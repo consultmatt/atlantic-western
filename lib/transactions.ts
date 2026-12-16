@@ -749,7 +749,7 @@ export const transactions: Transaction[] = [
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_063_Image_0001.jpg',
   },
   {
-    slug: 'sabadell-united-bank-87k-industrial',
+    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_006_Image_0001.jpg'slug: 'sabadell-united-bank-87k-industrial',
     title: 'Sabadell United Bank — 87,000 SF Industrial Complex',
     location: 'Palm Beach Gardens, Florida',
     assetClass: 'industrial',
