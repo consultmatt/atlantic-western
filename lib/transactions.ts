@@ -105,8 +105,9 @@ export const transactions: Transaction[] = [
     overview: 'Bank of America Branch, 5101 East 2nd St., Belmont Shore, CA.',
     outcome: 'After assisting the owner in the renegotiation and extension of the long-term ground lease with Bank of America, Atlantic Western provided sale advisory services resulting in the sale of this property to a 1031 buyer for $9,800,000.',
     image: '/images/transaction-bank-of-america-ground-lease.png',
-  },
+  ,
     sortYear: '9999',
+  },
   },
   {
     slug: 'commercial-property-sale-window-restaurant',
@@ -123,8 +124,9 @@ export const transactions: Transaction[] = [
     outcome:
       'Atlantic Western provided sale advisory services to the owner in connection with the negotiation of the sale of the property to the existing ground lessee for $1,875,000.',
     image: '/images/transaction-window-restaurant.png',
-  },
+  ,
     sortYear: '9998',
+  },
   },
   {
     slug: 'palm-beach-residence',
@@ -141,8 +143,9 @@ export const transactions: Transaction[] = [
     outcome:
       'Atlantic Western acted as successor trustee and negotiated the $9,250,000 sale to third-party buyers.',
     image: '/images/transaction-palm-beach-residence.png',
-  },
+  ,
     sortYear: '9997',
+  },
   },
   {
     slug: 'bank-of-america-ground-lease-belmont-shore',
@@ -160,8 +163,9 @@ export const transactions: Transaction[] = [
     outcome:
       'Atlantic Western provided lease advisory services to the owner in connection with the negotiation of a 10-year extension of the existing ground lease with Bank of America, equating to $5,460,000 in lease value, excluding renewal options.',
     image: '/images/transaction-bank-of-america-ground-lease.png',
-  },
+  ,
     sortYear: '9996',
+  },
   },
   {
     slug: 'commercial-property-sale-window-restaurant',
@@ -178,8 +182,9 @@ export const transactions: Transaction[] = [
     outcome:
       'Atlantic Western provided sale advisory services to the owner in connection with the negotiation of the sale of the property to the existing ground lessee for $1,875,000.',
     image: '/images/transaction-window-restaurant.png',
-  },
+  ,
     sortYear: '9995',
+  },
   },
   {
     slug: 'palm-beach-equine-sports-complex',
@@ -196,8 +201,9 @@ export const transactions: Transaction[] = [
     outcome:
       'Atlantic Western negotiated the $25,000,000 private-treaty sale to private investors and arranged the buyer\u2019s acquisition financing through Farm Credit.',
     image: '/images/transaction-palm-beach-equine-sports-complex.png',
-  },
+  ,
     sortYear: '9994',
+  },
   },
   {
     slug: 'gracie-street-interiors',
@@ -213,8 +219,9 @@ export const transactions: Transaction[] = [
     outcome:
       'Atlantic Western provided advisory services to the principal and owner of Gracie Street Interiors to assist in the sale of their downtown West Palm Beach commercial building and thereafter acted as their tenant representative in negotiating a new five-year lease with Wellington Land Development for their relocation to 2,750 sf in the Wellington Park of Commerce.',
     image: '/images/transaction-gracie-street-interiors.png',
-  },
+  ,
     sortYear: '9993',
+  },
   },
   {
     slug: 'loxahatchee-5-acre-equestrian',
@@ -231,8 +238,9 @@ export const transactions: Transaction[] = [
     outcome:
       'Atlantic Western provided exclusive marketing and listing services for the successful re-sale of this five-acre equestrian property in Loxahatchee, Florida \u2014 closing the $2,050,000 sale in the same year as engagement and for 95% of list price, reflecting the second time Atlantic Western has sold this property in the past three years.',
     image: '/images/transaction-loxahatchee-equestrian-estate.png',
-  },
+  ,
     sortYear: '9992',
+  },
   },
   {
     slug: 'wellington-10-acre-homestead',
@@ -249,8 +257,9 @@ export const transactions: Transaction[] = [
     outcome:
       'Selected by the family that pioneered the original development of this farm, Atlantic Western successfully completed the all-cash $3,000,000 sale within six months together with negotiating and resolving historical mineral-right encumbrances that clouded title.',
     image: '/images/transaction-wellington-10-acre-homestead.png',
-  },
+  ,
     sortYear: '9991',
+  },
   },
   {
     slug: 'villa-gubbio-palm-beach-polo',
@@ -268,8 +277,9 @@ export const transactions: Transaction[] = [
     outcome:
       'Within less than 90 days of being engaged by the owner to exclusively list the property, Atlantic Western contracted and executed the all-cash sale of this property for $13,000,000, representing the highest price ever paid for a residence in Palm Beach Polo, and during one of the most profound market slow-downs in recent South Florida history.',
     image: '/images/transaction-villa-gubbio.png',
-  },
+  ,
     sortYear: '9990',
+  },
   },
   {
     slug: 'travieso-polo-farm-south-forty',
@@ -286,8 +296,9 @@ export const transactions: Transaction[] = [
     outcome:
       'For over 25 years, Atlantic Western has been the primary \u201cmarket-maker\u201d of polo farm sales within the South Forty Polo Club, where private farms are tightly controlled and seldom sold. To date, this represents our 13th sale of a private farm within this exclusive club.',
     image: '/images/transaction-travieso-polo-farm.png',
-  },
+  ,
     sortYear: '9989',
+  },
   },
   {
     slug: 'longfield-polo-farm-south-forty',
@@ -304,8 +315,9 @@ export const transactions: Transaction[] = [
     outcome:
       'For over 25 years, Atlantic Western has been the primary \u201cmarket-maker\u201d of polo farm sales within the South Forty Polo Club, where private farms are tightly controlled and seldom sold. To date, this represents our 12th sale of a private farm within this exclusive club.',
     image: '/images/transaction-longfield-polo-farm.png',
-  },
+  ,
     sortYear: '9988',
+  },
   },
   {
     slug: 'payson-stud-258-acre',
@@ -322,8 +334,9 @@ export const transactions: Transaction[] = [
     outcome:
       'Atlantic Western was engaged as the Seller\u2019s exclusive agent and completed the $5,100,000 full-price, all-cash sale of this property within 90 days of engagement.',
     image: '/images/transaction-payson-stud-farm.png',
-  },
+  ,
     sortYear: '9987',
+  },
   },
   {
     slug: 'port-mayaca-40-acre-polo-farm',
@@ -340,8 +353,9 @@ export const transactions: Transaction[] = [
     outcome:
       'Atlantic Western was engaged as the Seller\u2019s exclusive agent and completed the $3,000,000 all cash sale of this property in the same season.',
     image: '/images/transaction-port-mayaca-polo-farm.png',
-  },
+  ,
     sortYear: '9986',
+  },
   },
   {
     slug: 'windsome-estates-replat-uspa',
@@ -358,8 +372,9 @@ export const transactions: Transaction[] = [
     outcome:
       'After arranging the purchase of this tract to the USPA in 2022, thereafter, and within 120 days of being exclusively re-listed with Atlantic Western for sale, Atlantic Western re-sold the entire parcel to private interests.',
     image: '/images/transaction-windsome-estates-replat.jpg',
-  },
+  ,
     sortYear: '9985',
+  },
   },
   {
     slug: 'heavy-industrial-n-rock-road',
@@ -377,8 +392,9 @@ export const transactions: Transaction[] = [
     outcome:
       'Atlantic Western exclusively represented affiliates of H & J Contracting in their offering of this heavy industrial parcel. Within 60 days of engagement, Atlantic Western sold this tract for the full asking price of $1,500,000, reflecting one of the highest per-acre industrial sales in St. Lucie County during 2022.',
     image: '/images/transaction-heavy-industrial-n-rock-road.png',
-  },
+  ,
     sortYear: '9984',
+  },
   },
   {
     slug: 'international-polo-club-valuation',
@@ -395,8 +411,9 @@ export const transactions: Transaction[] = [
     outcome:
       'In 2022, the USPA engaged Atlantic Western to provide valuation and advisory services in connection with the USPA\u2019s record breaking $110,000,000 purchase of IPC from private interests.',
     image: '/images/transaction-international-polo-club.png',
-  },
+  ,
     sortYear: '9983',
+  },
   },
   {
     slug: 'tuttle-royale-valuation',
@@ -411,8 +428,9 @@ export const transactions: Transaction[] = [
     overview: 'A 74-acre mixed-use development tract known as Tuttle Royale comprising a 29-acre parcel proposed for the development of 411 multi-family units; a 10-acre parcel for the proposed development of an 87,000 sf Charter School; and a 34-acre parcel for the proposed development of 96 townhomes, located on Southern Blvd. in Royal Palm Beach, Florida.',
     outcome: 'Southern States Land & Timber enjoy various sub-surface mineral rights and surface rights of exploration throughout the State of Florida. In connection with this, Atlantic Western provided valuation and advisory services.',
     image: '/images/asset-land.png',
-  },
+  ,
     sortYear: '9982',
+  },
   },
   {
     slug: 'windsome-estates-replat-40-acre-uspa-sale',
@@ -429,8 +447,9 @@ export const transactions: Transaction[] = [
     outcome:
       'After being on the market for sale by the original developer for over 10 years, in 2019 Atlantic Western, on behalf of a private investment group, assembled and acquired various portions of this four-lot equestrian sub-division. Thereafter, in 2022, and within 60 days of being exclusively re-listed with Atlantic Western for sale, Atlantic Western re-sold the entire project to the United States Polo Association (USPA) for $12,400,000 in connection with the USPA\u2019s plans to develop surrounding acreage for a regional polo center.',
     image: '/images/transaction-windsome-estates-replat.jpg',
-  },
+  ,
     sortYear: '9981',
+  },
   },
   {
     slug: 'self-storage-development-land',
@@ -448,8 +467,9 @@ export const transactions: Transaction[] = [
     outcome:
       'Over a three-year period, Atlantic Western represented affiliates of Mecca Farms in their complicated entitlement and rezoning of this mixed-use parcel, providing advisory and brokerage services and the pre-development sale of a two-acre parcel approved for self-storage to affiliates of Hughes Construction in 2022 for $2,400,000.',
     image: '/images/transaction-self-storage-mecca.png',
-  },
+  ,
     sortYear: '9980',
+  },
   },
   {
     slug: 'port-mayaca-plantation-phase-2',
@@ -466,8 +486,9 @@ export const transactions: Transaction[] = [
     outcome:
       'Over a six-year period from 2015 through 2021, Atlantic Western exclusively represented the owners of this 25-lot agricultural sub-division comprising over 565 acres including the Port Mayaca Polo Club, and provided comprehensive advisory services on property and POA management, assisted in the formation of a club membership structure for future lot owners in connection with the strategic positioning for the club and creation of a retail lot sale program which resulted in the successful 100% sellout of the project\u2019s lots, totaling over $9,500,000 in sales, at an average 96% of list price. Starting at inception with the club in its infancy, as of assignment completion in 2021, Port Mayaca Polo Club is now widely considered to be the most successful and popular multi-owner polo club in South Florida.',
     image: '/images/transaction-port-mayaca-plantation.png',
-  },
+  ,
     sortYear: '9979',
+  },
   },
   {
     slug: 'sale-of-100-acres-martin-county',
@@ -483,8 +504,9 @@ export const transactions: Transaction[] = [
     outcome:
       'In 2021, Atlantic Western was engaged by private interests to assist in their acquisition of excess land owned by FPL located in Marion County, north of Ft. McCoy, Florida, which resulted in the closing and purchase for the client.',
     image: '/images/transaction-marion-county-100-acres.png',
-  },
+  ,
     sortYear: '9978',
+  },
   },
   {
     slug: 'sale-of-1-5-acre-outparcel-palm-beach',
@@ -502,8 +524,9 @@ export const transactions: Transaction[] = [
     outcome:
       'Over a two-year period, Atlantic Western represented affiliates of Mecca Farms in their complicated entitlement of this mixed-use parcel, providing advisory and brokerage services and the pre-development sale of a 1.5-acre outparcel to ABC Liquor Stores in 2021 for $1,400,000.',
     image: '/images/transaction-self-storage-mecca.png',
-  },
+  ,
     sortYear: '9977',
+  },
   },
   {
     slug: 'portales-polo-horse-ranch',
@@ -520,8 +543,9 @@ export const transactions: Transaction[] = [
     outcome:
       'After being previously offered by various other brokers, Atlantic Western was engaged as the Seller\u2019s exclusive agent and thereafter, during the height of the Covid-19 pandemic, Atlantic Western completed the $1,550,000 sale of this property.',
     image: '/images/transaction-portales-ranch.png',
-  },
+  ,
     sortYear: '9976',
+  },
   },
   {
     slug: 'moss-ranch-969-acre',
@@ -538,8 +562,9 @@ export const transactions: Transaction[] = [
     outcome:
       'In 2016, Atlantic Western was exclusively engaged by affiliates of International Farming Corporation, one of the United States\u2019 largest owners of farm land, to assist in the marketing and sale of a 300+ acre ranch parcel. In 2017, Atlantic Western completed the sale of this tract for $4,000,000, representing 100% of the asking price, to affiliates of Florida Power & Light, together with the negotiation of an option to purchase an additional 900+ acres. The second tranche of this sale was completed in July 2020 for $17,930,000, equating to approximately $18,500 per acre.',
     image: '/images/transaction-moss-ranch-fpl.png',
-  },
+  ,
     sortYear: '9975',
+  },
   },
   {
     slug: 'ashbourne-30-acre-equestrian',
@@ -556,8 +581,9 @@ export const transactions: Transaction[] = [
     outcome:
       'Atlantic Western was engaged as the Buyer\u2019s representative to evaluate and acquire the Property in the 2nd quarter of 2020 during the height of the Covid-19 pandemic. Atlantic Western completed buy-side thorough due diligence and inspections, and completed the $5,200,000 acquisition within 30 days of engagement and was retained by the Buyer post closing to advise and supervise development improvements.',
     image: '/images/transaction-30-acre-equestrian.png',
-  },
+  ,
     sortYear: '9974',
+  },
   },
   {
     slug: 'windsome-farms-80-acre',
@@ -573,8 +599,9 @@ export const transactions: Transaction[] = [
       'Windsome Farms was Wellington\u2019s largest and most iconic equestrian facility available for sale. Exquisitely developed and maintained, this unique 80-acre property includes a 52-stall European-designed stable, a 5-acre Bermuda-grass Grand Prix field, sand jumping ring, training and championship dressage rings, together with paddocks, support and maintenance facilities, apartments, and residences.',
     outcome:
       'After being listed for sale with various other agencies for over 10 years, within 5 months of being engaged as the seller\u2019s exclusive representative, Atlantic Western engaged Helgstrand Dressage, the largest European-based dressage trainer in Wellington, resulting in the property\u2019s all-cash sale for $17,450,000. In separate transactions, also for this Seller, Atlantic Western successfully sold 20 acres of adjacent equestrian land in 2019 for $6,000,000.',
-  },
+  ,
     sortYear: '9973',
+  },
   },
   {
     slug: 'san-saba-polo-farm',
@@ -591,8 +618,9 @@ export const transactions: Transaction[] = [
     outcome:
       'After being listed for sale with other agencies for over 8 years, within 6 months of engagement Atlantic Western successfully negotiated and executed this exclusive property\u2019s all-cash sale for $11,500,000, equating to 96% of list price. This event marks Atlantic Western\u2019s fourth consecutive sale of this property in the past 30 years.',
     image: '/images/transaction-san-saba-polo-farm.png',
-  },
+  ,
     sortYear: '9972',
+  },
   },
   {
     slug: 'mecca-farms-agr-160-acre',
@@ -609,8 +637,9 @@ export const transactions: Transaction[] = [
     outcome:
       'Over a three-year period, Atlantic Western represented affiliates of Mecca Farms in a 145-acre farm tract zoned AGR (Ag Reserve), providing advisory and brokerage services in its as-is sale, together with adjoining unrelated lands, to private investors in 2019 for $16,300,000.',
     image: '/images/transaction-mecca-agr-farmland.jpg',
-  },
+  ,
     sortYear: '9971',
+  },
   },
   {
     slug: 'mattamy-37-acre-mixed-use',
@@ -627,8 +656,9 @@ export const transactions: Transaction[] = [
     outcome:
       'Over a three-year period, Atlantic Western represented the private owners of this 37-acre tract providing advisory and brokerage services which successfully achieved mixed-use approvals for 185 residential units and 396,000 sf of commercial, and the as-is sale to affiliates of Mattamy Homes in 2018 for $12,025,000.',
     image: '/images/transaction-mattamy-37-acre.png',
-  },
+  ,
     sortYear: '9970',
+  },
   },
   {
     slug: 'turnpike-frontage-tracts',
@@ -646,8 +676,9 @@ export const transactions: Transaction[] = [
     outcome:
       'Atlantic Western was exclusively engaged in 2007 to assist certain owners in the sale and condemnation of these tracts by the FDOT, resulting in completed transactions totaling over $13,600,000.',
     image: '/images/transaction-turnpike-frontage-tracts.png',
-  },
+  ,
     sortYear: '9969',
+  },
   },
   {
     slug: 'trucane-1200-acre-farm',
@@ -662,8 +693,9 @@ export const transactions: Transaction[] = [
     overview: '1,200 acres of sugar cane and citrus farm land at Pt. Mayaca, Martin County, Florida.',
     outcome: 'In 2008, in connection with Lakepoint Phase I, Atlantic Western facilitated the entitlements and sale of this 1,200 acre sugar cane and citrus farm to investors for $23,000,000. Atlantic Western also arranged and facilitated $41,000,000 in operating debt that financed the purchase.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_075_Image_0001.jpg',
-  },
+  ,
     sortYear: '9968',
+  },
   },
   {
     slug: 'placeholder-49-000-000-sale-of-160-acre-development',
@@ -677,8 +709,9 @@ export const transactions: Transaction[] = [
     overview: 'Placeholder - needs matching',
     outcome: 'This card needs to be matched.',
     image: '/images/asset-land.png',
-  },
+  ,
     sortYear: '9967',
+  },
   },
   {
     slug: 'bank-of-america-office-building',
@@ -695,8 +728,9 @@ export const transactions: Transaction[] = [
     outcome:
       'After several failed attempts to sell this asset, Gramercy engaged Atlantic Western to assist in the marketing and brokerage of this office building, which was challenged by a complicated lease with Bank of America and sub-lease with Guardia. Atlantic Western, working with Ten-X, completed an auction and the $900,000 sale within 60 days of assignment.',
     image: '/images/transaction-bank-of-america-office.png',
-  },
+  ,
     sortYear: '9966',
+  },
   },
   {
     slug: 'pines-golf-center-loxahatchee',
@@ -714,8 +748,9 @@ export const transactions: Transaction[] = [
     outcome:
       'Atlantic Western advised on this par-3 executive golf course and proshop operation three separate times, resulting in several successful transactions. Engaged as the exclusive listing agent, Atlantic Western marketed and sold the property for $1,100,000 within six months of engagement, and the property was later resold in 2015 for $2,100,000.',
     image: '/images/transaction-pines-golf-center.png',
-  },
+  ,
     sortYear: '9965',
+  },
   },
   {
     slug: '225-acres-development-land-st-lucie',
@@ -733,8 +768,9 @@ export const transactions: Transaction[] = [
     outcome:
       'Exclusively engaged in 2014 by Lehman Brothers affiliates, Atlantic Western provided asset management and disposition services including property due diligence, the negotiation and completion of an agricultural lease, billboard licenses, and the disposition of the tract for $1,795,000 within 180 days of assignment.',
     image: '/images/transaction-225-acres-development-land.png',
-  },
+  ,
     sortYear: '9964',
+  },
   },
   {
     slug: '7-38-acres-development-land-tamarac',
@@ -752,8 +788,9 @@ export const transactions: Transaction[] = [
     outcome:
       'Exclusively engaged in 2013 by Lehman Brothers affiliates, Atlantic Western provided asset management and disposition services including property due diligence, entitlement repositioning and negotiation of easements with adjoining owners, and the disposition of the tract for $900,000 within 180 days of assignment.',
     image: '/images/transaction-738-acres-development-land.png',
-  },
+  ,
     sortYear: '9963',
+  },
   },
   {
     slug: 'payson-park-thoroughbred-facility',
@@ -770,8 +807,9 @@ export const transactions: Transaction[] = [
     outcome:
       'Exclusively engaged by the private owners of this legendary training facility, Atlantic Western executed a marketing, publicity and brokerage campaign to offer this unique and historically significant property for sale for the first time in over 30 years.',
     image: '/images/transaction-payson-park-facility.png',
-  },
+  ,
     sortYear: '9962',
+  },
   },
   {
     slug: 'st-george-island-residential-lots',
@@ -788,8 +826,9 @@ export const transactions: Transaction[] = [
     outcome:
       'Engaged in 2012, Atlantic Western provided advisory services to a private ownership syndicate of development tracts in the popular destination of St. George Island, including the formation of a complete due diligence report, market study, valuation and strategic disposition plan.',
     image: '/images/transaction-st-george-island-lots.png',
-  },
+  ,
     sortYear: '9961',
+  },
   },
   {
     slug: '572-acres-agricultural-land-indiantown',
@@ -807,8 +846,9 @@ export const transactions: Transaction[] = [
     outcome:
       'Exclusively engaged in late 2012 by Lehman Brothers affiliates, Atlantic Western facilitated the disposition of this agricultural/development tract for $3,660,800 within 90 days of assignment.',
     image: '/images/transaction-572-acres-agricultural-land.png',
-  },
+  ,
     sortYear: '9960',
+  },
   },
   {
     slug: 'placeholder-poa-receivership-turnover',
@@ -822,8 +862,9 @@ export const transactions: Transaction[] = [
     overview: 'Placeholder - needs matching',
     outcome: 'This card needs to be matched.',
     image: '/images/asset-land.png',
-  },
+  ,
     sortYear: '9959',
+  },
   },
   {
     slug: 'sabadell-united-bank-87k-industrial',
@@ -838,8 +879,9 @@ export const transactions: Transaction[] = [
     overview: '87,000 SF Industrial/Office Complex | Palm Beach Gardens, Florida',
     outcome: 'In 2012, Brad Scherer of Atlantic Western was the court appointed receiver for Sabadell Bank on this 87,000 sf warehouse property in Palm Beach County. After addressing many property issues, resolving the foreclosure and securing title in less than 12 months, Atlantic Western successfully brokered the asset sale for the bank.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_006_Image_0001.jpg',
-  },
+  ,
     sortYear: '9958',
+  },
   },
   {
     slug: 'equestrian-development-land-wellington-florida',
@@ -853,8 +895,9 @@ export const transactions: Transaction[] = [
     overview: '40 acres - Polo and Equestrian Complex | Wellington, FL',
     outcome: 'Atlantic Western represented the owner in the sale of this 40-acre polo and equestrian complex in Wellington.',
     image: '/images/Popup-98-Image.png',
-  },
+  ,
     sortYear: '9957',
+  },
   },
   {
     slug: 'king-ranch-agricultural-land',
@@ -872,8 +915,9 @@ export const transactions: Transaction[] = [
     outcome:
       'Atlantic Western was exclusively engaged in 2007 to market and sell these tracts. Within six months of engagement, this assignment was completed, resulting in the as-is, all-cash sale to affiliates of the King Ranch for $1,550,000, or approximately $44,500 per acre.',
     image: '/images/transaction-king-ranch-agricultural-land.png',
-  },
+  ,
     sortYear: '9956',
+  },
   },
   {
     slug: 'church-loans-commercial-land',
@@ -888,8 +932,9 @@ export const transactions: Transaction[] = [
     overview: 'Foreclosed 1.5 acre commercial tract in Miami-Dade County, Florida.',
     outcome: 'Exclusively engaged by this nationwide lender, Atlantic Western facilitated the $1,300,000 sale of this commercial tract to an institutional buyer.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_072_Image_0001.jpg',
-  },
+  ,
     sortYear: '9955',
+  },
   },
   {
     slug: 'placeholder-land-foreclosures-gulfstream-polo-lake-w',
@@ -918,8 +963,9 @@ export const transactions: Transaction[] = [
     overview: '14,000 acres known as the Escape Ranch; considered to be one of the finest recreational/conservation ranches in Florida.',
     outcome: 'During 2010-2011, Atlantic Western was exclusively engaged as co-brokers with Hall & Hall to provide brokerage services for this $35,000,000 trophy/legacy ranch in central Florida; which efforts successfully resulted in the sale of 50% interest in the ranch.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_070_Image_0001.jpg',
-  },
+  ,
     sortYear: '9953',
+  },
   },
   {
     slug: 'wachovia-bank-office-building',
@@ -936,8 +982,9 @@ export const transactions: Transaction[] = [
     outcome:
       'In 2004, Atlantic Western was exclusively engaged to lease this historic downtown office building. Within 12 months of engagement, such assignment was completed and building leasing increased to 100%. In 2007 Atlantic Western successfully sold the asset for $7,000,000.',
     image: '/images/transaction-wachovia-bank-office-building.png',
-  },
+  ,
     sortYear: '9952',
+  },
   },
   {
     slug: 'wellington-nursery',
@@ -954,8 +1001,9 @@ export const transactions: Transaction[] = [
     outcome:
       'Atlantic Western was engaged in 2004 as the exclusive agent by the owner to execute a sales program for the nursery acreage. The property was sold for $5,625,000 or $95,000 per acre, within 6 months of engagement, for equestrian development purposes.',
     image: '/images/transaction-wellington-nursery.png',
-  },
+  ,
     sortYear: '9951',
+  },
   },
   {
     slug: 'twin-oak-plaza',
@@ -972,8 +1020,9 @@ export const transactions: Transaction[] = [
     outcome:
       'Atlantic Western was engaged by Emmes to assist in their purchase of this center and to provide exclusive management and leasing services in the physical rehabilitation and re-leasing of this asset. Over a 3 year period, this center was re-anchored and occupancy increased to 98%. In 2002, Atlantic Western was exclusively engaged by the client to execute an institutional sales program which was successfully completed within six months, generating a $7,200,000 cash sale to a private investment group.',
     image: '/images/transaction-twin-oak-plaza.png',
-  },
+  ,
     sortYear: '9950',
+  },
   },
   {
     slug: 'cityplace-south-tower',
@@ -988,8 +1037,9 @@ export const transactions: Transaction[] = [
     overview: '420 unit luxury condominium project in West Palm Beach, Florida.',
     outcome: 'Throughout 2009-2010, Atlantic Western provided asset management and strategic advisory services to the lender group that foreclosed on its $134,700,000 mortgage secured by this property. Atlantic Western assisted the lender in the recovery and ownership operation of the asset, including formation and execution of a comprehensive business plan and budget for the property and association management, leasing, and retail sale program for the individual condominium units.',
     image: '/images/City-Place-Towers.jpg',
-  },
+  ,
     sortYear: '9949',
+  },
   },
   {
     slug: 'port-mayaca-plantation-mercantile',
@@ -1003,8 +1053,9 @@ export const transactions: Transaction[] = [
     overview: '836 acres consisting of a 2-phase, partially completed, rural agricultural/residential subdivision in Martin County, Florida.',
     outcome: 'During 2009-2010, Atlantic Western was engaged to provide strategic advisory services to the lender and its legal team foreclosing on this partially completed rural lot subdivision. Atlantic Western assisted in the formation of a strategic plan, research into entitlements, market valuation and negotiations.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_071_Image_0001.jpg',
-  },
+  ,
     sortYear: '9948',
+  },
   },
   {
     slug: 'agricultural-development-acreage-martin-county',
@@ -1031,8 +1082,9 @@ export const transactions: Transaction[] = [
     overview: "Michael's Creek, Orchid Island | Antilles, Vero Beach; Cannery Row, Delray Beach | Combined 163 acres approved for 400 residential units.",
     outcome: 'In 2008, Atlantic Western was engaged by Ironwood to provide advisory services in the recapitalization and restructuring of $65,000,000 in development and construction financing on these three projects.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_076_Image_0001.jpg',
-  },
+  ,
     sortYear: '9946',
+  },
   },
   {
     slug: 'trucane-2200-acre-farm',
@@ -1046,8 +1098,9 @@ export const transactions: Transaction[] = [
     overview: '2,200 acres of sugar cane and citrus farm land at Pt. Mayaca, Martin County, Florida.',
     outcome: 'In 2004, Atlantic Western assisted the owner of this sugar cane and citrus farm to identify possible disposition alternatives. Within 3 months, Atlantic Western assembled a group of investors that contracted to acquire the first phase of over 1,000 acres.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_079_Image_0001.jpg',
-  },
+  ,
     sortYear: '9945',
+  },
   },
   {
     slug: 'wellington-polo-complex',
@@ -1064,8 +1117,9 @@ export const transactions: Transaction[] = [
     outcome:
       'Atlantic Western assisted a private client in its initial purchase of this 40 acre tract, which was developed into a full service polo and equestrian complex. Subsequently, as exclusive agents, Atlantic Western was engaged by the client to create and execute a marketing and sales program for the property which was successfully completed within one year for $3,000,000.',
     image: '/images/transaction-wellington-polo-complex.png',
-  },
+  ,
     sortYear: '9944',
+  },
   },
   {
     slug: 'agricultural-land-wellington-florida',
@@ -1080,8 +1134,9 @@ export const transactions: Transaction[] = [
     outcome: 'As exclusive agents for Nationsbank, Atlantic Western was engaged to develop and execute a marketing and sales program for this abandoned nursery facility. Atlantic Western successfully sold the tract for 100% of the established asking price of $800,000 within the six month assignment.',
     value: '$800,000',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_099_Image_0001.jpg',
-  },
+  ,
     sortYear: '9943',
+  },
   },
   {
     slug: 'la-herradura-polo-complex',
@@ -1099,8 +1154,9 @@ export const transactions: Transaction[] = [
     outcome:
       'Exclusively engaged as the buyer\u2019s representative and advisor, Atlantic Western provided strategic valuation, brokerage, advisory and due-diligence services in negotiating and completing the $21,600,000 cash acquisition of this strategic land assemblage.',
     image: '/images/transaction-la-herradura-polo-complex.png',
-  },
+  ,
     sortYear: '9942',
+  },
   },
   {
     slug: 'catamount-polo-farm',
@@ -1171,8 +1227,9 @@ export const transactions: Transaction[] = [
     outcome:
       'Atlantic Western was engaged as the exclusive agent for the owner to execute a RFP/sealed bid sales program for this Medical Office Building which was 100% vacant as of closing. Atlantic Western completed the bid and sales program in 90 days providing a cash sale of $3,500,000 or $116.00 psf.',
     image: '/images/transaction-delray-boutique-office-building.png',
-  },
+  ,
     sortYear: '9938',
+  },
   },
   {
     slug: 'st-marys-medical-office',
@@ -1189,8 +1246,9 @@ export const transactions: Transaction[] = [
     outcome:
       'Atlantic Western was engaged as the exclusive agent for the owner to execute a RFP/sealed bid sales program for this Medical Office Building which was 100% vacant as of closing. Atlantic Western completed the bid and sales program in 90 days providing a cash sale of $3,500,000 or $116.00 psf.',
     image: '/images/transaction-st-marys-medical-office.png',
-  },
+  ,
     sortYear: '9937',
+  },
   },
   {
     slug: 'lara-547-acres-industrial-land',
@@ -1240,8 +1298,9 @@ export const transactions: Transaction[] = [
     outcome:
       'Atlantic Western assisted a private client in its as-is sale of this 112 acre tract, which was completed on an all cash basis for $14,400,000 within 10 months of engagement. Subsequently, as exclusive agents, engaged by the buyer, Atlantic Western created and executed a marketing and sales program for the development, sub-division and resale of this property.',
     image: '/images/transaction-universal-plaza-power-center.png',
-  },
+  ,
     sortYear: '9934',
+  },
   },
   {
     slug: 'wachovia-bank-office-building',
@@ -1258,8 +1317,9 @@ export const transactions: Transaction[] = [
     outcome:
       'In 2004, Atlantic Western was exclusively engaged to lease this historic downtown office building. Within 12 months of engagement, such assignment was completed and building leasing increased to 100%. In 2007 Atlantic Western successfully sold the asset for $7,000,000.',
     image: '/images/transaction-wachovia-bank-office-building.png',
-  },
+  ,
     sortYear: '9933',
+  },
   },
   {
     slug: 'wellington-golf-country-club',
@@ -1291,8 +1351,9 @@ export const transactions: Transaction[] = [
     overview: 'Lennar Corporate Center SR 836, Miami, FL | 300,000 sf - office park',
     outcome: "Atlantic Western was engaged to provide advisory services for this investor's acquisition and financing of this 300,000 sf, four building complex. Atlantic Western represented the buyer in the acquisition negotiations and due diligence for the $35,500,000 purchase of the property as well as arranged $24,800,000 of institutional debt for its acquisition; which assignment was completed within 60 days.",
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_007_Image_0001.jpg',
-  },
+  ,
     sortYear: '9931',
+  },
   },
   {
     slug: 'st-marys-medical-office',
@@ -1309,8 +1370,9 @@ export const transactions: Transaction[] = [
     outcome:
       'Atlantic Western was engaged as the exclusive agent for the owner to execute a RFP/sealed bid sales program for this Medical Office Building which was 100% vacant as of closing. Atlantic Western completed the bid and sales program in 90 days providing a cash sale of $3,500,000 or $116.00 psf.',
     image: '/images/transaction-st-marys-medical-office.png',
-  },
+  ,
     sortYear: '9930',
+  },
   },
   {
     slug: 'universal-plaza-lauderhill-florida',
@@ -1325,8 +1387,9 @@ export const transactions: Transaction[] = [
     outcome: 'Atlantic Western assisted a private client in its as-is sale of this 112 acre tract, which was completed on an all cash basis for $14,400,000 within 10 months of engagement. Subsequently, as exclusive agents, engaged by the buyer, Atlantic Western created and executed a marketing and sales program for the development, sub-division and resale of this property.',
     value: '$14,400,000',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_032_Image_0001.jpg',
-  },
+  ,
     sortYear: '9929',
+  },
   },
   {
     slug: 'nursery-acreage-wellington-florida',
@@ -1341,8 +1404,9 @@ export const transactions: Transaction[] = [
     outcome: 'Atlantic Western was engaged in 2004 as the exclusive agent by the owner to execute a sales program for the nursery acreage. The property was sold for $5,625,000 or $95,000 per acre, within 6 months of engagement, for equestrian development purposes.',
     value: '$5,625,000',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_087_Image_0001.jpg',
-  },
+  ,
     sortYear: '9928',
+  },
   },
   {
     slug: 'transfer-of-development-rights-tdr-west-palm-beach-florida',
@@ -1356,8 +1420,9 @@ export const transactions: Transaction[] = [
     overview: 'Transfer of Development Rights',
     outcome: 'Atlantic Western was engaged to provide advisory services to St. Ann\'s Church in connection with the very first creation and sale of TDR/"Air Rights" in downtown West Palm Beach. Atlantic Western assisted in the sale of TDR\'s; which were sold to Kolter for the development of City Plaza, a 15 story condominium project in West Palm Beach, Florida.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_050_Image_0001.jpg',
-  },
+  ,
     sortYear: '9927',
+  },
   },
   {
     slug: 'nursery-acreage-wellington-florida',
@@ -1372,8 +1437,9 @@ export const transactions: Transaction[] = [
     outcome: 'Atlantic Western was engaged in 2004 as the exclusive agent by the owner to execute a sales program for the nursery acreage. The property was sold for $5,625,000 or $95,000 per acre, within 6 months of engagement, for equestrian development purposes.',
     value: '$5,625,000',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_087_Image_0001.jpg',
-  },
+  ,
     sortYear: '9926',
+  },
   },
   {
     slug: 'equestrian-development-land-wellington-florida',
@@ -1387,8 +1453,9 @@ export const transactions: Transaction[] = [
     overview: '40 acres - Polo and Equestrian Complex | Wellington, FL',
     outcome: 'Atlantic Western represented the owner in the sale of this 40-acre polo and equestrian complex in Wellington.',
     image: '/images/Popup-98-Image.png',
-  },
+  ,
     sortYear: '9925',
+  },
   },
   {
     slug: 'twin-oak-plaza',
@@ -1405,8 +1472,9 @@ export const transactions: Transaction[] = [
     outcome:
       'Atlantic Western was engaged by Emmes to assist in their purchase of this center and to provide exclusive management and leasing services in the physical rehabilitation and re-leasing of this asset. Over a 3 year period, this center was re-anchored and occupancy increased to 98%. In 2002, Atlantic Western was exclusively engaged by the client to execute an institutional sales program which was successfully completed within six months, generating a $7,200,000 cash sale to a private investment group.',
     image: '/images/transaction-twin-oak-plaza.png',
-  },
+  ,
     sortYear: '9924',
+  },
   },
   {
     slug: 'coral-palm-plaza-coral-springs-florida',
@@ -1420,8 +1488,9 @@ export const transactions: Transaction[] = [
     overview: 'Coral Palm Plaza University Drive | Coral Springs, FL | 135,000 sf - neighborhood center',
     outcome: 'Atlantic Western was engaged to provide comprehensive property, construction management, and leasing services on this foreclosed center. Upon acquisition, the center was 50% occupied and suffered from extensive deferred maintenance. Within a 12 month period, Atlantic Western totally renovated and re-anchored the center, increased occupancy to 98%, and subsequently sold the center to an institutional investor.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_038_Image_0001.jpg',
-  },
+  ,
     sortYear: '9923',
+  },
   },
   {
     slug: 'binks-forest-golf-country-club',
@@ -1436,8 +1505,9 @@ export const transactions: Transaction[] = [
     overview: 'Binks Forest Golf & Country Club | Wellington, Florida | 212 acres with 18-hole golf course.',
     outcome: 'Atlantic Western was exclusively engaged in 2007 to assist certain owners in the sale and condemnation of these tracts by the FDOT, resulting in completed transactions totaling over $13,600,000.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_086_Image_0001.jpg',
-  },
+  ,
     sortYear: '9922',
+  },
   },
   {
     slug: 'magnolia-townhomes-west-palm-beach-florida',
@@ -1452,8 +1522,9 @@ export const transactions: Transaction[] = [
     outcome: 'Atlantic Western was engaged as an exclusive advisor to provide underwriting and equity finance origination services for this $25,000,000 for-sale urban townhome development in downtown West Palm Beach. Atlantic Western assisted the owner with underwriting and in arranging both the debt and equity that successfully financed this project.',
     value: '$25,000,000',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_056_Image_0001.jpg',
-  },
+  ,
     sortYear: '9921',
+  },
   },
   {
     slug: 'agricultural-land-palm-beach-county-florida',
@@ -1467,8 +1538,9 @@ export const transactions: Transaction[] = [
     overview: 'Western Palm Beach County, FL | 1350 acre farm',
     outcome: 'Atlantic Western was engaged as a strategic advisor for the owner\'s negotiation with South Florida Water Management\'s acquisition of this strategic parcel as part of the Everglades restoration project.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_095_Image_0001.jpg',
-  },
+  ,
     sortYear: '9920',
+  },
   },
   {
     slug: 'binks-forest-golf-country-club',
@@ -1483,8 +1555,9 @@ export const transactions: Transaction[] = [
     overview: 'Binks Forest Golf & Country Club | Wellington, Florida | 212 acres with 18-hole golf course.',
     outcome: 'Atlantic Western was exclusively engaged in 2007 to assist certain owners in the sale and condemnation of these tracts by the FDOT, resulting in completed transactions totaling over $13,600,000.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_086_Image_0001.jpg',
-  },
+  ,
     sortYear: '9919',
+  },
   },
   {
     slug: 'brandywine-office-complex-west-palm-beach-florida',
@@ -1498,8 +1571,9 @@ export const transactions: Transaction[] = [
     overview: 'Brandywine I Office Center | Village Boulevard, West Palm Beach, Florida | 67,000 sf - mixed use - office and restaurant',
     outcome: 'Atlantic Western was engaged to provide comprehensive receivership, property management, construction management services and leasing and sale advisory services in connection with the rehabilitation of this foreclosed office building and free standing restaurant facility. Within a period of 18 months from takeover, the entire project was stabilized, leasing increased to 80%, then successfully sold to an institutional investor.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_014_Image_0001.jpg',
-  },
+  ,
     sortYear: '9918',
+  },
   },
   {
     slug: 'plantation-village-shopping-center-plantation-florida',
@@ -1514,8 +1588,9 @@ export const transactions: Transaction[] = [
     outcome: 'On behalf of this offshore investor, Atlantic Western refinished this center and brought occupancy to 100% and sold the center for $2,200,000 to a private investor. Atlantic Western was retained as exclusive leasing agent and property manager by the buyer.',
     value: '$2,200,000',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_043_Image_0001.jpg',
-  },
+  ,
     sortYear: '9917',
+  },
   },
   {
     slug: 'lantana-center-lantana-florida',
@@ -1530,8 +1605,9 @@ export const transactions: Transaction[] = [
     outcome: 'As exclusive agents for this private investor, Atlantic Western marketed and sold the center for $2,050,000 or $85.00 psf and was retained as the manager and exclusive leasing agent of the Property by the buyer.',
     value: '$2,050,000',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_044_Image_0001.jpg',
-  },
+  ,
     sortYear: '9916',
+  },
   },
   {
     slug: 'camaro-farms-agricultural-land',
@@ -1545,8 +1621,9 @@ export const transactions: Transaction[] = [
     overview: 'Western Palm Beach County, FL | 1,350 acre farm.',
     outcome: "Atlantic Western was engaged as a strategic advisor for the owner's negotiation with South Florida Water Management's acquisition of this strategic parcel as part of the Everglades restoration project.",
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_095_Image_0001.jpg',
-  },
+  ,
     sortYear: '9915',
+  },
   },
   {
     slug: 'carol-city-apartments-dade-county-florida',
@@ -1561,8 +1638,9 @@ export const transactions: Transaction[] = [
     outcome: 'As exclusive agents for Emmes, Atlantic Western was engaged to execute a marketing and sales program for this HUD subsidized apartment complex in Carol City, Dade County. The sale was completed within 6 months for $2,400,000, to a local private investment group on an all cash basis.',
     value: '$2,400,000,',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_055_Image_0001.jpg',
-  },
+  ,
     sortYear: '9914',
+  },
   },
   {
     slug: 'nationsbank-wellington-nursery',
@@ -1577,8 +1655,9 @@ export const transactions: Transaction[] = [
     overview: '40 acres - Agricultural Nursery | Wellington, FL.',
     outcome: 'As exclusive agents for NationsBank, Atlantic Western was engaged to develop and execute a marketing and sales program for this abandoned nursery facility. Atlantic Western successfully sold the tract for 100% of the established asking price of $800,000 within the six month assignment.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_099_Image_0001.jpg',
-  },
+  ,
     sortYear: '9913',
+  },
   },
   {
     slug: 'forest-hill-plaza-west-palm-beach-florida',
@@ -1592,8 +1671,9 @@ export const transactions: Transaction[] = [
     overview: 'Forest Hill Plaza | Forest Hill Boulevard, West Palm Beach, FL | 30,500 sf - multi-tenant neighborhood center',
     outcome: 'Atlantic Western was appointed as court receiver on this asset and following its acquisition as REO, within 12 months the property was stabilized, repositioned and sold to a private investor. Atlantic Western was retained by the buyer to provide management and leasing services.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_042_Image_0001.jpg',
-  },
+  ,
     sortYear: '9912',
+  },
   },
   {
     slug: 'port-st-lucie-shopping-center-st-lucie-florida',
@@ -1607,8 +1687,9 @@ export const transactions: Transaction[] = [
     overview: 'Port St. Lucie Shopping Center | US 1, St. Lucie, FL | 44,000 sf - multi-tenant retail center',
     outcome: 'Atlantic Western was appointed as court receiver on this asset and following its acquisition as REO, within 12 months the Property was stabilized, repositioned and sold to a private investor.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_045_Image_0001.jpg',
-  },
+  ,
     sortYear: '9911',
+  },
   },
   {
     slug: 'ironwood-development-parcels',
@@ -1622,8 +1703,9 @@ export const transactions: Transaction[] = [
     overview: "Michael's Creek, Orchid Island | Antilles, Vero Beach; Cannery Row, Delray Beach | Combined 163 acres approved for 400 residential units.",
     outcome: 'In 2008, Atlantic Western was engaged by Ironwood to provide advisory services in the recapitalization and restructuring of $65,000,000 in development and construction financing on these three projects.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_076_Image_0001.jpg',
-  },
+  ,
     sortYear: '9910',
+  },
   },
   {
     slug: 'gold-coast-properties-margate-florida',
@@ -1636,8 +1718,9 @@ export const transactions: Transaction[] = [
     overview: 'A 100,000 s.f. multi -structure industrial and mini-warehouse project',
     image: '/images/gold-coast-properties-margate.png',
     outcome: 'After two years of non-earning status, and failed workout attempts by the lender, within six months of assignment, this asset was converted to a performing debt restructure. Two years after follow-up management, this was producing yields in excess of 10% with an overall occupancy of 90%.',
-  },
+  ,
     sortYear: '9909',
+  },
   },
   {
     slug: 'irci-citrus-grove-martin-county-florida',
@@ -1651,8 +1734,9 @@ export const transactions: Transaction[] = [
     overview: '3200 acre Citrus Grove | Martin County, FL',
     outcome: 'Engaged by an Apollo affiliate, Atlantic Western provided advisory and valuation services in connection with the management and disposition plans for this and other large syndicated agricultural properties in Florida.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_096_Image_0001.jpg',
-  },
+  ,
     sortYear: '9908',
+  },
   },
   {
     slug: 'jefferson-plaza-ft-pierce-florida',
@@ -1666,8 +1750,9 @@ export const transactions: Transaction[] = [
     overview: 'Jefferson Plaza Shopping Center | US 1, Ft. Pierce, FL | 165,000 sf center',
     outcome: 'Atlantic Western was appointed receiver on this substantially vacant center. Within three months, the property\'s physical and economic deterioration was stabilized. Atlantic Western assisted in the successful sale of the bank\'s judgment for a 100% recovery of the secured debt.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_041_Image_0001.jpg',
-  },
+  ,
     sortYear: '9907',
+  },
   },
   {
     slug: 'lago-plaza-hialeah-florida',
@@ -1681,8 +1766,9 @@ export const transactions: Transaction[] = [
     overview: 'Lago Plaza Shopping Center | 28th Avenue, Hialeah, Florida | 154,000sf Winn-Dixie, Wal-Mart anchored center',
     outcome: 'As property managers and exclusive leasing and sales agents, Atlantic Western assisted in the management and disposition of this Winn-Dixie and Wal-Mart anchored center.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_034_Image_0001.jpg',
-  },
+  ,
     sortYear: '9906',
+  },
   },
   {
     slug: 'commercial-acreage-powerline-industrial-center-pompano-beach',
@@ -1696,8 +1782,9 @@ export const transactions: Transaction[] = [
     overview: 'Powerline Industrial Center | Powerline Road, Pompano Beach, FL | 24,800 sf - multi-tenant warehouse',
     outcome: 'As exclusive property managers, leasing and sales agents, Atlantic Western completely re-positioned this center bringing overall occupancy to 100% and subsequently executed an all cash sale to a private investment group within a two year period, generating over a 50% return on our client\'s investment.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_027_Image_0001.jpg',
-  },
+  ,
     sortYear: '9905',
+  },
   },
   {
     slug: 'centurion-office-tower-west-palm-beach-florida',
@@ -1712,8 +1799,9 @@ export const transactions: Transaction[] = [
     overview: 'Centurion Office Tower | Forum Way, West Palm Beach, FL | 145,000 sf class A office',
     outcome: 'As advisors to Apollo, Atlantic Western originated, underwrote and closed the $55,000,000 equity and debt refinancing of the Master Limited Partnership which owned a 700,000 sf portfolio of class A office buildings, including the Centurion Tower. Atlantic Western subsequently advised Apollo in the sale of its partnership interests to Crocker Real Estate Investment Trust.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_010_Image_0001.jpg',
-  },
+  ,
     sortYear: '9904',
+  },
   },
   {
     slug: 'glades-twin-office-boca-raton-florida',
@@ -1728,8 +1816,9 @@ export const transactions: Transaction[] = [
     outcome: 'As advisors to Apollo, Atlantic Western originated, underwrote and closed the $55,000,000 equity and debt refinancing of the Master Limited Partnership which owned a 700,000 sf portfolio of class A office buildings, including the Glades Twin Towers. Atlantic Western subsequently advised Apollo in the sale of its partnership interests to Crocker Real Estate Investment Trust.',
     value: '$55,000,000',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_011_Image_0001.jpg',
-  },
+  ,
     sortYear: '9903',
+  },
   },
   {
     slug: 'sanctuary-office-complex-boca-raton-florida',
@@ -1744,8 +1833,9 @@ export const transactions: Transaction[] = [
     outcome: 'As advisors to Apollo, Atlantic Western originated, underwrote and closed the $55,000,000 equity and debt refinancing of the Master Limited Partnership which owned a 700,000 sf portfolio of class A office buildings, including the Sanctuary Office Complex. Atlantic Western subsequently advised Apollo in the sale of its partnership interests to Crocker Real Estate Investment Trust.',
     value: '$55,000,000',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_012_Image_0001.jpg',
-  },
+  ,
     sortYear: '9902',
+  },
   },
   {
     slug: 'centrepark-office-tower-west-palm-beach-florida',
@@ -1760,8 +1850,9 @@ export const transactions: Transaction[] = [
     outcome: 'As advisors to Apollo, Atlantic Western originated, underwrote and closed the $55,000,000 equity and debt refinancing of the Master Limited Partnership which owned a 700,000 sf portfolio of class A office buildings, including the Centrepark Tower. Atlantic Western subsequently advised Apollo in the sale of its partnership to interests Crocker Real Estate Investment Trust.',
     value: '$55,000,000',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_013_Image_0001.jpg',
-  },
+  ,
     sortYear: '9901',
+  },
   },
   {
     slug: 'northpoint-office-tower-west-palm-beach-florida',
@@ -1776,8 +1867,9 @@ export const transactions: Transaction[] = [
     outcome: 'As advisors to Apollo, Atlantic Western originated, underwrote and closed the $55,000,000 equity and debt refinancing of the Master Limited Partnership which owned a 700,000 sf portfolio of class A office buildings, including the Northpoint Tower. Atlantic Western subsequently advised Apollo in the sale of its partnership interests to Crocker Real Estate Investment Trust.',
     value: '$55,000,000',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_016_Image_0001.jpg',
-  },
+  ,
     sortYear: '9900',
+  },
   },
   {
     slug: 'prosperity-gardens-pb-gardens-fl',
@@ -1791,8 +1883,9 @@ export const transactions: Transaction[] = [
     overview: 'Prosperity Gardens Office Complex (office condominium) | Prosperity Farms Road, Palm Beach Gardens, FL | 93,000 sf - office condominium complex',
     outcome: 'As loan advisors for Island, Atlantic Western assisted in the management and resolution of non-performing debt secured by this complex. Following the property\'s acquisition as REO, Atlantic Western executed a retail sales program for the remaining office condominiums which resulted in 100% sell out within 12 months.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_021_Image_0001.jpg',
-  },
+  ,
     sortYear: '9899',
+  },
   },
   {
     slug: 'centrepark-office-tower-west-palm-beach-florida',
@@ -1807,8 +1900,9 @@ export const transactions: Transaction[] = [
     outcome: 'As advisors to Apollo, Atlantic Western originated, underwrote and closed the $55,000,000 equity and debt refinancing of the Master Limited Partnership which owned a 700,000 sf portfolio of class A office buildings, including the Centrepark Tower. Atlantic Western subsequently advised Apollo in the sale of its partnership to interests Crocker Real Estate Investment Trust.',
     value: '$55,000,000',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_013_Image_0001.jpg',
-  },
+  ,
     sortYear: '9898',
+  },
   },
   {
     slug: 'corporate-courts-office-complex-miami-lakes-florida',
@@ -1823,8 +1917,9 @@ export const transactions: Transaction[] = [
     outcome: 'Atlantic Western, on behalf of its clients acquired control of this complex after protracted litigation. Following extensive exterior, structural, roof and tenant improvements, overall occupancy was increased from 40% to 75% within a one year period. As exclusive marketing agents, Atlantic Western subsequently executed the sale of the Property for $1,100,000 representing a 6.5% capitalization rate on in place income.',
     value: '$1,100,000',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_024_Image_0001.jpg',
-  },
+  ,
     sortYear: '9897',
+  },
   },
   {
     slug: 'grand-cru-apartment-portfolio-florida',
@@ -1838,8 +1933,9 @@ export const transactions: Transaction[] = [
     overview: 'Grand Cru Apartment Portfolio | Broward County, FL | 6 properties, 388 units',
     outcome: 'Atlantic Western was engaged by Emmes to assist in their purchase of these apartments as part of a larger portfolio. Subsequently, Atlantic Western was appointed exclusive listing agents in the marketing and sale of these six properties.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_054_Image_0001.jpg',
-  },
+  ,
     sortYear: '9896',
+  },
   },
   {
     slug: 'square-one-industrial-complex-west-palm-beach-florida',
@@ -1853,8 +1949,9 @@ export const transactions: Transaction[] = [
     overview: 'Square One Industrial Complex | Florida Mango Road, West Palm Beach, FL | 26,000 sf warehouse and showroom industrial',
     outcome: 'Initially acting as the court appointed receiver in connection with non-performing debt secured by this asset, following foreclosure Atlantic Western assumed control of this collateral. Within a six month period Atlantic Western completed extensive structural, environmental and physical repairs, leased the complex up from 74% to 98%, and executed the asset\'s sale generating a 97% recovery for the client.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_025_Image_0001.jpg',
-  },
+  ,
     sortYear: '9895',
+  },
   },
   {
     slug: '1601-hill-ave-industrial-complex-mangonia-park',
@@ -1868,8 +1965,9 @@ export const transactions: Transaction[] = [
     overview: '234,500 sf Multi-Tenant Industrial Complex | Mangonia Park, Florida',
     outcome: 'During 2010, Atlantic Western principals were appointed receiver by the court in the foreclosure of this project. Atlantic Western provided comprehensive property management, leasing, and strategic advisory services to the lender on its $5,200,000 mortgage secured by this property, including identifying and proposing comprehensive solutions to environmental, title, drainage, entitlement and other defects impacting the real estate. Thereafter, Atlantic Western assisted the lender in its ultimate sale of its note and mortgage to a third party investor.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_019_Image_0001.jpg',
-  },
+  ,
     sortYear: '9894',
+  },
   },
   {
     slug: 'carriage-homes-of-boynton-boynton-beach-florida',
@@ -1884,8 +1982,9 @@ export const transactions: Transaction[] = [
     outcome: 'Atlantic Western provided loan and asset sale advisory services to the owner of this class A, 466 unit apartment community which assisted in the discounted prepayment of institutional secured debt and the property\'s sale for $30,800,000.',
     value: '$30,800,000',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_051_Image_0001.jpg',
-  },
+  ,
     sortYear: '9893',
+  },
   },
   {
     slug: 'agricultural-land-vero-beach-florida',
@@ -1899,8 +1998,9 @@ export const transactions: Transaction[] = [
     overview: '40 acres | SR 60 | Vero Beach, FL',
     outcome: 'As exclusive agents for Midlantic-PNC, Atlantic Western successfully marketed and sold non-contiguous tracts to a private investment group within the 12 month disposition assignment.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_097_Image_0001.jpg',
-  },
+  ,
     sortYear: '9892',
+  },
   },
   {
     slug: 'commercial-acreage-palm-beach-and-indian-river-counties-flor',
@@ -1914,8 +2014,9 @@ export const transactions: Transaction[] = [
     overview: '10.5 acres, Delray Beach, FL (commercial) | 5.75 acres, Boca Raton, FL (commercial) | 20.8 acres, Vero Beach, FL (commercial)',
     outcome: 'As agents for First Fidelity Bankshares, Atlantic Western successfully sold a multi-asset land portfolio consisting of commercial land tracts in Palm Beach and Indian River Counties. These parcels required extensive efforts to perfect specific development and approvals and overcome problematic title issues. Atlantic Western resolved these issues and marketed and sold each parcel to individual investor/users within the 12 month assignment.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_098_Image_0001.jpg',
-  },
+  ,
     sortYear: '9891',
+  },
   },
   {
     slug: 'palm-beach-polo-wellington-florida',
@@ -1929,8 +2030,9 @@ export const transactions: Transaction[] = [
     overview: 'Palm Beach Polo and Country Club | Wellington, FL | 2500 acre PUD',
     outcome: 'Atlantic Western was appointed receiver on this substantially vacant center. Within three months, the property\'s physical and economic deterioration was stabilized. Atlantic Western assisted in the successful sale of the bank\'s judgment for a 100% recovery of the secured debt.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_092_Image_0001.jpg',
-  },
+  ,
     sortYear: '9890',
+  },
   },
   {
     slug: 'agricultural-tract-wellington-florida',
@@ -1944,8 +2046,9 @@ export const transactions: Transaction[] = [
     overview: '350 acres, Citrus Grove | Wellington, FL',
     outcome: 'As exclusive listing agent, Atlantic Western advised and directed the marketing efforts for the sale of this orange grove in Palm Beach County. Atlantic Western was subsequently retained by the buyer to execute a sub-division and resale of the tract to various investment interests.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_099_Image_0001.jpg',
-  },
+  ,
     sortYear: '9889',
+  },
   },
   {
     slug: 'rampmaster-warehouse-vero-beach-florida',
@@ -1959,8 +2062,9 @@ export const transactions: Transaction[] = [
     overview: '31,000 sf vacant warehouse/office | 8 acres commercial land SR 60 | Vero Beach, FL',
     outcome: 'Engaged by NationsBank as the exclusive listing agent, Atlantic Western prepared and executed a comprehensive sales program to bulk sale this remote facility to a single user. Atlantic Western successfully sold the entire Property on an all cash basis to a regional business within six months of assignment.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_028_Image_0001.jpg',
-  },
+  ,
     sortYear: '9888',
+  },
   },
   {
     slug: 'tequesta-plaza-tequesta-florida',
@@ -1975,8 +2079,9 @@ export const transactions: Transaction[] = [
     outcome: 'Atlantic Western\'s staff as asset managers for Midlantic provided the workout and REO advisory services responsible for the recovery, management, leasing and sale of this anchored retail power center. The $10,250,000 sale of this asset was completed within 4 months of assignment.',
     value: '$10,250,000',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_036_Image_0001.jpg',
-  },
+  ,
     sortYear: '9887',
+  },
   },
   {
     slug: 'ballantrae-golf-and-yacht-club-st-lucie-florida',
@@ -1991,8 +2096,9 @@ export const transactions: Transaction[] = [
     outcome: 'As asset managers for Midlantic, the staff at Atlantic Western provided comprehensive loan workout services in connection with the troubled debt restructuring of a $70,000,000 single borrower exposure, which included this project. The successful work-out engineered by Atlantic Western\'s staff included financing the completion of this Project\'s Nicklaus Golf Course, all infrastructure and residential pods. The restructuring of this debt and completion of this project ultimately facilitated the entire exposure\'s sale to General Electric as part of a $225,000,000 portfolio sale, which was also executed by Atlantic Western\'s staff.',
     value: '$70,000,000',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_091_Image_0001.jpg',
-  },
+  ,
     sortYear: '9886',
+  },
   },
   {
     slug: 'crystal-corporate-center-boca-raton-florida',
@@ -2007,8 +2113,9 @@ export const transactions: Transaction[] = [
     outcome: 'Atlantic Western\'s staff, acting as the asset managers and advisors to Midlantic, negotiated a successful debt restructuring on this class A office complex in Boca Raton. This workout lead to the loan\'s successful sale to General Electric as part of a $225,000,000 portfolio sale, which was also executed by Atlantic Western\'s staff.',
     value: '$225,000,000',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_017_Image_0001.jpg',
-  },
+  ,
     sortYear: '9885',
+  },
   },
   {
     slug: 'royal-palm-financial-center-stuart-florida',
@@ -2023,8 +2130,9 @@ export const transactions: Transaction[] = [
     outcome: 'Atlantic Western\'s staff as asset managers for Midlantic provided the workout and REO advisory services responsible for the successful recovery through bankruptcy proceedings of this multi-phase office complex. The complex was sold as part of a $225,000,000 portfolio sale to General Electric, which was also executed by Atlantic Western\'s staff.',
     value: '$225,000,000',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_022_Image_0001.jpg',
-  },
+  ,
     sortYear: '9884',
+  },
   },
   {
     slug: 'wellington-marketplace-center-wellington-florida',
@@ -2039,8 +2147,9 @@ export const transactions: Transaction[] = [
     outcome: 'Atlantic Western\'s staff, acting as the asset managers and advisors to Midlantic, negotiated a successful debt restructuring on this major retail center in Wellington. This workout lead to the loan\'s successful sale to General Electric as part of a $225,000,000 portfolio sale, which was also executed by Atlantic Western\'s staff.',
     value: '$225,000,000',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_037_Image_0001.jpg',
-  },
+  ,
     sortYear: '9883',
+  },
   },
   {
     slug: 'stuart-marketplace-stuart-florida',
@@ -2055,8 +2164,9 @@ export const transactions: Transaction[] = [
     outcome: 'As asset managers for Midlantic, the staff at Atlantic Western provided comprehensive loan workout services in connection with the troubled debt restructuring of a $70,000,000 single borrower exposure, which included this project. The restructuring of this debt ultimately facilitated the entire exposure\'s sale to General Electric as part of a $225,000,000 portfolio sale, which was also executed by Atlantic Western\'s staff.',
     value: '$70,000,000',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_039_Image_0001.jpg',
-  },
+  ,
     sortYear: '9882',
+  },
   },
   {
     slug: 'royal-palm-financial-center-stuart-florida',
@@ -2071,8 +2181,9 @@ export const transactions: Transaction[] = [
     outcome: 'Atlantic Western\'s staff as asset managers for Midlantic provided the workout and REO advisory services responsible for the successful recovery through bankruptcy proceedings of this multi-phase office complex. The complex was sold as part of a $225,000,000 portfolio sale to General Electric, which was also executed by Atlantic Western\'s staff.',
     value: '$225,000,000',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_022_Image_0001.jpg',
-  },
+  ,
     sortYear: '9881',
+  },
   },
   {
     slug: 'boca-palms-racquet-club-boca-raton-florida',
@@ -2087,8 +2198,9 @@ export const transactions: Transaction[] = [
     overview: 'Boca Palms Racquet Club | Boca Raton, FL | 226 unit Garden Apartment Complex',
     outcome: 'As asset managers for Midlantic, the staff at Atlantic Western provided comprehensive loan workout services in connection with the foreclosure and troubled debt restructuring of a $12,000,000 single borrower exposure, which included this project.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_099_Image_0001.jpg',
-  },
+  ,
     sortYear: '9880',
+  },
   },
   {
     slug: 'inverrary-gardens-apartments-inverrary-florida',
@@ -2103,8 +2215,9 @@ export const transactions: Transaction[] = [
     outcome: 'Atlantic Western\'s staff as asset managers for Midlantic provided the workout and REO advisory services responsible for the recovery, management, leasing and sale of this multi-phase, mid rise residential complex. The $16,250,000 sale of this asset was completed within 12 months of assignment.',
     value: '$16,250,000',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_053_Image_0001.jpg',
-  },
+  ,
     sortYear: '9879',
+  },
   },
   {
     slug: 'the-bridge-hotel-boca-raton-florida',
@@ -2118,8 +2231,9 @@ export const transactions: Transaction[] = [
     overview: 'The Bridge Hotel Camino Real | Boca Raton | 122 room hotel',
     outcome: 'Atlantic Western\'s staff, acting as the asset managers and advisors to Midlantic, provided comprehensive management and disposition services on this landmark waterfront hotel in Boca Raton. The property was successfully sold on an all cash basis in excess of the asking price, to a northeastern based investment group within six months of assignment.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_058_Image_0001.jpg',
-  },
+  ,
     sortYear: '9878',
+  },
   },
   {
     slug: 'sheraton-harbor-place-ft-myers-fl',
@@ -2133,8 +2247,9 @@ export const transactions: Transaction[] = [
     overview: 'Sheraton Harbor Place | US 41, Ft. Myers, FL | 422 room hotel and convention facility',
     outcome: 'Atlantic Western\'s staff, acting as the asset managers and advisors to Midlantic, provided the lead in connection with the syndicated ownership of this prominent hotel facility in Ft. Myers. Following extensive renovations, and management turn-around, the property was successfully sold to a foreign investment group within six months, on an all cash basis.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_059_Image_0001.jpg',
-  },
+  ,
     sortYear: '9877',
+  },
   },
   {
     slug: 'plaza-de-diego-rio-piedras-puerto-rico',
@@ -2147,8 +2262,9 @@ export const transactions: Transaction[] = [
     client: 'Resolution Trust Corporation/CSFB',
     overview: 'A 90,000 s.f. multi-level shopping mall',
     outcome: 'During a two year period and prolonged. bankruptcy case, staff directed the litigation efforts which resulted in the successful appointment of an operating trustee, cash collateral stipulation and adequate protection award, and the formulation of a creditors\' plan that provided for a sale free and clear of all liens. This asset was ultimately resolved via a loan sale on an all-cash basis.',
-  },
+  ,
     sortYear: '9876',
+  },
   },
   {
     slug: 'loggers-run-boca-raton-florida',
@@ -2162,8 +2278,9 @@ export const transactions: Transaction[] = [
     client: 'Resolution Trust Corporation/CSFB',
     overview: 'A 108,000 s.f. retail community shopping center',
     outcome: 'Supervised and directed the litigation that facilitated the center\'s acquisition as REO. Continued direction and supervision of the Leasing and management efforts resulted in an increased in occupancy from 68% to 85% of nra, the completion of two special exception zoning applications, and the listing/marketing of the asset for sale.',
-  },
+  ,
     sortYear: '9875',
+  },
   },
   {
     slug: 'sample-square-deerfield-beach-florida',
@@ -2177,8 +2294,9 @@ export const transactions: Transaction[] = [
     client: 'Resolution Trust Corporation/CSFB',
     overview: 'A 50,000 s.f. retail community shopping center',
     outcome: 'Within six months of a borrower\'s initial Chapter 11 filing, staff negotiated the successful release from bankruptcy proceedings and the ultimate recovery via sale of 100% of the lender\'s principal and interest.',
-  },
+  ,
     sortYear: '9874',
+  },
   },
   {
     slug: 'gold-coast-properties-margate-florida',
@@ -2191,8 +2309,9 @@ export const transactions: Transaction[] = [
     overview: 'A 100,000 s.f. multi -structure industrial and mini-warehouse project',
     image: '/images/gold-coast-properties-margate.png',
     outcome: 'After two years of non-earning status, and failed workout attempts by the lender, within six months of assignment, this asset was converted to a performing debt restructure. Two years after follow-up management, this was producing yields in excess of 10% with an overall occupancy of 90%.',
-  },
+  ,
     sortYear: '9873',
+  },
   },
   {
     slug: 'reflections-in-the-park-boca-raton-florida',
@@ -2205,8 +2324,9 @@ export const transactions: Transaction[] = [
     overview: 'A 37,000 s.f. class A office building',
     image: '/images/reflections-in-the-park-boca-raton.png',
     outcome: 'Directed the successful acquisition as REO through foreclosure proceedings, and in a seven month period, staff supervised the leasing and management efforts that increased occupancy from 17% to over 50%. Within 13 months, the property was successfully sold on an all cash basis for 85% of appraised value.',
-  },
+  ,
     sortYear: '9872',
+  },
   },
   {
     slug: 'hillsboro-financial-center-deerfield-beach-florida',
@@ -2219,8 +2339,9 @@ export const transactions: Transaction[] = [
     overview: 'A 27,000 s.f. class A office building',
     image: '/images/hillsboro-financial-center-deerfield-beach.jpg',
     outcome: 'Directed the successful acquisition as REO through foreclosure proceedings, and in a seven month period, staff supervised the leasing and management efforts that increased occupancy from 17% to over 50%. Within 13 months, the property was successfully sold on an all cash basis for 85% of appraised value.',
-  },
+  ,
     sortYear: '9871',
+  },
 
 ]
 
