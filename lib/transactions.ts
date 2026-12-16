@@ -1034,24 +1034,18 @@ export const transactions: Transaction[] = [
     outcome: 'Atlantic Western provided advisory and brokerage services for this development parcel in Delray Beach.',
     image: '/images/asset-land.png',
   {
-    slug: 'reflections-office-towers',
-    title: 'Sale of Office Building',
-    year: '2005',
-    location: 'West Palm Beach, Florida',
-    assetClass: 'office',
+    slug: 'catamount-polo-farm',
+    title: 'Catamount Polo Farm, Wellington, Florida',
+    location: 'Wellington, Florida',
+    assetClass: 'equestrian',
     service: 'brokerage',
-    clientType: 'institutional',
-    client:
-      'First Bank, N.A., West Palm Beach, FL & American Financial Realty Trust, Philadelphia, PA',
-    value: '$9,800,000',
-    // Order directly after the Publix outparcels deal while still displaying 2005.
-    sortYear: '9940',
-    overview:
-      'Reflections Office Towers | Australian Avenue, West Palm Beach, FL | 107,000 SF \u2013 Class A Office.',
-    outcome:
-      'Originally engaged by First Bank, Atlantic Western provided strategic valuation and advisory services in preparing a business and disposition plan for this multi-tenant Class A office complex, which were utilized in First Bank\u2019s merger with Republic Security Bank and Wachovia, and ultimately the property\u2019s acquisition by American Financial Realty Trust (AFRT). AFRT subsequently re-engaged Atlantic Western in 2005 to provide exclusive leasing and re-sale brokerage services, which resulted in the successful leasing of over 22,000 sf of vacancy and the re-sale of the north tower for $9,800,000.',
-    image: '/images/transaction-reflections-office-towers.png',
-  },
+    clientType: 'private',
+    client: 'Private Interests, Wellington, FL',
+    value: '$6,500,000',
+    year: '2005',
+    overview: 'Catamount Polo Farm | 20 acres with private polo field, stable and owner\'s residence, Wellington, FL.',
+    outcome: 'Exclusively engaged by the owner in 2005 to market and sell this trophy equestrian asset, Atlantic Western completed the assignment within 9 months of engagement, achieving $6,500,000 all cash — representing one of the highest per-acre sales ever recorded at the time in the asset\'s particular sub-market.',
+    image: '/images/transaction-catamount-polo-farm.png',
   {
     slug: 'commercial-outparcels-publix',
     title: 'Sale-Leaseback of Commercial Outparcels',
