@@ -1715,7 +1715,7 @@ export const transactions: Transaction[] = [
     year: '1995',
     overview: 'Coca-Cola Warehouse | Leesburg, FL',
     outcome: 'Atlantic Western provided advisory and brokerage services for the sale of this industrial warehouse property.',
-    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_099_Image_0001.jpg',
+    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_026_Image_0001.jpg',
   },
   {
     slug: 'carriage-homes-of-boynton-boynton-beach-florida',
