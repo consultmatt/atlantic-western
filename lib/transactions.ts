@@ -1086,13 +1086,11 @@ export const transactions: Transaction[] = [
     assetClass: 'equestrian',
     service: 'brokerage',
     clientType: 'private',
-    client: 'Private Interests',
-    value: '$9,000,000',
+    client: 'Wellington Golf Group, LLC Wellington, Florida',
     year: '2004',
-    overview: '180 acre, 36 hole golf course with Country Club | Wellington, Florida',
-    outcome: 'Atlantic Western provided brokerage services for the sale of this golf course and country club.',
-    image: '/images/transaction-wellington-golf-country-club.png',
-  },
+    overview: '180 acre, 36 hole golf course with Country Club | including a 38,000 sf clubhouse, tennis center, banquet facilities and supporting maintenance infrastructure located in Wellington, Florida',
+    outcome: 'In 2008, in connection with Lakepoint Ph I, Atlantic Western facilitated the entitlements and sale of this 1,200 acre sugar cane and citrus farm to investors for $23,000,000. Atlantic Western also arranged and facilitated $41,000,000 in operating debt that financed the purchase of both phases.',
+    image: '/images/transaction-wellington-golf-country-club.png'
   {
     slug: 'lara-547-acres-industrial-land',
     title: 'Sale of 547 Acres',
