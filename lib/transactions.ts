@@ -126,7 +126,7 @@ export const transactions: Transaction[] = [
     slug: 'palm-beach-residence',
     title: '5,000 SF Palm Beach Residence',
     location: 'Palm Beach, Florida',
-    assetClass: 'residential',
+    assetClass: 'land',
     service: 'brokerage',
     clientType: 'private',
     client: 'Private Clients',
