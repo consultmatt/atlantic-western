@@ -859,6 +859,7 @@ export const transactions: Transaction[] = [
     overview: '160+ acres Palm Beach County, Florida',
     outcome: 'Over a 14 year period, Atlantic Western represented multiple owners of tracts comprising over 380 acres including the Gulfstream Polo Club, and provided comprehensive advisory, entitlement and brokerage services which resulted in the successful re-zoning and sale of various tract assemblages for residential development to Standard Pacific Homes, Lennar Homes and Pulte Homes. In 2018, Atlantic Western completed the 69 acre sale of the second phase of Gulfstream Polo Club to Pulte Homes for approximately $18,726,000.',
     image: '/images/Golfstream-Polo-Club-Palm-Beach-County-Florida.jpg',
+  },
   {
     slug: 'escape-ranch-14000-acres',
     title: 'Escape Ranch — Sale of 14,000 Acres',
@@ -967,6 +968,7 @@ export const transactions: Transaction[] = [
     overview: 'Agricultural Development Acreage, Martin County, Florida',
     outcome: 'Atlantic Western provided advisory and brokerage services for this agricultural development acreage in Martin County.',
     image: '/images/asset-land.png',
+  },
   {
     slug: 'ironwood-development-parcels',
     title: 'Ironwood Development Parcels — Vero Beach & Delray Beach',
