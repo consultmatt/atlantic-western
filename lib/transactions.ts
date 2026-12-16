@@ -1022,23 +1022,17 @@ export const transactions: Transaction[] = [
     sortYear: '9942',
   },
   {
-    slug: 'catamount-polo-farm',
-    title: 'Sale of Catamount Polo Farm',
-    year: '2005',
-    location: 'Wellington, Florida',
-    assetClass: 'equestrian',
+    slug: 'the-strand-development-parcel-delray-beach',
+    title: 'The Strand Development Parcel, Delray Beach, Florida',
+    location: 'Delray Beach, Florida',
+    assetClass: 'land',
     service: 'brokerage',
     clientType: 'private',
-    client: 'Private Interests, Wellington, FL',
-    value: '$6,500,000',
-    // Order directly after The Strand deal while still displaying 2005.
-    sortYear: '9941',
-    overview:
-      'Catamount Polo Farm | 20 acres with private polo field, stable and owner\u2019s residence, Wellington, FL.',
-    outcome:
-      'Exclusively engaged by the owner in 2005 to market and sell this trophy equestrian asset, Atlantic Western completed the assignment within 9 months of engagement, achieving $6,500,000 all cash \u2014 representing one of the highest per-acre sales ever recorded at the time in the asset\u2019s particular sub-market.',
-    image: '/images/transaction-catamount-polo-farm.png',
-  },
+    client: 'Private Interests',
+    year: '2006',
+    overview: 'The Strand Development Parcel | Delray Beach, Florida',
+    outcome: 'Atlantic Western provided advisory and brokerage services for this development parcel in Delray Beach.',
+    image: '/images/asset-land.png',
   {
     slug: 'reflections-office-towers',
     title: 'Sale of Office Building',
