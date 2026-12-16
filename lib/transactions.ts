@@ -122,6 +122,7 @@ export const transactions: Transaction[] = [
     overview: '13,200 sf mixed use office and retail building.',
     outcome: 'Atlantic Western provided sale advisory services to the owner in connection with the negotiation of the sale of the property to third party investors for $3,750,000.',
     image: '/images/5018-E-2nd-St-Belmont-Shore-CA.jpg',
+  },
   {
     slug: 'palm-beach-residence',
     title: '5,000 SF Palm Beach Residence',
