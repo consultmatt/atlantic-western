@@ -1335,7 +1335,7 @@ export const transactions: Transaction[] = [
   {
     slug: 'agricultural-land-palm-beach-county-florida',
     title: 'Agricultural Land, Palm Beach County, Florida',
-    year: '1995',
+    year: '1999',
     location: 'Florida',
     assetClass: 'equestrian',
     service: 'brokerage',
