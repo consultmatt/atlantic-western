@@ -1090,7 +1090,8 @@ export const transactions: Transaction[] = [
     year: '2004',
     overview: '180 acre, 36 hole golf course with Country Club | including a 38,000 sf clubhouse, tennis center, banquet facilities and supporting maintenance infrastructure located in Wellington, Florida',
     outcome: 'In 2008, in connection with Lakepoint Ph I, Atlantic Western facilitated the entitlements and sale of this 1,200 acre sugar cane and citrus farm to investors for $23,000,000. Atlantic Western also arranged and facilitated $41,000,000 in operating debt that financed the purchase of both phases.',
-    image: '/images/transaction-wellington-golf-country-club.png'
+    image: '/images/transaction-wellington-golf-country-club.png',
+  },
   {
     slug: 'lara-547-acres-industrial-land',
     title: 'Sale of 547 Acres',
@@ -1136,7 +1137,8 @@ export const transactions: Transaction[] = [
     year: '2004',
     overview: 'Hillsboro Square - Palm Aire Plaza | Federal Highway, Deerfield Beach, FL 127,000 | sf - neighborhood center',
     outcome: 'Atlantic Western was engaged in 2004 as the exclusive agent by the owner to execute a sales program for the nursery acreage. The property was sold for $5,625,000 or $95,000 per acre, within 6 months of engagement, for equestrian development purposes.',
-    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_031_Image_0001.jpg'
+    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_031_Image_0001.jpg',
+  },
   {
     slug: 'wachovia-bank-office-building',
     title: 'Lease & Sale of 58,000 SF Office',
