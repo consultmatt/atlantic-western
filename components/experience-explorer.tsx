@@ -38,19 +38,8 @@ export function ExperienceExplorer() {
   const visible = useMemo(() => {
     const filtered =
       active === "all" ? transactions : transactions.filter((t) => t.assetClass === active)
-    // Sort by year descending (most recent first); undated entries go last.
-    // Entries may list multiple years (e.g. "1999, 2004 & 2015"), so use the
-    // most recent year mentioned.
-    const latestYear = (value?: string) => {
-      if (!value) return Number.NEGATIVE_INFINITY
-      const matches = value.match(/\d{4}/g)
-      if (!matches) return Number.NEGATIVE_INFINITY
-      return Math.max(...matches.map(Number))
-    }
-    // Fall back to `sortYear` (ordering-only) when `year` is not displayed.
-    const orderValue = (t: (typeof filtered)[number]) =>
-      Math.max(latestYear(t.year), latestYear(t.sortYear))
-    return [...filtered].sort((a, b) => orderValue(b) - orderValue(a))
+    // Display in fixed array order (no year sorting)
+    return filtered
   }, [active])
 
   return (
