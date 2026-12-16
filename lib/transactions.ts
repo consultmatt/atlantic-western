@@ -571,23 +571,6 @@ export const transactions: Transaction[] = [
     image: '/images/transaction-738-acres-development-land.png',
   },
   {
-    slug: '7-38-acres-development-land-tamarac',
-    title: 'Sale of 7.38 Acres Development Land',
-    year: '2013',
-    location: 'Tamarac, Broward County, Florida',
-    address: '5931 W Commercial Blvd, Tamarac, Broward County, FL',
-    assetClass: 'land',
-    service: 'management',
-    clientType: 'institutional',
-    client: 'FL 5931 W Commercial Blvd. LLC (an affiliate of Lehman Brothers)',
-    value: '$900,000',
-    overview:
-      '7.38 acres of commercial development land on West Commercial Boulevard in Tamarac, Broward County, Florida.',
-    outcome:
-      'Exclusively engaged in 2013 by Lehman Brothers affiliates, Atlantic Western provided asset management and disposition services including property due diligence, entitlement repositioning and negotiation of easements with adjoining owners, and the disposition of the tract for $900,000 within 180 days of assignment.',
-    image: '/images/transaction-738-acres-development-land.png',
-  },
-  {
     slug: 'turnpike-frontage-tracts',
     title: 'Sale of 37.5 Acres of Turnpike Frontage Tracts',
     year: '2018',
