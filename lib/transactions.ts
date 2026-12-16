@@ -940,13 +940,13 @@ export const transactions: Transaction[] = [
     assetClass: 'agricultural',
     service: 'brokerage',
     clientType: 'private',
-    client: 'Private Interests',
+    client: 'Trucane Sugar Corp., West Palm Beach, FL / Lake Point LLC',
+    value: '$23,000,000',
     year: '2008',
     sortYear: '9947',
-    overview: 'Agricultural Development Acreage, Martin County, Florida',
-    outcome: 'Atlantic Western provided advisory and brokerage services for this agricultural development acreage in Martin County.',
-    image: '/images/asset-land.png',
-  },
+    overview: '1,200 acres of farm land | Pt. Mayaca, Martin County, FL',
+    outcome: 'In 2008, in connection with Lakepoint Ph I, Atlantic Western facilitated the entitlements and sale of this 1,200 acre sugar cane and citrus farm to investors for $23,000,000. Atlantic Western also arranged and facilitated $41,000,000 in operating debt that financed the purchase of both phases.',
+    image: '/images/asset-land.png'
   {
     slug: 'ironwood-development-parcels',
     title: 'Ironwood Development Parcels — Vero Beach & Delray Beach',
