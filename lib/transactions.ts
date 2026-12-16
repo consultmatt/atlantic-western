@@ -106,6 +106,7 @@ export const transactions: Transaction[] = [
     overview: '13,200 sf mixed use office and retail building.',
     outcome: 'Atlantic Western provided sale advisory services to the owner in connection with the negotiation of the sale of the property to third party investors for $3,750,000.',
     image: '/images/5018-E-2nd-St-Belmont-Shore-CA.jpg',
+  },
   {
     slug: 'palm-beach-residence',
     title: '5,000 SF Palm Beach Residence',
@@ -598,6 +599,7 @@ export const transactions: Transaction[] = [
     overview: 'Placeholder - needs matching',
     outcome: 'This card needs to be matched.',
     image: '/images/asset-land.png',
+  },
   {
     slug: 'bank-of-america-office-building',
     title: 'Sale of Bank of America Office Building',
@@ -726,6 +728,7 @@ export const transactions: Transaction[] = [
     overview: 'Placeholder - needs matching',
     outcome: 'This card needs to be matched.',
     image: '/images/asset-land.png',
+  },
   {
     slug: 'sabadell-united-bank-87k-industrial',
     title: 'Sabadell United Bank — 87,000 SF Industrial Complex',
