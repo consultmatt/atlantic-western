@@ -647,6 +647,7 @@ export const transactions: Transaction[] = [
     overview: '',
     outcome: '',
     image: '',
+  },
   {
     slug: 'bank-of-america-office-building',
     title: 'Sale of Bank of America Office Building',
@@ -783,6 +784,7 @@ export const transactions: Transaction[] = [
     overview: '',
     outcome: '',
     image: '',
+  },
   {
     slug: 'sabadell-united-bank-87k-industrial',
     title: 'Sabadell United Bank — 87,000 SF Industrial Complex',
@@ -1712,6 +1714,7 @@ export const transactions: Transaction[] = [
     overview: 'Worthington Office Park | West Palm Beach, FL',
     outcome: 'As advisors to Apollo, Atlantic Western originated, underwrote and closed the $55,000,000 equity and debt refinancing of the Master Limited Partnership which owned a 700,000 sf portfolio of class A office buildings, including Worthington Office Park.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_010_Image_0001.jpg',
+  },
   {
     slug: 'corporate-courts-office-complex-miami-lakes-florida',
     title: 'Corporate Courts Office Complex, Miami Lakes, Florida',
@@ -1767,6 +1770,7 @@ export const transactions: Transaction[] = [
     overview: 'Coca-Cola Warehouse | Leesburg, FL',
     outcome: 'Atlantic Western provided advisory and brokerage services for the sale of this industrial warehouse property.',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_099_Image_0001.jpg',
+  },
   {
     slug: 'carriage-homes-of-boynton-boynton-beach-florida',
     title: 'Carriage Homes of Boynton, Boynton Beach, Florida',
