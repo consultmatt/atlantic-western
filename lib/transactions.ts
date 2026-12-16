@@ -1450,17 +1450,7 @@ export const transactions: Transaction[] = [
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_076_Image_0001.jpg',
   },
   {
-    slug: 'gold-coast-properties-margate-florida',
-    title: 'Gold Coast Properties, Margate, Florida',
-    location: 'Florida',
-    assetClass: 'office',
-    service: 'brokerage',
-    clientType: 'private',
-    client: 'Resolution Trust Corporation',
-    overview: 'A 100,000 s.f. multi -structure industrial and mini-warehouse project',
-    image: '/images/gold-coast-properties-margate.png',
-    outcome: 'After two years of non-earning status, and failed workout attempts by the lender, within six months of assignment, this asset was converted to a performing debt restructure. Two years after follow-up management, this was producing yields in excess of 10% with an overall occupancy of 90%.',
-  },
+    
   {
     slug: 'irci-citrus-grove-martin-county-florida',
     title: 'IRCI Citrus Grove, Martin County, Florida',
