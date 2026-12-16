@@ -1472,8 +1472,6 @@ export const transactions: Transaction[] = [
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_076_Image_0001.jpg',
   },
   {
-    
-  {
     slug: 'irci-citrus-grove-martin-county-florida',
     title: 'IRCI Citrus Grove, Martin County, Florida',
     year: '1997',
@@ -1663,19 +1661,6 @@ export const transactions: Transaction[] = [
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_025_Image_0001.jpg',
   },
   {
-    slug: '1601-hill-ave-industrial-complex-mangonia-park',
-    title: '1601 Hill Ave. Industrial Complex — Mangonia Park',
-    location: 'Mangonia Park, Florida',
-    assetClass: 'industrial',
-    service: 'receivership',
-    clientType: 'institutional',
-    client: 'National City Bank & PNC Bank',
-    year: '2010',
-    overview: '234,500 sf Multi-Tenant Industrial Complex | Mangonia Park, Florida',
-    outcome: 'During 2010, Atlantic Western principals were appointed receiver by the court in the foreclosure of this project. Atlantic Western provided comprehensive property management, leasing, and strategic advisory services to the lender on its $5,200,000 mortgage secured by this property, including identifying and proposing comprehensive solutions to environmental, title, drainage, entitlement and other defects impacting the real estate. Thereafter, Atlantic Western assisted the lender in its ultimate sale of its note and mortgage to a third party investor.',
-    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_019_Image_0001.jpg',
-  },
-  {
     slug: 'carriage-homes-of-boynton-boynton-beach-florida',
     title: 'Carriage Homes of Boynton, Boynton Beach, Florida',
     year: '1995',
@@ -1688,6 +1673,19 @@ export const transactions: Transaction[] = [
     outcome: 'Atlantic Western provided loan and asset sale advisory services to the owner of this class A, 466 unit apartment community which assisted in the discounted prepayment of institutional secured debt and the property\'s sale for $30,800,000.',
     value: '$30,800,000',
     image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_051_Image_0001.jpg',
+  },
+  {
+    slug: '1601-hill-ave-industrial-complex-mangonia-park',
+    title: '1601 Hill Ave. Industrial Complex — Mangonia Park',
+    location: 'Mangonia Park, Florida',
+    assetClass: 'industrial',
+    service: 'receivership',
+    clientType: 'institutional',
+    client: 'National City Bank & PNC Bank',
+    year: '2010',
+    overview: '234,500 sf Multi-Tenant Industrial Complex | Mangonia Park, Florida',
+    outcome: 'During 2010, Atlantic Western principals were appointed receiver by the court in the foreclosure of this project. Atlantic Western provided comprehensive property management, leasing, and strategic advisory services to the lender on its $5,200,000 mortgage secured by this property, including identifying and proposing comprehensive solutions to environmental, title, drainage, entitlement and other defects impacting the real estate. Thereafter, Atlantic Western assisted the lender in its ultimate sale of its note and mortgage to a third party investor.',
+    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_019_Image_0001.jpg',
   },
   {
     slug: 'agricultural-land-vero-beach-florida',
