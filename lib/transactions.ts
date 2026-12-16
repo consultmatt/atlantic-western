@@ -1136,7 +1136,7 @@ export const transactions: Transaction[] = [
     year: '2004',
     overview: 'Hillsboro Square - Palm Aire Plaza | Deerfield Beach, Florida',
     outcome: 'Atlantic Western provided management and sale services for this retail plaza.',
-    image: '/images/asset-retail.png',
+    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_031_Image_0001.jpg',
   },
   {
     slug: 'wachovia-bank-office-building',
