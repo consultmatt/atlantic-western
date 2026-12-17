@@ -1977,8 +1977,8 @@ export const transactions: Transaction[] = [
     overview: 'A 90,000 s.f. multi-level shopping mall',
     outcome: 'During a two year period and prolonged. bankruptcy case, staff directed the litigation efforts which resulted in the successful appointment of an operating trustee, cash collateral stipulation and adequate protection award, and the formulation of a creditors\' plan that provided for a sale free and clear of all liens. This asset was ultimately resolved via a loan sale on an all-cash basis.',
     sortYear: '9876',
-  },
     image: '/images/Plaza-de-diego.png',
+  },
   {
     slug: 'loggers-run-boca-raton-florida',
     title: 'Loggers Run, Boca Raton , Florida',
