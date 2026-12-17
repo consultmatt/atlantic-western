@@ -1126,7 +1126,7 @@ export const transactions: Transaction[] = [
     slug: 'hillsboro-square-palm-aire-plaza-deerfield-beach',
     title: 'Hillsboro Square - Palm Aire Plaza, Deerfield Beach, Florida',
     location: 'Deerfield Beach, Florida',
-    assetClass: 'land',
+    assetClass: 'retail',
     service: 'brokerage',
     clientType: 'private',
     client: 'Woolbright Development Corp.',
