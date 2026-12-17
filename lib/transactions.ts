@@ -1163,7 +1163,7 @@ export const transactions: Transaction[] = [
     year: '2004',
     overview: 'Boutique 16,000 sf Office Building | Downtown Delray Beach, Florida',
     outcome: 'Atlantic Western provided brokerage services for the sale of this boutique office building.',
-    image: '/images/asset-office.png',
+    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_009_Image_0002.jpg',
   },
   {
     slug: 'lennar-corporate-center-miami',
