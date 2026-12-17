@@ -3,7 +3,7 @@ import { transactions } from "@/lib/transactions"
 import { ServiceDetail } from "@/components/service-detail"
 
 export const metadata: Metadata = {
-  title: "Investment & Land Services",
+  title: "Commercial and Land Brokerage Services",
   description:
     "Atlantic Western specializes in enhancing land values through innovative management, entitlement, development, financing and brokerage — turning underutilized land into maximum value.",
 }
@@ -34,7 +34,7 @@ export default function LandServicesPage() {
   return (
     <ServiceDetail
       hero={{
-        eyebrow: "Investment & Land Services",
+        eyebrow: "Commercial and Land Brokerage Services",
         title: "Turning underutilized land into its highest value",
         description:
           "Vacant land is, by definition, a sub-performing asset. We unlock its potential through entitlement, development, financing and brokerage.",
@@ -57,7 +57,7 @@ export default function LandServicesPage() {
       ]}
       capabilities={{
         eyebrow: "Our strengths",
-        title: "Investment & land services",
+        title: "Commercial and land brokerage services",
         items: [
           "Brokerage — Marketing, Structuring & Executing Land Sales",
           "Land Planning, Design & Entitlement Procurement",
