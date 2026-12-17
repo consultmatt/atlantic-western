@@ -802,7 +802,7 @@ export const transactions: Transaction[] = [
     year: '2011-2012',
     overview: '150 acres | Platted Sub-division | Wellington, Florida',
     outcome: 'In 2011-12, Atlantic Western represented the buyer in the $14,367,000 partial bulk-acquisition of a distressed sub-division in Wellington, Florida. Over the next year Atlantic Western provided post-closing entitlement, design, advisory and project management services to permit and construct a private polo & equestrian complex including 5 polo fields and supporting infrastructure. Services provided by Atlantic Western included oversight and direction of site plan preparation and regulatory approval, ERP/SFWMD permitting, Master Plan Amendment Approvals, Land Development Permitting, project design and engineering, re-platting, construction contracting and financing.',
-    image: '/images/asset-land.png',
+    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_069_Image_0001.jpg',
   },
   {
     slug: '49-acre-foreclosed-equestrian-subdivision-wellington',
