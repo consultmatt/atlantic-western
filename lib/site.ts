@@ -57,11 +57,11 @@ export const services = [
     href: '/finance-advisory-services',
   },
   {
-    slug: 'investment-land-services',
-    title: 'Investment & Land Services',
+    slug: 'commercial-land-brokerage',
+    title: 'Commercial and Land Brokerage Services',
     summary:
       'Entitlement, repositioning, acquisition and disposition of development land — a signature discipline with more than $800M in assignments to date.',
-    href: '/land-services',
+    href: '/commercial-land-brokerage',
   },
 ]
 
