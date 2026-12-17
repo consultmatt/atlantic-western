@@ -872,7 +872,7 @@ export const transactions: Transaction[] = [
     year: '2010-2011',
     overview: 'Wellington Reserve Office Condominium | Wellington, Florida',
     outcome: 'Atlantic Western provided brokerage services for the sale of this office condominium in Wellington, Florida.',
-    image: '/images/asset-office.png',
+    image: '/images/WellingtonReserve-Comercia-Bank.jpg',
   },
   {
     slug: 'wellington-nursery',
