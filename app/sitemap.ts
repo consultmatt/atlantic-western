@@ -17,7 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/leasing',
     '/receiverships',
     '/finance-advisory-services',
-    '/land-services',
+    '/commercial-land-brokerage',
     '/equestrian-polo',
     '/equestrian-polo-agricultural-land',
     '/florida-commercial-development-land',
