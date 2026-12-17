@@ -1028,7 +1028,7 @@ export const transactions: Transaction[] = [
     year: '2006',
     overview: 'The Strand Development Parcel | Delray Beach, Florida',
     outcome: 'Atlantic Western provided advisory and brokerage services for this development parcel in Delray Beach.',
-    image: '/images/asset-land.png',
+    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_080_Image_0001.jpg',
   },
   {
     slug: 'catamount-polo-farm',
