@@ -877,7 +877,7 @@ export const transactions: Transaction[] = [
   },
   {
     slug: 'tree-nursery-lake-worth-florida',
-    title: 'Tree Nursery, Lake Worth, Florida',
+    title: 'Gibraltar Private Bank Sale of 29.25 Nursery',
     location: 'Lake Worth, Florida',
     assetClass: 'land',
     service: 'brokerage',
