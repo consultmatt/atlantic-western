@@ -11,9 +11,7 @@ export function SiteFooter() {
           <div className="lg:col-span-2">
             <Wordmark className="h-16" />
             <p className="mt-5 max-w-sm text-pretty leading-relaxed text-secondary-foreground/70">
-              {site.tagline} A boutique advisory firm delivering large-firm expertise across
-              commercial, land and equestrian real estate in Wellington and throughout South Florida
-              since {site.established}.
+              Large firm expertise with boutique focus delivering solutions on commercial, land and equestrian real estate throughout Florida since 1983.
             </p>
           </div>
 
