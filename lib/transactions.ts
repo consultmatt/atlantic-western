@@ -1031,7 +1031,7 @@ export const transactions: Transaction[] = [
     value: '$10,000,000',
     overview: 'The Strand Development Tract | 3.14 acres approved for the mixed use development of 134 residential units & 29,000 sf of commercial space',
     outcome: 'In 2006, Atlantic Western was exclusively engaged by Ironwood to market and sell this fully approved development tract. Within nine months of assignment, the entire property was successfully sold for $10,000,000 all cash, representing $73 psf.',
-    image: '/images/asset-land.png',
+    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_080_Image_0001.jpg',
   },
   {
     slug: 'catamount-polo-farm',
