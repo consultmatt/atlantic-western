@@ -1134,6 +1134,7 @@ export const transactions: Transaction[] = [
     clientType: 'private',
     client: 'Woolbright Development Corp.',
     year: '2004',
+    value: '$5,625,000',
     overview: 'Hillsboro Square - Palm Aire Plaza | Federal Highway, Deerfield Beach, FL 127,000 | sf - neighborhood center',
     outcome: 'Atlantic Western was engaged in 2004 as the exclusive agent by the owner to execute a sales program for the nursery acreage. The property was sold for $5,625,000 or $95,000 per acre, within 6 months of engagement, for equestrian development purposes.',
     image: '/images/offerings-Palm-Aire-Plaza.jpg',
