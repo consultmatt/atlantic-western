@@ -985,7 +985,7 @@ export const transactions: Transaction[] = [
     year: '2007',
     overview: 'Three agricultural tracts totaling 37.5 acres situated along the Florida Turnpike in Lake Worth, Florida.',
     outcome: 'Atlantic Western provided brokerage services for the sale of these turnpike frontage tracts.',
-    image: '/images/asset-land.png',
+    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_077_Image_0001.jpg',
   },
   {
     slug: 'kanner-highway-waterfront-development-parcels',
