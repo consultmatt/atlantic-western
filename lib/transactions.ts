@@ -816,7 +816,7 @@ export const transactions: Transaction[] = [
     value: '$3,600,000',
     overview: '49 acre foreclosed Equestrian Sub-Division | Wellington, Florida',
     outcome: 'Exclusively engaged in 2011-12 by the foreclosing lender, Atlantic Western successfully completed the marketing and $3,600,000 sale of this land to an all-cash foreign investor.',
-    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_069_Image_0001-2.jpg',
+    image: '/images/2016-Exec-Summary-2016-MASTER-PDF-v-05_2016_Page_069_Image_0001.jpg',
   },
   {
     slug: 'church-loans-commercial-land',
