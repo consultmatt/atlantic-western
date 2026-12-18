@@ -1089,7 +1089,7 @@ export const transactions: Transaction[] = [
     year: '2004',
     value: '$9,000,000',
     overview: '180 acre, 36 hole golf course with Country Club | including a 38,000 sf clubhouse, tennis center, banquet facilities and supporting maintenance infrastructure located in Wellington, Florida',
-    outcome: 'In 2008, in connection with Lakepoint Ph I, Atlantic Western facilitated the entitlements and sale of this 1,200 acre sugar cane and citrus farm to investors for $23,000,000. Atlantic Western also arranged and facilitated $41,000,000 in operating debt that financed the purchase of both phases.',
+    outcome: 'Engaged by the owner of this facility in late 2004, Atlantic Western Realty conducted a limited and confidential offering to private investors, which procured the all cash sale of the property for $9,000,000 in 2005.',
     image: '/images/transaction-wellington-golf-country-club.png',
   },
   {
