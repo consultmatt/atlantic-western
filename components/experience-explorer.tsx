@@ -21,6 +21,7 @@ const filterOrder: AssetClass[] = [
   "industrial",
   "multifamily",
   "hospitality",
+  "receivership",
 ]
 
 export function ExperienceExplorer() {
