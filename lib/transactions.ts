@@ -7,6 +7,7 @@ export type AssetClass =
   | 'industrial'
   | 'multifamily'
   | 'hospitality'
+  | 'receivership'
 
 export type ServiceType =
   | 'brokerage'
@@ -46,6 +47,7 @@ export const assetClassLabels: Record<AssetClass, string> = {
   industrial: 'Industrial',
   multifamily: 'Multifamily & Residential',
   hospitality: 'Hotel & Hospitality',
+  receivership: 'Receiverships',
 }
 
 export const serviceLabels: Record<ServiceType, string> = {
@@ -74,6 +76,7 @@ export const assetClassImages: Record<AssetClass, string> = {
   industrial: '/images/asset-industrial.png',
   multifamily: '/images/asset-multifamily.png',
   hospitality: '/images/asset-hospitality.png',
+  receivership: '/images/asset-industrial.png',
 }
 
 export const transactions: Transaction[] = [
@@ -906,7 +909,7 @@ export const transactions: Transaction[] = [
     slug: 'cityplace-south-tower',
     title: 'CityPlace South Tower — 420-Unit Luxury Condominium',
     location: 'West Palm Beach, Florida',
-    assetClass: 'multifamily',
+    assetClass: 'receivership',
     service: 'management',
     clientType: 'institutional',
     client: 'Scotia Bank as Agents, New York, NY',
@@ -1369,7 +1372,7 @@ export const transactions: Transaction[] = [
     title: 'Brandywine Office Complex, West Palm Beach, Florida',
     year: '2000',
     location: 'Florida',
-    assetClass: 'office',
+    assetClass: 'receivership',
     service: 'brokerage',
     clientType: 'private',
     client: 'General American Life Insurance, Metropolitan Insurance Company',
@@ -1457,7 +1460,7 @@ export const transactions: Transaction[] = [
     title: 'Forest Hill Plaza, West Palm Beach, Florida',
     year: '1998',
     location: 'Florida',
-    assetClass: 'retail',
+    assetClass: 'receivership',
     service: 'brokerage',
     clientType: 'private',
     client: 'General American Life Insurance, Orlando, FL',
@@ -1471,7 +1474,7 @@ export const transactions: Transaction[] = [
     title: 'Port St. Lucie Shopping Center, St. Lucie, Florida',
     year: '1998',
     location: 'Florida',
-    assetClass: 'retail',
+    assetClass: 'receivership',
     service: 'brokerage',
     clientType: 'private',
     client: 'General American Life Insurance, Orlando, FL',
@@ -1525,7 +1528,7 @@ export const transactions: Transaction[] = [
     title: 'Jefferson Plaza, Ft. Pierce, Florida',
     year: '1997',
     location: 'Florida',
-    assetClass: 'retail',
+    assetClass: 'receivership',
     service: 'brokerage',
     clientType: 'private',
     client: 'First Bank, NA',
@@ -1699,7 +1702,7 @@ export const transactions: Transaction[] = [
     title: 'Square One Industrial Complex, West Palm Beach, Florida',
     year: '1995',
     location: 'Florida',
-    assetClass: 'industrial',
+    assetClass: 'receivership',
     service: 'brokerage',
     clientType: 'private',
     client: 'Barnett Banks of Florida, NA',
@@ -1712,7 +1715,7 @@ export const transactions: Transaction[] = [
     slug: 'coca-cola-warehouse-leesburg-florida',
     title: 'Coca-Cola Warehouse, Leesburg, Florida',
     location: 'Leesburg, Florida',
-    assetClass: 'industrial',
+    assetClass: 'receivership',
     service: 'brokerage',
     clientType: 'institutional',
     client: 'NationsBank',
@@ -1797,7 +1800,7 @@ export const transactions: Transaction[] = [
     title: 'Rampmaster Warehouse, Vero Beach, Florida',
     year: '1994',
     location: 'Florida',
-    assetClass: 'office',
+    assetClass: 'receivership',
     service: 'brokerage',
     clientType: 'private',
     client: 'NationsBank, N.A., Tampa FL',
