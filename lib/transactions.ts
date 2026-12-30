@@ -248,7 +248,7 @@ export const transactions: Transaction[] = [
     year: '2024',
     location: 'Palm Beach Polo & Country Club, Wellington, Florida',
     address: '2981 Hurlingham Dr., Palm Beach Polo & Country Club, Wellington, Florida',
-    assetClass: 'equestrian',
+    assetClass: 'multifamily',
     service: 'brokerage',
     clientType: 'private',
     client: 'Private',
