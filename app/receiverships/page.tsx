@@ -67,6 +67,13 @@ export default function ReceivershipsPage() {
         ],
       }}
 
+
+      secondaryImage={{
+        src: "/images/service-receiverships-condo.jpg",
+        alt: "Luxury high-rise condominium tower at dusk in Palm Beach County",
+        caption:
+          "Engaged by Scotia Bank on a $119mm foreclosure of a 420-unit condominium — Atlantic Western secured title, served on the Condo Board, repositioned the asset and assisted the lender's bulk-sale recovery.",
+      }}
       customBand={
         <div className="max-w-4xl mx-auto">
           <h3 className="font-serif text-2xl font-semibold text-foreground">BRADLEY A. SCHERER</h3>
