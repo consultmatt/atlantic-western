@@ -1,3 +1,4 @@
+import React from "react"
 import Link from "next/link"
 import Image from "next/image"
 import { ArrowRight, CheckCircle2 } from "lucide-react"
@@ -30,6 +31,7 @@ export interface ServiceDetailProps {
     alt: string
     caption?: string
   }
+  customBand?: React.ReactNode
   testimonial?: {
     quote: string
     attribution: string
@@ -54,6 +56,7 @@ export function ServiceDetail({
   highlights,
   capabilities,
   secondaryImage,
+  customBand,
   testimonial,
   work,
   cta,
