@@ -38,7 +38,17 @@ const heroSlugs = [
 ]
 
 export default function HomePage() {
-  const spotlightSlugs = ["windsome-farms-80-acre", "lennar-corporate-center", "palm-beach-equine-sports-complex"]
+  const spotlightSlugs = [
+  "windsome-farms-80-acre",
+  "palm-beach-equine-sports-complex",
+  "wellington-equestrian-sales",
+  "la-herradura-polo-complex",
+  "cityplace-south-tower",
+  "j5-wellington-preserve-150-acres",
+  "mecca-farms-agr-160-acre",
+  "san-saba-polo-farm",
+  "gulfstream-polo-club-phase-2",
+]
   const spotlight = spotlightSlugs
     .map((slug) => transactions.find((t) => t.slug === slug))
     .filter((t): t is (typeof transactions)[number] => Boolean(t))
