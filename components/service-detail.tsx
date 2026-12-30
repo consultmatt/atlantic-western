@@ -164,38 +164,42 @@ export function ServiceDetail({
         </div>
       </section>
 
-      {/* Secondary image + testimonial */}
-      {(secondaryImage || testimonial) && (
+      {/* Secondary image + testimonial or custom band */}
+      {(secondaryImage || testimonial || customBand) && (
         <section className="mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-24">
-          <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
-            {secondaryImage && (
-              <figure className="overflow-hidden rounded-lg border border-border">
-                <div className="relative aspect-[16/10]">
-                  <Image
-                    src={secondaryImage.src || "/placeholder.svg"}
-                    alt={secondaryImage.alt}
-                    fill
-                    className="object-cover"
-                  />
-                </div>
-                {secondaryImage.caption && (
-                  <figcaption className="bg-card px-5 py-3 text-sm text-muted-foreground">
-                    {secondaryImage.caption}
-                  </figcaption>
-                )}
-              </figure>
-            )}
-            {testimonial && (
-              <blockquote className={secondaryImage ? "" : "mx-auto max-w-3xl text-center"}>
-                <p className="text-balance font-serif text-2xl font-medium leading-snug text-foreground sm:text-3xl">
-                  &ldquo;{testimonial.quote}&rdquo;
-                </p>
-                <footer className="mt-6 text-sm font-semibold uppercase tracking-[0.15em] text-accent">
-                  {testimonial.attribution}
-                </footer>
-              </blockquote>
-            )}
-          </div>
+          {customBand ? (
+            customBand
+          ) : (
+            <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
+              {secondaryImage && (
+                <figure className="overflow-hidden rounded-lg border border-border">
+                  <div className="relative aspect-[16/10]">
+                    <Image
+                      src={secondaryImage.src || "/placeholder.svg"}
+                      alt={secondaryImage.alt}
+                      fill
+                      className="object-cover"
+                    />
+                  </div>
+                  {secondaryImage.caption && (
+                    <figcaption className="bg-card px-5 py-3 text-sm text-muted-foreground">
+                      {secondaryImage.caption}
+                    </figcaption>
+                  )}
+                </figure>
+              )}
+              {testimonial && (
+                <blockquote className={secondaryImage ? "" : "mx-auto max-w-3xl text-center"}>
+                  <p className="text-balance font-serif text-2xl font-medium leading-snug text-foreground sm:text-3xl">
+                    &ldquo;{testimonial.quote}&rdquo;
+                  </p>
+                  <footer className="mt-6 text-sm font-semibold uppercase tracking-[0.15em] text-accent">
+                    {testimonial.attribution}
+                  </footer>
+                </blockquote>
+              )}
+            </div>
+          )}
         </section>
       )}
 
